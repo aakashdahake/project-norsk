@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 19: Placement of ikke &amp; adverbs | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-18.html">← som / at / om</a>
+    <a href="lesson-20.html">Next: Future forms →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b1">B1</span>
+  <h1>Lesson 19: Placement of ikke &amp; adverbs</h1>
+  <p class="lesson-intro">Where does <strong>ikke</strong> go? It depends on the clause type, the verbs, and even whether the object is a pronoun. This lesson pins down the whole system — and shows why you often don't <em>hear</em> ikke at all: it hides as a tiny <strong>'ke</strong> glued to the verb.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+
+  <h3>The core contrast: main clause vs subordinate clause</h3>
+  <p>In a <strong>main clause</strong>, <span class="no-text">ikke</span> comes <strong>after</strong> the conjugated verb. In a <strong>subordinate clause</strong>, it moves <strong>before</strong> the verb. Same sentence, two shapes:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Main clause</th><th>Subordinate clause</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg <u>kommer ikke</u> i dag.</td><td class="no-text">…at jeg <u>ikke kommer</u> i dag.</td><td>I'm not coming today. / …that I'm not coming today.</td></tr>
+    <tr><td class="no-text">Hun <u>liker ikke</u> kaffe.</td><td class="no-text">…fordi hun <u>ikke liker</u> kaffe.</td><td>She doesn't like coffee. / …because she doesn't like coffee.</td></tr>
+    <tr><td class="no-text">Det <u>er ikke</u> så farlig.</td><td class="no-text">…selv om det <u>ikke er</u> så farlig.</td><td>It's not a big deal. / …even though it's not a big deal.</td></tr>
+    <tr><td class="no-text">Vi <u>rakk ikke</u> toget.</td><td class="no-text">…siden vi <u>ikke rakk</u> toget.</td><td>We didn't catch the train. / …since we didn't catch the train.</td></tr>
+  </table></div>
+
+  <h3>With modal + infinitive: ikke sticks to the first verb</h3>
+  <p><span class="no-text">Ikke</span> positions itself relative to the <strong>conjugated</strong> verb (the modal), never the infinitive. Main clause: after the modal. Subordinate: before the modal.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Main clause</th><th>Subordinate clause</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg <u>kan ikke</u> komme.</td><td class="no-text">…at jeg <u>ikke kan</u> komme.</td><td>I can't come. / …that I can't come.</td></tr>
+    <tr><td class="no-text">Du <u>må ikke</u> glemme det.</td><td class="no-text">…hvis du <u>ikke må</u> jobbe.</td><td>You mustn't forget it. / …if you don't have to work.</td></tr>
+    <tr><td class="no-text">Vi <u>har ikke</u> sett den.</td><td class="no-text">…fordi vi <u>ikke har</u> sett den.</td><td>We haven't seen it. / …because we haven't seen it.</td></tr>
+  </table></div>
+
+  <h3>Other mid-adverbs behave exactly like ikke</h3>
+  <p>The same slot holds <span class="no-text">alltid, aldri, ofte, bare, egentlig, dessverre, heldigvis, kanskje, jo</span> — after the verb in main clauses, before it in subordinate clauses.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Main clause</th><th>Subordinate clause</th><th>English</th></tr>
+    <tr><td class="no-text">Han <u>er alltid</u> blid.</td><td class="no-text">…at han <u>alltid er</u> blid.</td><td>He's always cheerful. / …that he's always cheerful.</td></tr>
+    <tr><td class="no-text">Jeg <u>trener aldri</u> om morgenen.</td><td class="no-text">…fordi jeg <u>aldri trener</u> om morgenen.</td><td>I never work out in the morning. / …because I never work out in the morning.</td></tr>
+    <tr><td class="no-text">Det <u>tar bare</u> fem minutter.</td><td class="no-text">…siden det <u>bare tar</u> fem minutter.</td><td>It only takes five minutes. / …since it only takes five minutes.</td></tr>
+    <tr><td class="no-text">Hun <u>ville egentlig</u> bli hjemme.</td><td class="no-text">…at hun <u>egentlig ville</u> bli hjemme.</td><td>She actually wanted to stay home. / …that she actually wanted to stay home.</td></tr>
+  </table></div>
+
+  <h3>Object pronouns jump in front of ikke</h3>
+  <p>A quirk that trips everyone: an unstressed <strong>pronoun object</strong> slips in before <span class="no-text">ikke</span>, while a full noun object stays after it.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>Note</th></tr>
+    <tr><td class="no-text">Jeg så <u>ikke Per</u>.</td><td>I didn't see Per.</td><td>Noun object → after <em>ikke</em></td></tr>
+    <tr><td class="no-text">Jeg så <u>ham ikke</u>.</td><td>I didn't see him.</td><td>Pronoun object → before <em>ikke</em></td></tr>
+    <tr><td class="no-text">Hun kjøpte <u>ikke boka</u>.</td><td>She didn't buy the book.</td><td>Noun → after</td></tr>
+    <tr><td class="no-text">Hun kjøpte <u>den ikke</u>.</td><td>She didn't buy it.</td><td>Pronoun → before</td></tr>
+    <tr><td class="no-text">Jeg hører <u>deg ikke</u>.</td><td>I can't hear you.</td><td>Pronoun → before</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Translating word-for-word from English gives <em>«Jeg så ikke ham»</em> — which Norwegians only say with heavy stress on <em>ham</em> ("I didn't see HIM — I saw someone else"). Neutral Norwegian is <span class="no-text">«Jeg så ham ikke»</span> ✅. Same with <em>«Jeg hører ikke deg»</em> ❌ → <span class="no-text">«Jeg hører deg ikke»</span> ✅. Rule: unstressed pronoun before <em>ikke</em>, full noun after.</p>
+  </div>
+
+  <h3>Written vs heard — the 'ke table</h3>
+  <p>In everyday Urban East Norwegian, <span class="no-text">ikke</span> cliticizes onto the verb as <span class="sounds">'ke</span>. This is the single biggest reason learners "don't hear the ikke" — it's there, but it's one consonant long.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Written</th><th>What you actually hear</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg har ikke tid.</td><td class="sounds">jæ har'ke tid</td><td>I don't have time.</td></tr>
+    <tr><td class="no-text">Jeg kan ikke komme.</td><td class="sounds">jæ kan'ke komme</td><td>I can't come.</td></tr>
+    <tr><td class="no-text">Jeg vil ikke.</td><td class="sounds">jæ vil'ke</td><td>I don't want to.</td></tr>
+    <tr><td class="no-text">Det er ikke sant!</td><td class="sounds">de e'ke sant!</td><td>No way! / That's not true!</td></tr>
+    <tr><td class="no-text">Jeg vet ikke.</td><td class="sounds">jæ vet'ke / væ'kke</td><td>I don't know.</td></tr>
+    <tr><td class="no-text">Du må ikke gjøre det.</td><td class="sounds">du må'kke jøre de</td><td>You mustn't do it.</td></tr>
+    <tr><td class="no-text">Det gjør ikke noe.</td><td class="sounds">de jør'ke no</td><td>It doesn't matter.</td></tr>
+    <tr><td class="no-text">Skal du ikke bli med?</td><td class="sounds">ska du'kke bli me?</td><td>Aren't you coming along?</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">egentlig</td><td>actually / really</td><td class="sounds">e-entli / entli</td></tr>
+    <tr><td class="no-text">dessverre</td><td>unfortunately</td><td class="sounds">dessvære</td></tr>
+    <tr><td class="no-text">aldri</td><td>never</td><td class="sounds">alldri</td></tr>
+    <tr><td class="no-text">ofte</td><td>often</td><td class="sounds">åfte</td></tr>
+    <tr><td class="no-text">Det går ikke.</td><td>That won't work. / Not possible.</td><td class="sounds">de går'ke</td></tr>
+    <tr><td class="no-text">Jeg rekker det ikke.</td><td>I won't make it (in time).</td><td class="sounds">jæ rekker de'kke</td></tr>
+    <tr><td class="no-text">Det gjør ikke noe.</td><td>It doesn't matter / no worries.</td><td class="sounds">de jør'ke no</td></tr>
+    <tr><td class="no-text">Ikke sant?</td><td>Right? / Isn't it?</td><td class="sounds">ikke sant? / 'ke sant?</td></tr>
+    <tr><td class="no-text">Jeg orker ikke.</td><td>I can't be bothered.</td><td class="sounds">jæ årker'ke</td></tr>
+    <tr><td class="no-text">Bry deg ikke om det.</td><td>Don't worry about it.</td><td class="sounds">bry dæ'kke åm de</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Missing the party</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Thea:</span>
+      <span class="no">Kommer du på festen på lørdag, eller?</span>
+      <span class="en">Are you coming to the party on Saturday, or what?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Nei, jeg kan ikke, dessverre. Jeg må jobbe.</span>
+      <span class="en">No, I can't, unfortunately. I have to work.</span></p>
+    <p class="line"><span class="speaker">Thea:</span>
+      <span class="no">Å nei! Visste du ikke at det er Emmas bursdag, da?</span>
+      <span class="en">Oh no! Didn't you know it's Emma's birthday, then?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Jo, men jeg sa til henne at jeg ikke kan komme. Hun tok det fint, altså.</span>
+      <span class="en">Yes, but I told her that I can't come. She took it well, actually.</span></p>
+    <p class="line"><span class="speaker">Thea:</span>
+      <span class="no">Så du henne ikke i går? Hun så litt skuffa ut, syns jeg.</span>
+      <span class="en">Didn't you see her yesterday? She looked a bit disappointed, I thought.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Nei, jeg så henne ikke. Jeg var jo på kontoret hele dagen.</span>
+      <span class="en">No, I didn't see her. I was at the office all day, you know.</span></p>
+    <p class="line"><span class="speaker">Thea:</span>
+      <span class="no">Hm. Du jobber egentlig altfor mye, vet du det?</span>
+      <span class="en">Hm. You actually work way too much, you know that?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Jeg vet. Men jeg glemmer det ikke — jeg kjøper en skikkelig fin gave til henne.</span>
+      <span class="en">I know. But I won't forget it — I'm buying her a really nice present.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: the vanishing ikke</span>
+    <p>Fast speech almost never gives you a full <span class="no-text">ikke</span> after a verb — it collapses into <span class="sounds">'ke</span> and fuses with the verb: <span class="sounds">har'ke, kan'ke, vil'ke, får'ke, e'ke, må'kke</span>. To your ear, <span class="no-text">Jeg kan komme</span> and <span class="no-text">Jeg kan ikke komme</span> can differ by a single k-sound. So don't listen for the word "ikke" — listen for a verb that ends in an extra <strong>-ke</strong>. That tiny syllable flips the whole meaning.</p>
+    <p>Note where 'ke can't hide: in subordinate clauses, <em>ikke</em> stands before the verb and usually keeps more of its shape — <span class="sounds">…at jæ ikke kan komme</span> (though after pronouns you'll still hear <span class="sounds">jæ'ke</span>). And a loud, stressed <span class="sounds">IKKE</span> signals real emphasis: <span class="no-text">Det var IKKE meg!</span></p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>One slot, many words:</strong> don't learn a rule per adverb. There is <em>one</em> adverb slot: after the conjugated verb in main clauses, before it in subordinate clauses. <em>ikke, alltid, aldri, ofte, bare, egentlig</em> all live there.</p>
+    <p><strong>Pronoun shuffle drill:</strong> say the pair out loud until it feels natural: <em>Jeg så ikke Per → Jeg så ham ikke. Hun kjøpte ikke boka → Hun kjøpte den ikke.</em> Noun after, pronoun before.</p>
+    <p><strong>Minimal-pair listening:</strong> get a Norwegian friend (or TTS) to say <em>jeg kan komme / jeg kan'ke komme</em> in random order and guess which is which. Training your ear on that single -ke pays off more than almost any other listening drill at this level.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Place the adverb correctly — or decode the spoken form.</p>
+  <ol class="practice">
+    <li>Insert <span class="no-text">ikke</span>: «Hun sa at hun ___ ville ___ vente lenger.» (choose the right slot)
+      <details><summary>Answer</summary><span class="no-text">Hun sa at hun ikke ville vente lenger.</span> — subordinate clause, so <em>ikke</em> before the conjugated verb <em>ville</em>.</details></li>
+    <li>Insert <span class="no-text">ikke</span>: «Jeg ___ kan ___ komme på møtet.» (main clause)
+      <details><summary>Answer</summary><span class="no-text">Jeg kan ikke komme på møtet.</span> — main clause, <em>ikke</em> after the modal.</details></li>
+    <li>Insert <span class="no-text">alltid</span>: «…fordi han ___ kommer ___ for sent.»
+      <details><summary>Answer</summary><span class="no-text">…fordi han alltid kommer for sent.</span> — mid-adverbs sit before the verb in subordinate clauses, just like <em>ikke</em>.</details></li>
+    <li>Replace the object with a pronoun: «Jeg fant ikke nøklene.»
+      <details><summary>Answer</summary><span class="no-text">Jeg fant dem ikke.</span> — the pronoun <em>dem</em> jumps in front of <em>ikke</em>.</details></li>
+    <li>Spot the error: «Jeg hører ikke deg — kan du snakke høyere?» (neutral, no special stress)
+      <details><summary>Answer</summary>Unstressed pronoun goes before <em>ikke</em>: <span class="no-text">Jeg hører deg ikke — kan du snakke høyere?</span></details></li>
+    <li>Decode the spoken form: <span class="sounds">«jæ har'ke sett'n»</span>
+      <details><summary>Answer</summary><span class="no-text">Jeg har ikke sett ham.</span> — "I haven't seen him." (<span class="sounds">'ke</span> = ikke, <span class="sounds">'n</span> = ham/han.)</details></li>
+    <li>Decode the spoken form: <span class="sounds">«ska du'kke bli me, eller?»</span>
+      <details><summary>Answer</summary><span class="no-text">Skal du ikke bli med, eller?</span> — "Aren't you coming along, or what?"</details></li>
+    <li>Translate both: "I never eat breakfast" and "…that I never eat breakfast."
+      <details><summary>Answer</summary><span class="no-text">Jeg spiser aldri frokost.</span> / <span class="no-text">…at jeg aldri spiser frokost.</span></details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-18.html">← som / at / om</a>
+    <a href="lesson-20.html">Next: Future forms →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

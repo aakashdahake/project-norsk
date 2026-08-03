@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 20: Future forms | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-19.html">← Placement of ikke</a>
+    <a href="lesson-21.html">Next: Perfect vs preterite →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b1">B1</span>
+  <h1>Lesson 20: Future forms</h1>
+  <p class="lesson-intro">Norwegian has no single "will". It has <strong>five</strong> everyday ways to talk about the future, each with its own flavour — and the one Norwegians use most, <strong>kommer til å</strong>, is the one textbooks mention last. Time to fix that.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+
+  <h3>The five future forms</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Form</th><th>Flavour</th><th>Example</th><th>English</th></tr>
+    <tr><td class="no-text">skal + infinitive</td><td>intent, plan, agreement — someone has decided</td><td class="no-text">Jeg skal møte Kari klokka to.</td><td>I'm meeting Kari at two. (It's arranged.)</td></tr>
+    <tr><td class="no-text">vil + infinitive</td><td>prediction, or willingness; often formal/written for the future</td><td class="no-text">Prisene vil øke neste år.</td><td>Prices will rise next year.</td></tr>
+    <tr><td class="no-text">kommer til å + infinitive</td><td>neutral prediction — what's going to happen, no plan implied</td><td class="no-text">Det kommer til å bli kaldt i natt.</td><td>It's going to be cold tonight.</td></tr>
+    <tr><td class="no-text">presens + time word</td><td>near/scheduled future — extremely common in speech</td><td class="no-text">Jeg reiser i morgen.</td><td>I'm leaving tomorrow.</td></tr>
+    <tr><td class="no-text">blir</td><td>"becomes / turns out to be" — states and events</td><td class="no-text">Det blir regn i helga.</td><td>There'll be rain this weekend.</td></tr>
+  </table></div>
+
+  <h3>Same sentence, five flavours</h3>
+  <p>Watch how the meaning shifts when we run one idea — "I/it … work(s) out late tonight" — through the forms:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>What it signals</th></tr>
+    <tr><td class="no-text">Jeg skal jobbe sent i kveld.</td><td>I'm going to work late tonight.</td><td>Decided/agreed — it's the plan.</td></tr>
+    <tr><td class="no-text">Jeg kommer til å jobbe sent i kveld.</td><td>I'm going to (end up) working late tonight.</td><td>Prediction — that's how it's going to go, like it or not.</td></tr>
+    <tr><td class="no-text">Jeg jobber sent i kveld.</td><td>I'm working late tonight.</td><td>Stated as schedule/fact. Very common in speech.</td></tr>
+    <tr><td class="no-text">Jeg vil jobbe sent i kveld.</td><td>I want to work late tonight.</td><td>⚠️ With a person as subject, spoken <em>vil</em> usually means <strong>want</strong>, not future!</td></tr>
+    <tr><td class="no-text">Det blir sent i kveld.</td><td>It'll be a late one tonight.</td><td>Outcome/state — how things will turn out.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Mapping English "will" onto <span class="no-text">vil</span>. Say <em>«Jeg vil hjelpe deg i morgen»</em> and a Norwegian hears "I <strong>want</strong> to help you tomorrow." For plain future, use <span class="no-text">skal</span> (if it's a plan: <span class="no-text">Jeg skal hjelpe deg i morgen</span>) or <span class="no-text">kommer til å</span> (if it's a prediction: <span class="no-text">Det kommer til å gå bra</span>). The mirror-image trap: <span class="no-text">skal</span> implies someone's decision — <em>«Det skal regne i morgen»</em> sounds like the forecast has ordered rain (used, but colloquial, about forecasts); neutral is <span class="no-text">«Det kommer til å regne»</span> or <span class="no-text">«Det blir regn»</span>.</p>
+  </div>
+
+  <h3>skal vs kommer til å — the key contrast</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>Why this form</th></tr>
+    <tr><td class="no-text">Vi skal gifte oss til sommeren.</td><td>We're getting married this summer.</td><td>An agreement — <em>skal</em>.</td></tr>
+    <tr><td class="no-text">Hun kommer til å bli en god lege.</td><td>She's going to be a good doctor.</td><td>Prediction about how things unfold — <em>kommer til å</em>.</td></tr>
+    <tr><td class="no-text">Skal du på jobb i morgen?</td><td>Are you going to work tomorrow?</td><td>Asking about someone's plan — <em>skal</em>.</td></tr>
+    <tr><td class="no-text">Du kommer til å angre på det.</td><td>You're going to regret that.</td><td>Prediction (no one <em>plans</em> to regret) — <em>kommer til å</em>.</td></tr>
+    <tr><td class="no-text">Toget går klokka ti.</td><td>The train leaves at ten.</td><td>Timetable → plain present.</td></tr>
+    <tr><td class="no-text">Det blir nok fint vær i morgen.</td><td>The weather will probably be nice tomorrow.</td><td>Outcome + softener <em>nok</em> — <em>blir</em>.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">Jeg kommer til å…</td><td>I'm going to…</td><td class="sounds">jæ kommer te å / jæ kommerå</td></tr>
+    <tr><td class="no-text">Hva skal du i helga?</td><td>What are you doing this weekend?</td><td class="sounds">va ska'ru i helja?</td></tr>
+    <tr><td class="no-text">Det blir bra!</td><td>It'll be great!</td><td class="sounds">de blir bra!</td></tr>
+    <tr><td class="no-text">Det ordner seg.</td><td>It'll work out.</td><td class="sounds">de årner sæ</td></tr>
+    <tr><td class="no-text">Jeg reiser i morgen.</td><td>I'm leaving tomorrow.</td><td class="sounds">jæ ræiser i månn</td></tr>
+    <tr><td class="no-text">til sommeren</td><td>this (coming) summer</td><td class="sounds">te såmmern</td></tr>
+    <tr><td class="no-text">om en time</td><td>in an hour (from now)</td><td class="sounds">åm en time</td></tr>
+    <tr><td class="no-text">snart</td><td>soon</td><td class="sounds">snart</td></tr>
+    <tr><td class="no-text">Det kommer til å gå bra.</td><td>It's going to be fine.</td><td class="sounds">de kommer te å gå bra</td></tr>
+    <tr><td class="no-text">Skal vi ses på fredag?</td><td>Shall we meet on Friday?</td><td class="sounds">ska vi sees på fredag?</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Summer plans</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Erik:</span>
+      <span class="no">Hva skal dere i sommerferien, da?</span>
+      <span class="en">So what are you all doing for the summer holiday?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Vi reiser til Lofoten i juli. Vi skal leie ei rorbu i to uker.</span>
+      <span class="en">We're going to Lofoten in July. We're renting a fisherman's cabin for two weeks.</span></p>
+    <p class="line"><span class="speaker">Erik:</span>
+      <span class="no">Å, så fint! Det kommer dere til å elske, altså. Men det blir fort fullt der oppe om sommeren.</span>
+      <span class="en">Oh, how nice! You're going to love it, honestly. But it fills up fast up there in summer.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, derfor booket vi tidlig. Hva med deg, da?</span>
+      <span class="en">Yeah, that's why we booked early. What about you, then?</span></p>
+    <p class="line"><span class="speaker">Erik:</span>
+      <span class="no">Vet ikke helt ennå. Jeg vil egentlig bare slappe av hjemme, jeg.</span>
+      <span class="en">Don't quite know yet. I actually just want to relax at home, me.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Det blir vel regn i Oslo hele juli uansett, vel?</span>
+      <span class="en">There'll probably be rain in Oslo all of July anyway, right?</span></p>
+    <p class="line"><span class="speaker">Erik:</span>
+      <span class="no">Haha, sikkert. Men det ordner seg. Vi kommer nok til å dra på hytta noen dager òg.</span>
+      <span class="en">Haha, probably. But it'll work out. We'll probably go to the cabin for a few days too.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Da sier vi det. Vi tar en kaffe når vi er tilbake i august!</span>
+      <span class="en">Let's say that then. We'll grab a coffee when we're back in August!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: «kommer til å» in the wild</span>
+    <p>Nobody says all four syllables of <span class="no-text">kommer til å</span>. You'll hear <span class="sounds">kommer te å</span>, and at full speed it smears into <span class="sounds">kommerå</span> or even <span class="sounds">kommæ'å</span>: <span class="no-text">Det kommer til å bli bra</span> → <span class="sounds">de kommerå bli bra</span>. If you hear <em>kommer</em> followed by a verb that makes no sense as "arrives", it's this future form.</p>
+    <p><span class="no-text">Skal</span> is nearly always <span class="sounds">ska</span> — the l is gone: <span class="sounds">ska vi dra? va ska'ru?</span> And with a motion verb, Norwegian drops the verb entirely after <em>skal</em>: <span class="no-text">Jeg skal til Bergen</span> ("I'm going to Bergen"), <span class="no-text">Hva skal du?</span> — no <em>dra/gjøre</em> needed. If you're listening for a main verb there, you'll wait forever; <em>skal</em> + place is complete.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Default to the underdogs:</strong> when in doubt, predictions → <span class="no-text">kommer til å</span>, and scheduled things → plain present + time word (<span class="no-text">Jeg reiser i morgen</span>). These two cover most real-life future talk, yet learners overuse <em>skal</em> for everything.</p>
+    <p><strong>Decision test:</strong> could you add "…that's the plan" after the English sentence? Then <span class="no-text">skal</span>. Could you add "…mark my words"? Then <span class="no-text">kommer til å</span>. Is it on a timetable or calendar? Plain present.</p>
+    <p><strong>Weather micro-grammar:</strong> Norwegians talk about weather constantly — copy the natives: <span class="no-text">Det blir regn. Det blir kaldt i natt. Det kommer til å snø.</span> All three patterns, zero <em>vil</em>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Pick the most natural future form — then check.</p>
+  <ol class="practice">
+    <li>Your friend asks about tomorrow. Say: "I'm meeting the dentist at nine." (It's booked.)
+      <details><summary>Answer</summary><span class="no-text">Jeg skal til tannlegen klokka ni.</span> — an appointment → <em>skal</em> (note: no motion verb needed).</details></li>
+    <li>Look at the dark clouds and say: "It's going to rain."
+      <details><summary>Answer</summary><span class="no-text">Det kommer til å regne.</span> (or <span class="no-text">Det blir regn.</span>) — pure prediction, no plan.</details></li>
+    <li>Translate naturally: "I'm flying to London on Monday." (schedule)
+      <details><summary>Answer</summary><span class="no-text">Jeg flyr til London på mandag.</span> — plain present + time word is the most natural choice.</details></li>
+    <li>What's the difference? «Jeg skal slutte i jobben» vs «Jeg kommer til å slutte i jobben»
+      <details><summary>Answer</summary><span class="no-text">skal</span>: I've decided — I'm quitting (announcement of a plan). <span class="no-text">kommer til å</span>: I predict I'll end up quitting (the way things are going).</details></li>
+    <li>Spot the trap: your colleague says «Jeg vil jobbe hjemmefra i morgen.» What are they most likely saying?
+      <details><summary>Answer</summary>They <strong>want</strong> to work from home tomorrow — spoken <em>vil</em> + person = desire. Plain future would be <span class="no-text">Jeg skal jobbe hjemmefra i morgen</span> or <span class="no-text">Jeg jobber hjemmefra i morgen</span>.</details></li>
+    <li>Decode the spoken form: <span class="sounds">«de kommerå bli kjempebra»</span>
+      <details><summary>Answer</summary><span class="no-text">Det kommer til å bli kjempebra.</span> — "It's going to be great."</details></li>
+    <li>Fill in with <span class="no-text">blir</span>: «___ det fest på fredag, eller?»
+      <details><summary>Answer</summary><span class="no-text">Blir det fest på fredag, eller?</span> — "Is there going to be a party on Friday, or what?" <em>Blir</em> asks about the outcome.</details></li>
+    <li>Translate: "You're going to love this city." (prediction)
+      <details><summary>Answer</summary><span class="no-text">Du kommer til å elske denne byen.</span></details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-19.html">← Placement of ikke</a>
+    <a href="lesson-21.html">Next: Perfect vs preterite →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

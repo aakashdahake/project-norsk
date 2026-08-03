@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2: Present &amp; present perfect | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-01.html">← Lesson 1: Word order</a>
+    <a href="lesson-03.html">Next: Regular past tense →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a2">A2</span>
+  <h1>Lesson 2: Present &amp; present perfect</h1>
+  <p class="lesson-intro">Two tenses cover most of everyday Norwegian: <span class="no-text">jobber</span> (present) and <span class="no-text">har jobbet</span> (present perfect). The forms are simple — the listening challenge is that <em>har</em> almost disappears in fast speech.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>The present tense could hardly be easier: take the infinitive and add <strong>-r</strong>. That's it — for nearly every verb in the language. And there is <strong>no person agreement</strong>: <span class="no-text">jeg jobber, du jobber, hun jobber, vi jobber, dere jobber, de jobber</span>. Norwegian also has <strong>no continuous form</strong>: <span class="no-text">jeg jobber</span> means both "I work" and "I am working".</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Infinitive</th><th>Present</th><th>English</th></tr>
+    <tr><td class="no-text">å jobbe</td><td class="no-text">jobber</td><td>work(s) / am working</td></tr>
+    <tr><td class="no-text">å spise</td><td class="no-text">spiser</td><td>eat(s)</td></tr>
+    <tr><td class="no-text">å bo</td><td class="no-text">bor</td><td>live(s)</td></tr>
+    <tr><td class="no-text">å komme</td><td class="no-text">kommer</td><td>come(s)</td></tr>
+    <tr><td class="no-text">å være</td><td class="no-text">er</td><td>am / is / are <em>(irregular)</em></td></tr>
+    <tr><td class="no-text">å gjøre</td><td class="no-text">gjør</td><td>do(es) <em>(irregular)</em></td></tr>
+    <tr><td class="no-text">å vite</td><td class="no-text">vet</td><td>know(s) <em>(irregular)</em></td></tr>
+    <tr><td class="no-text">å spørre</td><td class="no-text">spør</td><td>ask(s) <em>(irregular)</em></td></tr>
+  </table></div>
+
+  <h3>Three jobs of the present tense</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Use</th><th>Norwegian</th><th>English</th></tr>
+    <tr><td>Happening now</td><td class="no-text">Jeg lager middag.</td><td>I'm making dinner.</td></tr>
+    <tr><td>Habit / routine</td><td class="no-text">Hun trener hver tirsdag.</td><td>She works out every Tuesday.</td></tr>
+    <tr><td>Future + time word</td><td class="no-text">Vi reiser til Spania i juli.</td><td>We're going to Spain in July.</td></tr>
+    <tr><td>Timetable future</td><td class="no-text">Toget går klokka ti.</td><td>The train leaves at ten.</td></tr>
+  </table></div>
+
+  <h3>Present perfect: har + participle</h3>
+  <p>The perfect is <span class="no-text">har</span> + past participle — again the same for every person. Participle endings preview the verb groups you'll meet in Lessons 3–4:</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Infinitive</th><th>Present perfect</th><th>English</th></tr>
+    <tr><td class="no-text">å jobbe</td><td class="no-text">har jobbet / jobba</td><td>have worked</td></tr>
+    <tr><td class="no-text">å spise</td><td class="no-text">har spist</td><td>have eaten</td></tr>
+    <tr><td class="no-text">å prøve</td><td class="no-text">har prøvd</td><td>have tried</td></tr>
+    <tr><td class="no-text">å bo</td><td class="no-text">har bodd</td><td>have lived</td></tr>
+    <tr><td class="no-text">å være</td><td class="no-text">har vært</td><td>have been</td></tr>
+    <tr><td class="no-text">å se</td><td class="no-text">har sett</td><td>have seen</td></tr>
+    <tr><td class="no-text">å gjøre</td><td class="no-text">har gjort</td><td>have done</td></tr>
+  </table></div>
+
+  <p>Use the perfect when the <strong>time period is still open</strong>, for <strong>life experience</strong>, or when a past event has a <strong>result now</strong>:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Use</th><th>Norwegian</th><th>English</th></tr>
+    <tr><td>Unfinished time</td><td class="no-text">Jeg har jobbet mye denne uka.</td><td>I've worked a lot this week.</td></tr>
+    <tr><td>Duration up to now</td><td class="no-text">Jeg har bodd i Norge i fem år.</td><td>I've lived in Norway for five years.</td></tr>
+    <tr><td>Experience</td><td class="no-text">Har du noen gang vært i Tromsø?</td><td>Have you ever been to Tromsø?</td></tr>
+    <tr><td>Result now</td><td class="no-text">Jeg har mistet nøklene mine.</td><td>I've lost my keys.</td></tr>
+    <tr><td>Just happened</td><td class="no-text">Jeg har nettopp spist.</td><td>I've just eaten.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Never combine the perfect with a <strong>finished, specific past time</strong>: <em>«Jeg har sett filmen i går»</em> ❌ must be <span class="no-text">«Jeg så filmen i går»</span> ✅. The moment you say <em>i går, i fjor, forrige uke, da jeg var liten</em>, you need the simple past (Lessons 3–4). The flip side: for experience with no stated time, Norwegian prefers the perfect where English often uses the past — <span class="no-text">«Jeg har sett den filmen»</span> for "I saw that movie (at some point)".</p>
+  </div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">allerede</td><td>already</td><td class="sounds">alerede</td></tr>
+    <tr><td class="no-text">nettopp</td><td>just (a moment ago)</td><td class="sounds">nettåpp</td></tr>
+    <tr><td class="no-text">ennå / enda</td><td>yet / still</td><td class="sounds">ennå / enna</td></tr>
+    <tr><td class="no-text">aldri</td><td>never</td><td class="sounds">alldri</td></tr>
+    <tr><td class="no-text">alltid</td><td>always</td><td class="sounds">allti <em>(silent d)</em></td></tr>
+    <tr><td class="no-text">noen gang</td><td>ever</td><td class="sounds">no'n gang</td></tr>
+    <tr><td class="no-text">hele dagen</td><td>all day</td><td class="sounds">hele da'n</td></tr>
+    <tr><td class="no-text">Har du sett den?</td><td>Have you seen it?</td><td class="sounds">ha'ru sett'n?</td></tr>
+    <tr><td class="no-text">Jeg har nettopp spist.</td><td>I've just eaten.</td><td class="sounds">jæ ha nettåpp spist</td></tr>
+    <tr><td class="no-text">Hva har skjedd?</td><td>What has happened?</td><td class="sounds">va ha shjedd?</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Lunch at work</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Emma:</span>
+      <span class="no">Har du spist, eller?</span>
+      <span class="en">Have you eaten, or (what)?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Nei, ikke ennå. Jeg har sittet i møter hele morgenen.</span>
+      <span class="en">No, not yet. I've been sitting in meetings all morning.</span></p>
+    <p class="line"><span class="speaker">Emma:</span>
+      <span class="no">Uff, da. Jeg har nettopp laget kaffe, forresten — vil du ha?</span>
+      <span class="en">Ugh, poor you. I've just made coffee, by the way — do you want some?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja takk! Jobber du med rapporten nå?</span>
+      <span class="en">Yes please! Are you working on the report now?</span></p>
+    <p class="line"><span class="speaker">Emma:</span>
+      <span class="no">Ja, men jeg er snart ferdig, altså. Vi leverer i morgen.</span>
+      <span class="en">Yes, but I'm almost done, you know. We hand it in tomorrow.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Så bra. Har du hørt at Kari har sluttet, forresten?</span>
+      <span class="en">Great. Have you heard that Kari has quit, by the way?</span></p>
+    <p class="line"><span class="speaker">Emma:</span>
+      <span class="no">Nei, seriøst? Det visste jeg ikke!</span>
+      <span class="en">No, seriously? I didn't know that!</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Jo da. Hun begynner i ny jobb i august.</span>
+      <span class="en">Oh yes. She starts a new job in August.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: the disappearing «har»</span>
+    <p>In fast speech, <span class="no-text">har</span> loses its <strong>r</strong> — and often glues onto the next word. <span class="no-text">Har du sett den?</span> becomes <span class="sounds">ha'ru sett'n?</span> or even <span class="sounds">ha'du sett den?</span>. <span class="no-text">Jeg har</span> → <span class="sounds">jæ ha</span>. If you're waiting to hear a crisp "har", you'll miss the perfect tense entirely — instead, listen for the <strong>participle</strong> at the end (<em>sett, gjort, vært, spist</em>): that's what tells you it's a perfect.</p>
+    <p>Participle endings also shift: <span class="no-text">har jobbet</span> is usually said <span class="sounds">har jobba</span>, and <span class="no-text">har vært</span> comes out as <span class="sounds">ha vææt</span> — the <em>r</em> and <em>t</em> merge into one thick retroflex sound.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Memory hook:</strong> present = dictionary form + <strong>r</strong>, for everyone. Your English reflex to add <em>-s</em> for he/she (<em>«hun jobbers»</em>) has no Norwegian equivalent — one form fits all. And there's no <em>am/is/are + -ing</em>: resist translating "I am working" word by word (<em>«jeg er jobber»</em> ❌); it's just <span class="no-text">jeg jobber</span>.</p>
+    <p><strong>Future for free:</strong> Norwegians mostly use the present + a time word for the future: <span class="no-text">«Jeg kommer i morgen»</span>, <span class="no-text">«Vi drar på fredag»</span>. If you hear present tense plus <em>i morgen / til uka / snart</em>, it's about the future — no <em>skal/vil</em> needed.</p>
+    <p><strong>Listening hook:</strong> signal words predict the tense. <em>nettopp, allerede, aldri, noen gang, ennå</em> → expect a perfect. <em>i går, i fjor, forrige uke</em> → expect a simple past.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Give the present tense: å reise, å tenke, å hete.
+      <details><summary>Answer</summary><span class="no-text">reiser, tenker, heter.</span> Infinitive + r, same form for every person.</details></li>
+    <li>Translate: "She works at a hospital."
+      <details><summary>Answer</summary><span class="no-text">Hun jobber på et sykehus.</span> (No -s on the verb!)</details></li>
+    <li>Translate using the present tense: "We're going to Bergen this summer."
+      <details><summary>Answer</summary><span class="no-text">Vi reiser til Bergen i sommer.</span> / <span class="no-text">Vi drar til Bergen i sommer.</span> Present + time word = future.</details></li>
+    <li>Fill in the perfect: «Jeg ___ (bo) her i tre år.»
+      <details><summary>Answer</summary><span class="no-text">Jeg har bodd her i tre år.</span> Duration up to now → perfect.</details></li>
+    <li>Choose past or perfect: «Jeg (så / har sett) den filmen i går.»
+      <details><summary>Answer</summary><span class="no-text">så</span> — <em>i går</em> is a finished, specific time, so the perfect is impossible here.</details></li>
+    <li>Translate: "Have you ever tried cross-country skiing?" (å gå på ski)
+      <details><summary>Answer</summary><span class="no-text">Har du noen gang prøvd å gå på ski?</span></details></li>
+    <li>You hear: <span class="sounds">«ha'ru sett'n?»</span> — write it in standard Bokmål.
+      <details><summary>Answer</summary><span class="no-text">Har du sett den?</span> (or <em>… sett han?</em> about a person). <em>Har du</em> → <span class="sounds">ha'ru</span>, <em>den</em> → <span class="sounds">'n</span>.</details></li>
+    <li>Spot the error: «Han har spise middag.»
+      <details><summary>Answer</summary>After <em>har</em> you need the participle, not the infinitive: <span class="no-text">Han har spist middag.</span></details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-01.html">← Lesson 1: Word order</a>
+    <a href="lesson-03.html">Next: Regular past tense →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

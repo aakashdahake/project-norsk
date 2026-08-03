@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word order master page | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="irregular-verbs.html">📚 Irregular verbs</a>
+    <a href="spoken-norwegian.html">🎧 Spoken Norwegian cheat-sheet</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-ref">REF</span>
+  <h1>Word order master page</h1>
+  <p class="lesson-intro">One rule (V2), one field schema, one exception (subordinate clauses) — that's the whole Norwegian word-order system. This page is the permanent reference behind lessons 1, 17 and 19: come back here whenever a sentence "sounds foreign" and you can't say why.</p>
+</header>
+
+<section>
+  <h2>The V2 rule</h2>
+  <p>In every Norwegian <strong>main clause</strong>, the conjugated verb is the <strong>second element</strong> — not the second word, the second <em>building block</em>. Put anything else first (a time phrase, a place, an object, a whole subordinate clause) and the subject moves to third position, right after the verb. This flip is called <strong>inversion</strong>, and failing to do it is the number-one giveaway of an English speaker.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Position 1 (anything)</th><th>Verb — position 2</th><th>Subject</th><th>Rest</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg</td><td class="no-text">leser</td><td>—</td><td class="no-text">avisen om morgenen.</td><td>I read the paper in the morning.</td></tr>
+    <tr><td class="no-text">Om morgenen</td><td class="no-text">leser</td><td class="no-text">jeg</td><td class="no-text">avisen.</td><td>In the morning I read the paper.</td></tr>
+    <tr><td class="no-text">Avisen</td><td class="no-text">leser</td><td class="no-text">jeg</td><td class="no-text">om morgenen.</td><td>The paper, I read in the morning.</td></tr>
+    <tr><td class="no-text">Da jeg kom hjem,</td><td class="no-text">var</td><td class="no-text">huset</td><td class="no-text">tomt.</td><td>When I came home, the house was empty.</td></tr>
+    <tr><td class="no-text">Kanskje</td><td class="no-text">kommer</td><td class="no-text">hun</td><td class="no-text">senere.</td><td>Maybe she'll come later.</td></tr>
+  </table></div>
+  <p>Note the fourth row: a whole subordinate clause (<span class="no-text">Da jeg kom hjem</span>) counts as <em>one</em> element in position 1 — so the main verb still comes immediately after the comma.</p>
+</section>
+
+<section>
+  <h2>The full main-clause schema (setningsskjema)</h2>
+  <p>Norwegian grammars describe the main clause as a row of fields. Every main clause in the language fits this table — internalize it and you can both build and <em>parse</em> any sentence:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Forfelt<br><em>(first slot)</em></th><th>Verb 1<br><em>(conjugated)</em></th><th>Subject<br><em>(if not first)</em></th><th>Adverb<br><em>(ikke etc.)</em></th><th>Verb 2<br><em>(infinitive/participle)</em></th><th>Object</th><th>Adverbial<br><em>(place, time)</em></th></tr>
+    <tr><td class="no-text">Jeg</td><td class="no-text">skal</td><td>—</td><td class="no-text">ikke</td><td class="no-text">kjøpe</td><td class="no-text">bil</td><td class="no-text">i år.</td></tr>
+    <tr><td class="no-text">I år</td><td class="no-text">skal</td><td class="no-text">jeg</td><td class="no-text">ikke</td><td class="no-text">kjøpe</td><td class="no-text">bil.</td><td>—</td></tr>
+    <tr><td class="no-text">Hun</td><td class="no-text">har</td><td>—</td><td class="no-text">aldri</td><td class="no-text">vært</td><td>—</td><td class="no-text">i Tromsø.</td></tr>
+    <tr><td class="no-text">Derfor</td><td class="no-text">kan</td><td class="no-text">vi</td><td class="no-text">dessverre ikke</td><td class="no-text">komme</td><td>—</td><td class="no-text">på fredag.</td></tr>
+    <tr><td class="no-text">Nå</td><td class="no-text">leser</td><td class="no-text">barna</td><td>—</td><td>—</td><td class="no-text">bøkene sine</td><td class="no-text">på rommet.</td></tr>
+  </table></div>
+  <p>English glosses, in order: <em>I'm not going to buy a car this year. / This year I'm not going to buy a car. / She has never been to Tromsø. / That's why we unfortunately can't come on Friday. / Now the kids are reading their books in their room.</em></p>
+  <div class="box box-tips">
+    <span class="box-title">💡 What lives in the "Adverb" slot</span>
+    <p>The mid-field adverbs: <span class="no-text">ikke, aldri, alltid, ofte, gjerne, dessverre, egentlig, kanskje, nok, jo, vel</span>. In a main clause they come <strong>after the conjugated verb</strong> (and after the subject if the sentence is inverted): <span class="no-text">Jeg drikker <u>ikke</u> kaffe</span>, <span class="no-text">Nå drikker jeg <u>aldri</u> kaffe</span>. Keep this in mind for the subordinate-clause switch below — the whole contrast lives in this one slot.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Subordinate clauses: ikke jumps BEFORE the verb</h2>
+  <p>A subordinate clause (introduced by <span class="no-text">at, fordi, hvis, når</span>…) does <strong>not</strong> follow V2. The order is fixed — conjunction, subject, <strong>adverb</strong>, verb:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Conjunction</th><th>Subject</th><th>Adverb (ikke)</th><th>Verb(s)</th><th>Rest</th><th>English</th></tr>
+    <tr><td class="no-text">… fordi</td><td class="no-text">jeg</td><td class="no-text">ikke</td><td class="no-text">kan</td><td class="no-text">komme.</td><td>… because I can't come.</td></tr>
+    <tr><td class="no-text">… at</td><td class="no-text">hun</td><td class="no-text">aldri</td><td class="no-text">har vært</td><td class="no-text">der.</td><td>… that she has never been there.</td></tr>
+    <tr><td class="no-text">… hvis</td><td class="no-text">du</td><td class="no-text">ikke</td><td class="no-text">vil</td><td>—</td><td>… if you don't want to.</td></tr>
+    <tr><td class="no-text">… selv om</td><td class="no-text">vi</td><td class="no-text">egentlig ikke</td><td class="no-text">har</td><td class="no-text">tid.</td><td>… even though we don't really have time.</td></tr>
+  </table></div>
+  <p>Compare directly — same words, opposite order of <span class="no-text">ikke</span> and verb:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Main clause</th><th>Subordinate clause</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg kan <u>ikke</u> komme.</td><td class="no-text">Jeg sa at jeg <u>ikke</u> kan komme.</td><td>I can't come. / I said that I can't come.</td></tr>
+    <tr><td class="no-text">Hun kommer <u>ikke</u> i dag.</td><td class="no-text">Hun blir hjemme fordi hun <u>ikke</u> er frisk.</td><td>She's not coming today. / She's staying home because she's not well.</td></tr>
+    <tr><td class="no-text">Det regner <u>ikke</u>.</td><td class="no-text">Vi går ut hvis det <u>ikke</u> regner.</td><td>It's not raining. / We'll go out if it doesn't rain.</td></tr>
+  </table></div>
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The B1/B2 shibboleth</span>
+    <p>Getting <span class="no-text">ikke</span> right in subordinate clauses is what separates intermediate from advanced speakers. Drill the pair: <span class="no-text">«Jeg kommer ikke»</span> but <span class="no-text">«… fordi jeg ikke kommer»</span>. And remember: when the <em>whole</em> subordinate clause stands first, the main clause after it still inverts — <span class="no-text">Hvis det ikke regner, <u>går vi</u> ut.</span></p>
+  </div>
+
+  <h3>The subordinating conjunctions (V2 does not apply after these)</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Conjunction</th><th>Meaning</th><th>Example</th><th>English</th></tr>
+    <tr><td class="no-text">at</td><td>that</td><td class="no-text">Jeg tror at det ikke stemmer.</td><td>I think that it isn't right.</td></tr>
+    <tr><td class="no-text">om</td><td>whether / if</td><td class="no-text">Hun spurte om jeg kunne hjelpe.</td><td>She asked whether I could help.</td></tr>
+    <tr><td class="no-text">fordi</td><td>because</td><td class="no-text">Vi ble hjemme fordi det regnet.</td><td>We stayed home because it was raining.</td></tr>
+    <tr><td class="no-text">hvis</td><td>if (condition)</td><td class="no-text">Si fra hvis du ikke rekker det.</td><td>Let me know if you won't make it.</td></tr>
+    <tr><td class="no-text">når</td><td>when (present/future/repeated)</td><td class="no-text">Ring meg når du er framme.</td><td>Call me when you've arrived.</td></tr>
+    <tr><td class="no-text">da</td><td>when (single event in the past)</td><td class="no-text">Da vi bodde i Bergen, regnet det mye.</td><td>When we lived in Bergen, it rained a lot.</td></tr>
+    <tr><td class="no-text">selv om</td><td>even though</td><td class="no-text">Vi gikk tur selv om det snødde.</td><td>We went for a walk even though it was snowing.</td></tr>
+    <tr><td class="no-text">mens</td><td>while</td><td class="no-text">Han lagde middag mens jeg jobbet.</td><td>He made dinner while I worked.</td></tr>
+    <tr><td class="no-text">før</td><td>before</td><td class="no-text">Spis før du går.</td><td>Eat before you leave.</td></tr>
+    <tr><td class="no-text">etter at</td><td>after</td><td class="no-text">Etter at de flyttet, ble det stille.</td><td>After they moved, it became quiet.</td></tr>
+    <tr><td class="no-text">siden</td><td>since (time or reason)</td><td class="no-text">Siden du først spør, kan jeg forklare.</td><td>Since you ask, I can explain.</td></tr>
+    <tr><td class="no-text">dersom</td><td>if (formal hvis)</td><td class="no-text">Dersom du ikke svarer, ringer vi igjen.</td><td>If you do not reply, we will call again.</td></tr>
+  </table></div>
+  <div class="box box-tips">
+    <span class="box-title">💡 når vs da — the classic pair</span>
+    <p>Both mean "when". <span class="no-text">da</span> = one specific occasion in the past (<span class="no-text">da jeg var barn</span> — when I was a child). <span class="no-text">når</span> = future, or repeated/habitual events in any tense (<span class="no-text">når jeg var i Oslo, tok jeg alltid trikken</span> — whenever I was in Oslo…). The school mnemonic: <em>«den gang da, hver gang når»</em> — "that one time: da, every time: når".</p>
+  </div>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <h3>Yes/no questions: verb first (inversion, no helper "do")</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Statement</th><th>Question</th><th>English</th></tr>
+    <tr><td class="no-text">Du snakker norsk.</td><td class="no-text">Snakker du norsk?</td><td>Do you speak Norwegian?</td></tr>
+    <tr><td class="no-text">Hun har vært her.</td><td class="no-text">Har hun vært her?</td><td>Has she been here?</td></tr>
+    <tr><td class="no-text">Vi skal dra nå.</td><td class="no-text">Skal vi dra nå?</td><td>Shall we leave now?</td></tr>
+    <tr><td class="no-text">Det er ledig her.</td><td class="no-text">Er det ledig her?</td><td>Is this seat free?</td></tr>
+  </table></div>
+  <p>English inserts "do/does/did"; Norwegian never does — it just flips verb and subject. Answer a negative question with <span class="no-text">jo</span>, not <span class="no-text">ja</span>: <span class="no-text">«Kommer du ikke?» «Jo!»</span> ("Aren't you coming?" "Yes I am!").</p>
+
+  <h3>Question-word questions: question word, then verb, then subject</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Question word</th><th>Example</th><th>English</th></tr>
+    <tr><td class="no-text">Hva</td><td class="no-text">Hva gjør du?</td><td>What are you doing?</td></tr>
+    <tr><td class="no-text">Hvor</td><td class="no-text">Hvor bor du?</td><td>Where do you live?</td></tr>
+    <tr><td class="no-text">Hvem</td><td class="no-text">Hvem kommer i kveld?</td><td>Who's coming tonight?</td></tr>
+    <tr><td class="no-text">Hvorfor</td><td class="no-text">Hvorfor sa du ikke det?</td><td>Why didn't you say so?</td></tr>
+    <tr><td class="no-text">Hvordan</td><td class="no-text">Hvordan kom du deg hit?</td><td>How did you get here?</td></tr>
+    <tr><td class="no-text">Når</td><td class="no-text">Når begynner møtet?</td><td>When does the meeting start?</td></tr>
+    <tr><td class="no-text">Hvilken/hvilket/hvilke</td><td class="no-text">Hvilken buss tar du?</td><td>Which bus do you take?</td></tr>
+  </table></div>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 What questions sound like in real speech</span>
+    <p>The h in question words is silent (<span class="sounds">va, vor, vem</span>), and <span class="no-text">du</span> glues onto the verb: <span class="no-text">Hva gjør du?</span> → <span class="sounds">va jør'u?</span>, <span class="no-text">Hvor bor du?</span> → <span class="sounds">vor bor'u?</span>. Also, an <em>indirect</em> question keeps subordinate order — <span class="no-text">Vet du <u>når møtet begynner</u>?</span> (not <em>når begynner møtet</em> inside the clause). Details on the <a href="spoken-norwegian.html">spoken Norwegian cheat-sheet</a>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>The classic traps</h2>
+  <div class="table-wrap"><table>
+    <tr><th>❌ Wrong</th><th>✅ Right</th><th>Why</th></tr>
+    <tr><td class="no-text">I morgen jeg skal jobbe.</td><td class="no-text">I morgen skal jeg jobbe.</td><td>V2: time phrase first → verb second, subject third. English "Tomorrow I will…" doesn't invert; Norwegian must.</td></tr>
+    <tr><td class="no-text">… fordi jeg kan ikke komme.</td><td class="no-text">… fordi jeg ikke kan komme.</td><td>Subordinate clause: <span class="no-text">ikke</span> goes <em>before</em> the verb, not after.</td></tr>
+    <tr><td class="no-text">Hvis det ikke regner, vi går ut.</td><td class="no-text">Hvis det ikke regner, går vi ut.</td><td>The subordinate clause fills position 1 of the main clause → the main verb must come next (inversion).</td></tr>
+    <tr><td class="no-text">Liker du kaffe? — Ja, jeg liker.</td><td class="no-text">Ja, jeg liker det. / Ja, det gjør jeg.</td><td>Norwegian needs the object (<span class="no-text">det</span>) or the pro-verb <span class="no-text">gjør</span>; a bare "I like" is incomplete.</td></tr>
+    <tr><td class="no-text">Jeg vet ikke når kommer han.</td><td class="no-text">Jeg vet ikke når han kommer.</td><td>Indirect question = subordinate clause = no inversion inside it.</td></tr>
+    <tr><td class="no-text">Kanskje hun kommer senere.*</td><td class="no-text">Kanskje kommer hun senere.</td><td><span class="no-text">Kanskje</span> counts as position 1 → verb next. (*Heard in casual speech, but inverted order is the safe standard.)</td></tr>
+    <tr><td class="no-text">Han spurte om kunne jeg hjelpe.</td><td class="no-text">Han spurte om jeg kunne hjelpe.</td><td><span class="no-text">om</span> opens a subordinate clause: subject before verb, always.</td></tr>
+    <tr><td class="no-text">Jeg alltid drikker kaffe om morgenen.</td><td class="no-text">Jeg drikker alltid kaffe om morgenen.</td><td>Mid-field adverbs (<span class="no-text">alltid, ofte, aldri</span>) come after the verb in a main clause — English puts them before ("I always drink").</td></tr>
+  </table></div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Word order as a listening tool</span>
+    <p>This schema isn't just for producing correct sentences — it's a <strong>parsing machine</strong>. In fast speech, once you catch the first stressed element, you know the verb is next; catch <span class="no-text">fordi/at/hvis</span> and you know a subject is coming, then possibly a tiny <span class="sounds">'ke</span>, then the verb. Predicting the slot before the sound arrives is precisely what native listeners do — and it's learnable. Pair this page with the <a href="spoken-norwegian.html">spoken Norwegian cheat-sheet</a> and the <a href="irregular-verbs.html">irregular verbs table</a> (so the verb forms themselves are instantly recognizable).</p>
+  </div>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="irregular-verbs.html">📚 Irregular verbs</a>
+    <a href="spoken-norwegian.html">🎧 Spoken Norwegian cheat-sheet</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

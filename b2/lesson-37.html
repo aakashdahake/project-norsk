@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 37: Complex sentence architecture | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="../b1/lesson-36.html">← B1: Idioms 1</a>
+    <a href="lesson-38.html">Next: Conditional &amp; hypothetical →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b2">B2</span>
+  <h1>Lesson 37: Complex sentence architecture</h1>
+  <p class="lesson-intro">Real spoken Norwegian isn't one clause at a time — it's clauses <em>inside</em> clauses, delivered fast. This lesson teaches you to build nested sentences yourself and, more importantly, to <strong>parse them in real time</strong> when they fly past you.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <h3>1. Clauses inside clauses</h3>
+  <p>A subordinate clause can contain another subordinate clause. Each subjunction (<span class="no-text">at, om, hvis, fordi, som, når…</span>) opens a new "box". Remember the subordinate-clause rule: <strong>ikke</strong> (and other sentence adverbs) come <em>before</em> the verb inside the box.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Han sa at han ikke visste om hun kom.</td><td>He said that he didn't know whether she was coming.</td></tr>
+    <tr><td class="no-text">Jeg tror at hun mener at vi bør vente.</td><td>I think (that) she means that we should wait.</td></tr>
+    <tr><td class="no-text">Hvis du ser mannen som bor i tredje etasje, kan du hilse fra meg.</td><td>If you see the man who lives on the third floor, you can say hi from me.</td></tr>
+    <tr><td class="no-text">Hun spurte om jeg husket hva han hadde sagt.</td><td>She asked if I remembered what he had said.</td></tr>
+  </table></div>
+  <p>Notice the third example: a <strong>relative clause</strong> (<span class="no-text">som bor i tredje etasje</span>) sits <em>inside</em> a <strong>conditional clause</strong> (<span class="no-text">hvis du ser…</span>). Boxes within boxes — completely normal in everyday speech.</p>
+
+  <h3>2. Fronted subordinate clauses and the comma</h3>
+  <p>When a whole subordinate clause comes first, it counts as <strong>position 1</strong> of the main clause. So the main verb comes immediately after — inversion, exactly like the V2 rule from Lesson 1. In writing, you put a <strong>comma after the fronted clause</strong>; when the clause comes last, there's normally no comma.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Hvis du kommer, blir jeg glad.</td><td>If you come, I'll be happy.</td></tr>
+    <tr><td class="no-text">Jeg blir glad hvis du kommer.</td><td>I'll be happy if you come.</td></tr>
+    <tr><td class="no-text">Selv om det regnet, gikk vi tur.</td><td>Even though it was raining, we went for a walk.</td></tr>
+    <tr><td class="no-text">Da hun endelig ringte, hadde jeg allerede lagt meg.</td><td>When she finally called, I had already gone to bed.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>After a fronted clause, English speakers forget to invert: <em>«Hvis du kommer, jeg blir glad»</em> ❌. The whole <em>hvis</em>-clause is element number one, so the verb must come next: <span class="no-text">«Hvis du kommer, blir jeg glad»</span> ✅. Same trap with <em>ikke</em> inside the box: <em>«Han sa at han visste ikke»</em> ❌ → <span class="no-text">«Han sa at han ikke visste»</span> ✅.</p>
+  </div>
+
+  <h3>3. Infinitive constructions — the elegant shortcut</h3>
+  <p>Where English uses "-ing" or a full clause, Norwegian loves a preposition + <span class="no-text">å</span> + infinitive. These only work when the (implied) subject is the same in both halves.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg tar bussen for å spare tid.</td><td>I take the bus (in order) to save time.</td></tr>
+    <tr><td class="no-text">Han gikk uten å si et ord.</td><td>He left without saying a word.</td></tr>
+    <tr><td class="no-text">Etter å ha bodd her i fem år forstår jeg fortsatt ikke alt.</td><td>After having lived here five years, I still don't understand everything.</td></tr>
+    <tr><td class="no-text">Du lærer mest ved å høre på ekte samtaler.</td><td>You learn the most by listening to real conversations.</td></tr>
+    <tr><td class="no-text">I stedet for å klage burde vi gjøre noe med det.</td><td>Instead of complaining, we should do something about it.</td></tr>
+  </table></div>
+
+  <h3>4. Som om + past tense</h3>
+  <p><span class="no-text">Som om</span> ("as if") takes the <strong>past tense</strong> when the comparison is unreal or hypothetical:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg husker det som om det var i går.</td><td>I remember it as if it were yesterday.</td></tr>
+    <tr><td class="no-text">Han oppfører seg som om han eide stedet.</td><td>He acts as if he owned the place.</td></tr>
+    <tr><td class="no-text">Det føltes som om tiden hadde stoppet.</td><td>It felt as if time had stopped.</td></tr>
+  </table></div>
+
+  <h3>5. Parsing strategy: find the finite verbs</h3>
+  <p>When a long sentence rushes past: <strong>1)</strong> catch the finite (tense-carrying) verbs — each one marks a clause; <strong>2)</strong> catch the subjunctions (<span class="no-text">at, om, hvis, som, fordi, mens, etter at, selv om</span>) — each opens a box; <strong>3)</strong> the first verb <em>not</em> inside a box is your main verb. Try it:</p>
+  <p class="no-text">Læreren sa at elevene som ikke hadde levert oppgaven, måtte bli igjen etter at timen var ferdig.</p>
+  <p>Finite verbs: <span class="no-text">sa – hadde – måtte – var</span> → four clauses. Main clause: <span class="no-text">Læreren sa</span>. Everything else hangs off <span class="no-text">at</span>, <span class="no-text">som</span> and <span class="no-text">etter at</span>: <em>The teacher said that the pupils who hadn't handed in the assignment had to stay behind after the class was over.</em></p>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">at</td><td>that (introducing a clause)</td><td class="sounds">att / a</td></tr>
+    <tr><td class="no-text">om</td><td>whether / if</td><td class="sounds">åm</td></tr>
+    <tr><td class="no-text">hvis</td><td>if (condition)</td><td class="sounds">viss</td></tr>
+    <tr><td class="no-text">selv om</td><td>even though</td><td class="sounds">sell åm / sellåm</td></tr>
+    <tr><td class="no-text">fordi</td><td>because</td><td class="sounds">får-di / fårdi</td></tr>
+    <tr><td class="no-text">etter at</td><td>after (+ clause)</td><td class="sounds">ette att</td></tr>
+    <tr><td class="no-text">for å</td><td>in order to</td><td class="sounds">får å</td></tr>
+    <tr><td class="no-text">uten å</td><td>without (-ing)</td><td class="sounds">utn å</td></tr>
+    <tr><td class="no-text">i stedet for å</td><td>instead of (-ing)</td><td class="sounds">i ste-de får å / isteden får å</td></tr>
+    <tr><td class="no-text">som om</td><td>as if</td><td class="sounds">såmm åm</td></tr>
+    <tr><td class="no-text">Det kommer an på om…</td><td>It depends on whether…</td><td class="sounds">de kåmmer an på åm</td></tr>
+    <tr><td class="no-text">Poenget er at…</td><td>The point is that…</td><td class="sounds">po-enge er att</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: The misunderstanding at work</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Du, hørte du at Morten sa at han ikke visste om prosjektet fortsetter?</span>
+      <span class="en">Hey, did you hear that Morten said he didn't know whether the project is continuing?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Nei, seriøst? Jeg trodde jo at alt var avklart før sommeren.</span>
+      <span class="en">No, seriously? I thought everything had been settled before the summer.</span></p>
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Det trodde vi alle. Men hvis det de sier i ledergruppa stemmer, blir det kutt til høsten.</span>
+      <span class="en">We all thought so. But if what they're saying in the management group is true, there'll be cuts this autumn.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Altså, i stedet for å spekulere burde vi vel bare spørre sjefen rett ut?</span>
+      <span class="en">I mean, instead of speculating we should probably just ask the boss straight out?</span></p>
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Jeg prøvde da! Hun svarte uten å si noe konkret, som om hun ikke hadde lov til å snakke om det.</span>
+      <span class="en">I did try! She answered without saying anything concrete, as if she wasn't allowed to talk about it.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Typisk. Etter å ha jobbet her i tre år vet jeg at det betyr at noe er på gang.</span>
+      <span class="en">Typical. After working here three years, I know that means something is going on.</span></p>
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Ja, ikke sant? Vel — dersom vi ikke hører noe innen fredag, tar jeg det opp på møtet.</span>
+      <span class="en">Right? Well — if we don't hear anything by Friday, I'll bring it up at the meeting.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Gjør det, altså. Poenget er at folk begynner å bli urolige.</span>
+      <span class="en">Do that, really. The point is that people are starting to get uneasy.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: how nested sentences get compressed</span>
+    <p><span class="no-text">at</span> shrinks to a bare <span class="sounds">att</span> or even <span class="sounds">a</span>: «Han sa at han ikke visste» → <span class="sounds">han sa a-n ikke visste</span>. <span class="no-text">hvis</span> is nearly always <span class="sounds">viss</span>. And the relative pronoun <span class="no-text">som</span> is often <em>dropped</em> when it's the object: <span class="no-text">boka (som) jeg leste</span> → <span class="sounds">boka jeg leste</span> — so a new clause can start with no warning word at all.</p>
+    <p>Your best real-time anchor is the verbs. In «<span class="sounds">viss du ser han som bor i tredje, kan-u hilse fra meg</span>», hearing <span class="sounds">kan</span> right after the comma tells you the <em>hvis</em>-box just closed and the main clause is starting. Train yourself to feel that click.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>The bracket drill:</strong> take a long sentence from an NRK article and literally draw brackets around each clause, one per finite verb. After 20 sentences on paper, your ear starts doing it automatically in speech.</p>
+    <p><strong>Production shortcut:</strong> when you're unsure how to nest, use an infinitive construction instead — <span class="no-text">for å, uten å, ved å, etter å ha</span> — they're shorter, always correct when the subject is the same, and they make you sound <em>more</em> fluent, not less.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Combine into one sentence with <span class="no-text">at … om</span>: «Han sa noe. Han visste ikke. Kommer hun?»
+      <details><summary>Answer</summary><span class="no-text">Han sa at han ikke visste om hun kom.</span> (Note <em>ikke</em> before <em>visste</em> inside the <em>at</em>-clause.)</details></li>
+    <li>Fix the word order: «Hvis det blir fint vær, vi drar til stranda.»
+      <details><summary>Answer</summary><span class="no-text">Hvis det blir fint vær, drar vi til stranda.</span> The fronted clause is position 1, so the verb comes next.</details></li>
+    <li>Fix the word order: «Hun sa at hun kunne ikke komme.»
+      <details><summary>Answer</summary><span class="no-text">Hun sa at hun ikke kunne komme.</span> Sentence adverbs go before the verb in subordinate clauses.</details></li>
+    <li>Rewrite with an infinitive construction: «Han sa ingenting da han gikk.» (uten å)
+      <details><summary>Answer</summary><span class="no-text">Han gikk uten å si noe.</span></details></li>
+    <li>Rewrite with <span class="no-text">etter å ha</span>: «Da jeg hadde sett filmen, leste jeg boka.»
+      <details><summary>Answer</summary><span class="no-text">Etter å ha sett filmen leste jeg boka.</span></details></li>
+    <li>Count the clauses (find the finite verbs): «Hun fortalte at naboen som flyttet inn i fjor, klager fordi det er for mye støy.»
+      <details><summary>Answer</summary>Four clauses: <span class="no-text">fortalte</span> (main), <span class="no-text">flyttet</span> (som-clause), <span class="no-text">klager</span> (at-clause), <span class="no-text">er</span> (fordi-clause).</details></li>
+    <li>Translate: "He talks as if he knew everything." (vite)
+      <details><summary>Answer</summary><span class="no-text">Han snakker som om han visste alt.</span> Past tense after <em>som om</em> for the unreal comparison.</details></li>
+    <li>Translate using a nested structure: "If you meet the woman who owns the shop, you can ask whether they're open on Sunday."
+      <details><summary>Answer</summary><span class="no-text">Hvis du møter kvinnen som eier butikken, kan du spørre om de har åpent på søndag.</span></details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../b1/lesson-36.html">← B1: Idioms 1</a>
+    <a href="lesson-38.html">Next: Conditional &amp; hypothetical →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

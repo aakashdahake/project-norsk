@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 8: Pronouns &amp; possessives | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-07.html">← Lesson 7: Adjective agreement</a>
+    <a href="lesson-09.html">Next: Prepositions of place &amp; time →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a2">A2</span>
+  <h1>Lesson 8: Pronouns &amp; possessives</h1>
+  <p class="lesson-intro">Who did what to whom, and whose stuff is it? Norwegian pronouns are simple on paper, but in speech <span class="no-text">de</span> and <span class="no-text">dem</span> collapse into each other, possessives jump <em>behind</em> the noun (<span class="no-text">boka mi</span>), and the little word <span class="no-text">sin</span> carries a meaning English can't even express.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <h3>Subject and object forms</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Subject</th><th>Object</th><th>English</th></tr>
+    <tr><td class="no-text">jeg</td><td class="no-text">meg</td><td>I / me</td></tr>
+    <tr><td class="no-text">du</td><td class="no-text">deg</td><td>you / you (singular)</td></tr>
+    <tr><td class="no-text">han</td><td class="no-text">ham (or han)</td><td>he / him</td></tr>
+    <tr><td class="no-text">hun</td><td class="no-text">henne</td><td>she / her</td></tr>
+    <tr><td class="no-text">den / det</td><td class="no-text">den / det</td><td>it (en-word / et-word)</td></tr>
+    <tr><td class="no-text">vi</td><td class="no-text">oss</td><td>we / us</td></tr>
+    <tr><td class="no-text">dere</td><td class="no-text">dere</td><td>you (plural)</td></tr>
+    <tr><td class="no-text">de</td><td class="no-text">dem</td><td>they / them</td></tr>
+  </table></div>
+  <p>Two things to know about the last row. First, <span class="no-text">de</span> is pronounced <span class="sounds">di</span> — never like English "de". Second, spoken Norwegian very often uses <span class="no-text">de</span> for both subject and object (<span class="sounds">«Jeg så di i går»</span>), and many speakers mix them freely. In writing, keep them apart: <span class="no-text">De så meg. Jeg så dem.</span></p>
+
+  <h3>Possessives agree with the THING owned</h3>
+  <p>The possessive changes form to match the gender and number of the thing that is owned — not the owner:</p>
+  <div class="table-wrap"><table>
+    <tr><th>en-word</th><th>ei-word</th><th>et-word</th><th>plural</th><th>English</th></tr>
+    <tr><td class="no-text">min</td><td class="no-text">mi</td><td class="no-text">mitt</td><td class="no-text">mine</td><td>my</td></tr>
+    <tr><td class="no-text">din</td><td class="no-text">di</td><td class="no-text">ditt</td><td class="no-text">dine</td><td>your (sg.)</td></tr>
+    <tr><td class="no-text">sin</td><td class="no-text">si</td><td class="no-text">sitt</td><td class="no-text">sine</td><td>his/her/their own</td></tr>
+    <tr><td class="no-text">vår</td><td class="no-text">vår</td><td class="no-text">vårt</td><td class="no-text">våre</td><td>our</td></tr>
+    <tr><td class="no-text">hans / hennes / deres</td><td class="no-text">hans / hennes / deres</td><td class="no-text">hans / hennes / deres</td><td class="no-text">hans / hennes / deres</td><td>his / her / your (pl.) &amp; their (never change form)</td></tr>
+  </table></div>
+
+  <h3>After or before the noun?</h3>
+  <p>The neutral, everyday pattern puts the possessive <strong>after</strong> the noun, with the noun in the <strong>definite</strong> form. Putting it before the noun (indefinite form) adds emphasis or sounds formal:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">boka mi</td><td>my book (the normal way to say it)</td></tr>
+    <tr><td class="no-text">min bok</td><td>MY book (emphasis: mine, not yours — or formal style)</td></tr>
+    <tr><td class="no-text">bilen din, huset ditt, barna dine</td><td>your car, your house, your children</td></tr>
+    <tr><td class="no-text">Er det din kopp eller min?</td><td>Is that your cup or mine?</td></tr>
+  </table></div>
+
+  <h3>sin/si/sitt/sine — the reflexive possessive</h3>
+  <p>When the owner is the <strong>subject of the same clause</strong>, use <span class="no-text">sin</span> (agreeing with the thing owned). Use <span class="no-text">hans/hennes/deres</span> only when the owner is <em>someone else</em>. English "his" is ambiguous — Norwegian is not:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Han tok bilen sin.</td><td>He took his (own) car.</td></tr>
+    <tr><td class="no-text">Han tok bilen hans.</td><td>He took his (some other man's) car.</td></tr>
+    <tr><td class="no-text">Hun ringte moren sin.</td><td>She called her (own) mother.</td></tr>
+    <tr><td class="no-text">Hun ringte moren hennes.</td><td>She called her (another woman's) mother.</td></tr>
+    <tr><td class="no-text">De solgte huset sitt.</td><td>They sold their (own) house.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Using <em>hans/hennes</em> about the subject's own things: <em>«Per vasker bilen hans»</em> means Per is washing <strong>someone else's</strong> car — probably not what you meant! Say <span class="no-text">«Per vasker bilen sin»</span> ✅ for his own car. Mirror trap: <em>sin</em> can never be part of the subject itself — "His car is red" is <span class="no-text">«Bilen hans er rød»</span>, never <em>«Bilen sin er rød»</em> ❌.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">jeg / meg</td><td>I / me</td><td class="sounds">jæ / mæ (also «mei»)</td></tr>
+    <tr><td class="no-text">du / deg</td><td>you / you</td><td class="sounds">du / dæ (also «dei»)</td></tr>
+    <tr><td class="no-text">de / dem</td><td>they / them</td><td class="sounds">di / dem</td></tr>
+    <tr><td class="no-text">Jeg så ham i går.</td><td>I saw him yesterday.</td><td class="sounds">jæ så'n i gåår</td></tr>
+    <tr><td class="no-text">boka mi</td><td>my book</td><td class="sounds">booka mi</td></tr>
+    <tr><td class="no-text">kjæresten min</td><td>my boyfriend/girlfriend</td><td class="sounds">sjæærsten min</td></tr>
+    <tr><td class="no-text">Er den din?</td><td>Is that one yours?</td><td class="sounds">æ den diin?</td></tr>
+    <tr><td class="no-text">Det er ikke min feil.</td><td>It's not my fault.</td><td class="sounds">de e 'ke min fæil</td></tr>
+    <tr><td class="no-text">Hils moren din!</td><td>Say hi to your mother!</td><td class="sounds">hils moorn din</td></tr>
+    <tr><td class="no-text">Han glemte nøklene sine.</td><td>He forgot his keys.</td><td class="sounds">han glemte nøklene siine</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Whose jacket is this?</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Mari:</span>
+      <span class="no">Hvem sin jakke er dette, da?</span>
+      <span class="en">Whose jacket is this, then?</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Ikke min, i hvert fall. Min ligger i gangen.</span>
+      <span class="en">Not mine, anyway. Mine is in the hallway.</span></p>
+    <p class="line"><span class="speaker">Mari:</span>
+      <span class="no">Kanskje det er jakka til Emma? Hun glemmer jo alltid tingene sine.</span>
+      <span class="en">Maybe it's Emma's jacket? She always forgets her things.</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Nei, jakka hennes er blå. Denne er jo svart.</span>
+      <span class="en">No, her jacket is blue. This one is black.</span></p>
+    <p class="line"><span class="speaker">Mari:</span>
+      <span class="no">Å, vent litt — det er vel broren din sin?</span>
+      <span class="en">Oh, wait a second — it's your brother's, isn't it?</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Ja, faktisk! Han var her i går med kjæresten sin.</span>
+      <span class="en">Yes, actually! He was here yesterday with his girlfriend.</span></p>
+    <p class="line"><span class="speaker">Mari:</span>
+      <span class="no">Typisk ham, altså. Kan du gi den til ham?</span>
+      <span class="en">Typical him. Can you give it to him?</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Jeg skal treffe dem på lørdag, så da tar jeg den med.</span>
+      <span class="en">I'm meeting them on Saturday, so I'll bring it then.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: pronouns shrink and stick</span>
+    <p><span class="no-text">Jeg</span> and <span class="no-text">meg/deg</span> come out as <span class="sounds">jæ, mæ, dæ</span> in Oslo speech. <span class="no-text">Han</span> and <span class="no-text">ham</span> both usually sound like a clitic <span class="sounds">'n</span> glued to the verb: <span class="no-text">Jeg så ham</span> → <span class="sounds">jæ så'n</span>, <span class="no-text">Har du sett han?</span> → <span class="sounds">har'u sett'n?</span>. If a verb seems to end in an extra "-n", that's "him".</p>
+    <p><span class="no-text">De</span> and <span class="no-text">dem</span> are the big one: <em>de</em> is always <span class="sounds">di</span>, and many speakers say <span class="sounds">dem</span> for both, or <span class="sounds">di</span> for both — so don't rely on hearing the difference. Context tells you who's subject. Also note spoken possession with <span class="no-text">sin</span> after names: <span class="sounds">«Emma sin jakke»</span> = Emma's jacket ("garpegenitiv") — extremely common in speech.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>The sin test:</strong> ask "does it belong to the person doing the verb?" Yes → <em>sin/si/sitt/sine</em>. No → <em>hans/hennes/deres</em>. One-line memory hook: <em>«sin = his own sin»</em> — you only own your own sins.</p>
+    <p><strong>Noun-first habit:</strong> train yourself to say <em>bilen min, boka mi, huset mitt</em> — possessive last. If you always say <em>min bil</em>, you'll sound like a textbook, and worse: you won't recognize the normal pattern at speed when you hear it.</p>
+    <p><strong>deres does triple duty:</strong> it means both "your (plural)" and "their" — <span class="no-text">Er dette deres?</span> can be "Is this yours?" (to a group) or "Is this theirs?". Context decides; don't panic when you hear it.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Choose the right pronoun or possessive, then check your answer.</p>
+  <ol class="practice">
+    <li>Kan du hjelpe ______ (I/me)?
+      <details><summary>Answer</summary><span class="no-text">Kan du hjelpe meg?</span> — object form after the verb.</details></li>
+    <li>______ (they) kommer i kveld, så jeg skal lage middag til ______ (them).
+      <details><summary>Answer</summary><span class="no-text">De kommer i kveld, så jeg skal lage middag til dem.</span> — both sound like <span class="sounds">di/dem</span> in speech, but writing keeps them apart.</details></li>
+    <li>Translate: "my house, my cabin (hytte), my parents" — using the everyday word order.
+      <details><summary>Answer</summary><span class="no-text">huset mitt, hytta mi, foreldrene mine</span> — definite noun + possessive, which agrees with each noun.</details></li>
+    <li>Per og kona ______ (his own) skal flytte til Trondheim.
+      <details><summary>Answer</summary><span class="no-text">Per og kona si …</span> is wrong here! The owner (Per) is not the subject of a verb yet — inside a subject you must use <span class="no-text">hans</span>: <span class="no-text">Per og kona hans skal flytte til Trondheim.</span></details></li>
+    <li>Explain the difference: «Hun tok mobilen sin» vs «Hun tok mobilen hennes».
+      <details><summary>Answer</summary><span class="no-text">mobilen sin</span> = her <strong>own</strong> phone (owner = subject). <span class="no-text">mobilen hennes</span> = another woman's phone.</details></li>
+    <li>Translate: "They sold their house and bought a boat." (selge–solgte, båt)
+      <details><summary>Answer</summary><span class="no-text">De solgte huset sitt og kjøpte en båt.</span> — their own house → <em>sitt</em> (hus is an et-word).</details></li>
+    <li>Spot the error: «Det er mitt bok.»
+      <details><summary>Answer</summary><span class="no-text">Det er boka mi</span> (or emphatic <span class="no-text">min bok</span>). The possessive agrees with <em>bok</em> (an ei/en-word), so <em>mitt</em> is impossible.</details></li>
+    <li>You hear <span class="sounds">«har'u sett'n?»</span> — what is the full written sentence?
+      <details><summary>Answer</summary><span class="no-text">Har du sett ham?</span> — <em>du</em> reduces to <span class="sounds">'u</span> after the verb and <em>ham</em> to the clitic <span class="sounds">'n</span>.</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-07.html">← Lesson 7: Adjective agreement</a>
+    <a href="lesson-09.html">Next: Prepositions of place &amp; time →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

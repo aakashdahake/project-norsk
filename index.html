@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Norsk — Norwegian from A1 to B2</title>
+<link rel="stylesheet" href="style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body class="home">
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="index.html"><span class="flag">◆</span> Project Norsk</a>
+    <nav class="jump">
+      <a class="j-a1" href="#a1">A1</a>
+      <a class="j-a2" href="#a2">A2</a>
+      <a class="j-b1" href="#b1">B1</a>
+      <a class="j-b2" href="#b2">B2</a>
+      <a href="#toolkit">Reference</a>
+      <a href="flashcards.html">Flashcards</a>
+    </nav>
+    <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wave" id="wave" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+   <div class="hero-copy">
+    <p class="eyebrow">Norwegian · Bokmål · A1 → B2 · 64 pages</p>
+    <h1>You can read Norwegian.<br>Now learn to <em>hear</em> it.</h1>
+    <p class="hero-lede">Every sentence beside this one is ordinary, and every one of them reaches your ears in a shape nobody taught you. Play them — the top line is what's written, the bottom line is what actually comes out of a Norwegian mouth at full speed.</p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="a1/foundation-01.html">Start at the beginning</a>
+      <a class="btn" href="a2/lesson-01.html">Skip to Lesson 1</a>
+      <a class="btn" href="flashcards.html">Flashcards</a>
+    </div>
+
+    <div class="path">
+      <a class="s1" href="#a1"><span class="lv">A1</span><span class="ct">12 pages</span></a>
+      <a class="s2" href="#a2"><span class="lv">A2</span><span class="ct">Lessons 1–16</span></a>
+      <a class="s3" href="#b1"><span class="lv">B1</span><span class="ct">Lessons 17–36</span></a>
+      <a class="s4" href="#b2"><span class="lv">B2</span><span class="ct">Lessons 37–52</span></a>
+    </div>
+   </div>
+
+   <div class="hero-demo">
+    <div class="demo">
+      <div class="demo-head">
+        <b>Hear the gap</b>
+        <span>Click any line</span>
+      </div>
+      <div class="demo-item" data-say="Hva gjør du i morgen?">
+        <span class="demo-play">▶</span>
+        <span class="demo-written">Hva gjør du i morgen?</span>
+        <span class="demo-heard">va jør du i månn?</span>
+      </div>
+      <div class="demo-item" data-say="Det er ikke så farlig.">
+        <span class="demo-play">▶</span>
+        <span class="demo-written">Det er ikke så farlig.</span>
+        <span class="demo-heard">de e 'ke så færli</span>
+      </div>
+      <div class="demo-item" data-say="Jeg vet ikke helt, altså.">
+        <span class="demo-play">▶</span>
+        <span class="demo-written">Jeg vet ikke helt, altså.</span>
+        <span class="demo-heard">jæ ve'kke helt, altså</span>
+      </div>
+      <div class="demo-item" data-say="Skal vi ta en kaffe etterpå?">
+        <span class="demo-play">▶</span>
+        <span class="demo-written">Skal vi ta en kaffe etterpå?</span>
+        <span class="demo-heard">ska vi ta en kaffe etterpå?</span>
+      </div>
+    </div>
+    <p class="demo-foot">That distance is why five years of reading Norwegian can still leave you lost in a lunchroom conversation. Every phrase and every dialogue across all 64 pages plays out loud — at full speed, or half speed while your ear catches up.</p>
+    <a class="btn" href="reference/spoken-norwegian.html">Open the listening cheat-sheet</a>
+   </div>
+  </div>
+</section>
+
+<section class="band-search">
+  <div class="wrap">
+    <div class="search-wrap">
+      <input id="search" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Loading search…" aria-label="Search the course" disabled>
+    </div>
+    <div id="results" hidden></div>
+  </div>
+</section>
+
+<section class="band-anatomy">
+  <div class="wrap">
+    <p class="band-title">What every lesson gives you</p>
+    <dl class="anatomy">
+      <div>
+        <dt>Grammar in English</dt>
+        <dd>The rule explained plainly, with tables and examples that are always translated.</dd>
+      </div>
+      <div>
+        <dt>How it sounds</dt>
+        <dd>A respelling of what you'll actually hear, plus a play button on every phrase.</dd>
+      </div>
+      <div>
+        <dt>Real dialogue</dt>
+        <dd>Conversations written the way Norwegians speak — playable line by line, or all at once.</dd>
+      </div>
+      <div>
+        <dt>Notes &amp; practice</dt>
+        <dd>Listening notes, tips, common-mistake warnings, and exercises with hidden answers.</dd>
+      </div>
+    </dl>
+    <p class="desc">Work in order — three or four pages a week finishes the course in about four months. Read every dialogue out loud using the sound column; that single habit does more for your listening than anything else here.</p>
+  </div>
+</section>
+
+<!-- ============ A1 ============ -->
+<section class="tier tier-a1" id="a1">
+  <div class="wrap" data-ghost="A1">
+    <div class="tier-head">
+      <span class="tier-mark">A1</span>
+      <h2>Foundations</h2>
+      <span class="tier-count">12 pages</span>
+    </div>
+    <div class="tier-rule"></div>
+    <p class="tier-lede">The basics, at an adult pace. If you picked Norwegian up by living in it, this is where the gaps get filled — sounds, pronouns, verb forms, numbers, and the phrases you need to survive a counter conversation.</p>
+    <div class="cards">
+      <a class="card" href="a1/foundation-01.html"><span class="n">Foundation 1</span><span class="t">The alphabet &amp; the sounds behind it</span><span class="d">æ ø å, silent letters, kj and skj</span></a>
+      <a class="card" href="a1/foundation-02.html"><span class="n">Foundation 2</span><span class="t">Greetings &amp; introducing yourself</span><span class="d">Hei, jeg heter… — and what "hvordan går det" really is</span></a>
+      <a class="card" href="a1/foundation-03.html"><span class="n">Foundation 3</span><span class="t">Å være and å ha — plus the pronouns</span><span class="d">Verbs never change by person</span></a>
+      <a class="card" href="a1/foundation-04.html"><span class="n">Foundation 4</span><span class="t">Numbers, prices, dates &amp; phone numbers</span><span class="d">Why phone numbers are said in pairs</span></a>
+      <a class="card" href="a1/foundation-05.html"><span class="n">Foundation 5</span><span class="t">Building simple sentences</span><span class="d">Subject, verb, object — and where ikke goes</span></a>
+      <a class="card" href="a1/foundation-06.html"><span class="n">Foundation 6</span><span class="t">Present tense &amp; your first 30 verbs</span><span class="d">Add -r and you're done</span></a>
+      <a class="card" href="a1/foundation-07.html"><span class="n">Foundation 7</span><span class="t">Nouns: en, ei, et — and "the"</span><span class="d">"The" is a suffix, not a word</span></a>
+      <a class="card" href="a1/foundation-08.html"><span class="n">Foundation 8</span><span class="t">Family, people &amp; describing them</span><span class="d">Including samboer, a very Norwegian institution</span></a>
+      <a class="card" href="a1/foundation-09.html"><span class="n">Foundation 9</span><span class="t">Food, drink &amp; shopping</span><span class="d">Matpakke, middag at four, and pant</span></a>
+      <a class="card" href="a1/foundation-10.html"><span class="n">Foundation 10</span><span class="t">Days, months, seasons &amp; the clock</span><span class="d">Halv åtte means 7:30. Learn this one early.</span></a>
+      <a class="card" href="a1/foundation-11.html"><span class="n">Foundation 11</span><span class="t">Places, directions &amp; getting around</span><span class="d">På or i, and how to ask for the bus</span></a>
+      <a class="card" href="a1/foundation-12.html"><span class="n">Foundation 12</span><span class="t">Questions &amp; 40 survival phrases</span><span class="d">Silent h, ja vs jo, and "kan du gjenta det?"</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ A2 ============ -->
+<section class="tier tier-a2" id="a2">
+  <div class="wrap" data-ghost="A2">
+    <div class="tier-head">
+      <span class="tier-mark">A2</span>
+      <h2>Fixing what you half-know</h2>
+      <span class="tier-count">Lessons 1–16</span>
+    </div>
+    <div class="tier-rule"></div>
+    <p class="tier-lede">Consolidate the grammar you use but never learned properly, unlearn a few fossilized mistakes, and start noticing the distance between written and spoken Norwegian.</p>
+    <div class="cards">
+      <a class="card" href="a2/lesson-01.html"><span class="n">Lesson 1</span><span class="t">Word order — the V2 rule</span><span class="d">The one rule that fixes half your sentences</span></a>
+      <a class="card" href="a2/lesson-02.html"><span class="n">Lesson 2</span><span class="t">Present &amp; present perfect</span><span class="d">jobber / har jobbet</span></a>
+      <a class="card" href="a2/lesson-03.html"><span class="n">Lesson 3</span><span class="t">Past tense — regular verbs</span><span class="d">The four groups: -et, -te, -de, -dde</span></a>
+      <a class="card" href="a2/lesson-04.html"><span class="n">Lesson 4</span><span class="t">Irregular past tenses</span><span class="d">The essential 40</span></a>
+      <a class="card" href="a2/lesson-05.html"><span class="n">Lesson 5</span><span class="t">Noun genders &amp; definiteness</span><span class="d">en/ei/et and the silent -t in huset</span></a>
+      <a class="card" href="a2/lesson-06.html"><span class="n">Lesson 6</span><span class="t">Plurals &amp; double definiteness</span><span class="d">den store bilen</span></a>
+      <a class="card" href="a2/lesson-07.html"><span class="n">Lesson 7</span><span class="t">Adjective agreement</span><span class="d">stor / stort / store</span></a>
+      <a class="card" href="a2/lesson-08.html"><span class="n">Lesson 8</span><span class="t">Pronouns &amp; possessives</span><span class="d">sin/si/sitt/sine vs hans/hennes</span></a>
+      <a class="card" href="a2/lesson-09.html"><span class="n">Lesson 9</span><span class="t">Prepositions of place &amp; time</span><span class="d">på / i / til / hos</span></a>
+      <a class="card" href="a2/lesson-10.html"><span class="n">Lesson 10</span><span class="t">Modal verbs</span><span class="d">kan, skal, vil, må, bør — and their spoken shortcuts</span></a>
+      <a class="card" href="a2/lesson-11.html"><span class="n">Lesson 11</span><span class="t">Questions &amp; question words</span><span class="d">The h is silent. Always.</span></a>
+      <a class="card" href="a2/lesson-12.html"><span class="n">Lesson 12</span><span class="t">Everyday small talk</span><span class="d">Greetings, weather, weekend talk</span></a>
+      <a class="card" href="a2/lesson-13.html"><span class="n">Lesson 13</span><span class="t">Shopping, food &amp; restaurants</span><span class="d">Ordering, paying, splitting the bill</span></a>
+      <a class="card" href="a2/lesson-14.html"><span class="n">Lesson 14</span><span class="t">Health &amp; at the doctor</span><span class="d">Symptoms, fastlege, egenmelding</span></a>
+      <a class="card" href="a2/lesson-15.html"><span class="n">Lesson 15</span><span class="t">Work &amp; office phrases</span><span class="d">Meetings, lunch at eleven, hjemmekontor</span></a>
+      <a class="card" href="a2/lesson-16.html"><span class="n">Lesson 16</span><span class="t">Time expressions &amp; your day</span><span class="d">Først, så, etterpå — and inversion again</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ B1 ============ -->
+<section class="tier tier-b1" id="b1">
+  <div class="wrap" data-ghost="B1">
+    <div class="tier-head">
+      <span class="tier-mark">B1</span>
+      <h2>The leap to real fluency</h2>
+      <span class="tier-count">Lessons 17–36</span>
+    </div>
+    <div class="tier-rule"></div>
+    <p class="tier-lede">Subordinate clauses, the tiny particles that carry attitude in every spoken sentence, and the vocabulary of actually living here — work, NAV, the doctor, the barnehage.</p>
+    <div class="cards">
+      <a class="card" href="b1/lesson-17.html"><span class="n">Lesson 17</span><span class="t">Subordinate clauses &amp; word order</span><span class="d">fordi jeg ikke kan</span></a>
+      <a class="card" href="b1/lesson-18.html"><span class="n">Lesson 18</span><span class="t">som / at / om</span><span class="d">Three little words that confuse everyone</span></a>
+      <a class="card" href="b1/lesson-19.html"><span class="n">Lesson 19</span><span class="t">Placement of ikke &amp; adverbs</span><span class="d">And why 'ke hides it from your ears</span></a>
+      <a class="card" href="b1/lesson-20.html"><span class="n">Lesson 20</span><span class="t">Future forms</span><span class="d">skal / vil / kommer til å / presens</span></a>
+      <a class="card" href="b1/lesson-21.html"><span class="n">Lesson 21</span><span class="t">Perfect vs preterite</span><span class="d">When Norwegians use which</span></a>
+      <a class="card" href="b1/lesson-22.html"><span class="n">Lesson 22</span><span class="t">Passive voice</span><span class="d">-s passive, bli-passive, and generic du</span></a>
+      <a class="card" href="b1/lesson-23.html"><span class="n">Lesson 23</span><span class="t">Relative clauses in depth</span><span class="d">Prepositions go at the end</span></a>
+      <a class="card" href="b1/lesson-24.html"><span class="n">Lesson 24</span><span class="t">Conjunctions &amp; linking words</span><span class="d">derfor vs fordi — and what each does to word order</span></a>
+      <a class="card" href="b1/lesson-25.html"><span class="n">Lesson 25</span><span class="t">Comparatives &amp; superlatives</span><span class="d">jo mer jeg hører, desto mer forstår jeg</span></a>
+      <a class="card" href="b1/lesson-26.html"><span class="n">Lesson 26</span><span class="t">Phrasal verbs 1</span><span class="d">The stressed particle is a listening cue</span></a>
+      <a class="card" href="b1/lesson-27.html"><span class="n">Lesson 27</span><span class="t">Phrasal verbs 2</span><span class="d">Separable particles &amp; stress</span></a>
+      <a class="card" href="b1/lesson-28.html"><span class="n">Lesson 28</span><span class="t">Reflexive verbs</span><span class="d">gleder meg, skynder meg, koser meg</span></a>
+      <a class="card" href="b1/lesson-29.html"><span class="n">Lesson 29</span><span class="t">Det-constructions</span><span class="d">Why half of all sentences start with "de e"</span></a>
+      <a class="card" href="b1/lesson-30.html"><span class="n">Lesson 30</span><span class="t">Short answers &amp; response words</span><span class="d">Ja, det gjør jeg — plus every backchannel sound</span></a>
+      <a class="card" href="b1/lesson-31.html"><span class="n">Lesson 31</span><span class="t">The pragmatic particles</span><span class="d">jo, da, vel, nok, altså, liksom</span></a>
+      <a class="card" href="b1/lesson-32.html"><span class="n">Lesson 32</span><span class="t">Opinions &amp; feelings</span><span class="d">synes vs tror — get this one right</span></a>
+      <a class="card" href="b1/lesson-33.html"><span class="n">Lesson 33</span><span class="t">Workplace Norwegian 2</span><span class="d">Meetings, emails, phone calls</span></a>
+      <a class="card" href="b1/lesson-34.html"><span class="n">Lesson 34</span><span class="t">Society &amp; bureaucracy</span><span class="d">NAV, skatt, fastlege, barnehage, borettslag</span></a>
+      <a class="card" href="b1/lesson-35.html"><span class="n">Lesson 35</span><span class="t">Storytelling &amp; historic present</span><span class="d">Og så sier han bare…</span></a>
+      <a class="card" href="b1/lesson-36.html"><span class="n">Lesson 36</span><span class="t">Idioms &amp; fixed expressions 1</span><span class="d">The 50 you'll hear most</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ B2 ============ -->
+<section class="tier tier-b2" id="b2">
+  <div class="wrap" data-ghost="B2">
+    <div class="tier-head">
+      <span class="tier-mark">B2</span>
+      <h2>Nuance &amp; natural speech</h2>
+      <span class="tier-count">Lessons 37–52</span>
+    </div>
+    <div class="tier-rule"></div>
+    <p class="tier-lede">Complex structure, register, fast conversation, dialects in the wild, humour and understatement — finishing with the skills the B2 exams actually test.</p>
+    <div class="cards">
+      <a class="card" href="b2/lesson-37.html"><span class="n">Lesson 37</span><span class="t">Complex sentence architecture</span><span class="d">Nested clauses, and how to parse them live</span></a>
+      <a class="card" href="b2/lesson-38.html"><span class="n">Lesson 38</span><span class="t">Conditional &amp; hypothetical</span><span class="d">Hadde jeg visst det…</span></a>
+      <a class="card" href="b2/lesson-39.html"><span class="n">Lesson 39</span><span class="t">Nominalization &amp; formal register</span><span class="d">Decoding the letter from NAV</span></a>
+      <a class="card" href="b2/lesson-40.html"><span class="n">Lesson 40</span><span class="t">Formal vs informal register</span><span class="d">Norwegian has no word for "please"</span></a>
+      <a class="card" href="b2/lesson-41.html"><span class="n">Lesson 41</span><span class="t">Discourse markers in fast speech</span><span class="d">forresten, egentlig, i hvert fall</span></a>
+      <a class="card" href="b2/lesson-42.html"><span class="n">Lesson 42</span><span class="t">Advanced prepositions</span><span class="d">glede seg til, være avhengig av</span></a>
+      <a class="card" href="b2/lesson-43.html"><span class="n">Lesson 43</span><span class="t">Word formation</span><span class="d">u-, mis-, -het, -else — vocabulary by decoding</span></a>
+      <a class="card" href="b2/lesson-44.html"><span class="n">Lesson 44</span><span class="t">Synonyms &amp; precision</span><span class="d">gå, dra, reise, stikke</span></a>
+      <a class="card" href="b2/lesson-45.html"><span class="n">Lesson 45</span><span class="t">News &amp; media Norwegian</span><span class="d">Headline grammar and where to start listening</span></a>
+      <a class="card" href="b2/lesson-46.html"><span class="n">Lesson 46</span><span class="t">Debate &amp; argumentation</span><span class="d">Disagreeing the Norwegian way</span></a>
+      <a class="card" href="b2/lesson-47.html"><span class="n">Lesson 47</span><span class="t">Understanding fast conversation</span><span class="d">The capstone listening lesson</span></a>
+      <a class="card" href="b2/lesson-48.html"><span class="n">Lesson 48</span><span class="t">Dialect survival kit</span><span class="d">Spot the region from three words</span></a>
+      <a class="card" href="b2/lesson-49.html"><span class="n">Lesson 49</span><span class="t">Humor, irony &amp; understatement</span><span class="d">"Ikke så verst" is high praise</span></a>
+      <a class="card" href="b2/lesson-50.html"><span class="n">Lesson 50</span><span class="t">Idioms &amp; fixed expressions 2</span><span class="d">Advanced — including å hoppe etter Wirkola</span></a>
+      <a class="card" href="b2/lesson-51.html"><span class="n">Lesson 51</span><span class="t">Slang &amp; youth language</span><span class="d">What you can say at 40, and what to only recognize</span></a>
+      <a class="card" href="b2/lesson-52.html"><span class="n">Lesson 52</span><span class="t">B2 &amp; Bergenstest exam skills</span><span class="d">Summary writing, essay structure, test tactics</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Reference ============ -->
+<section class="tier toolkit" id="toolkit">
+  <div class="wrap" data-ghost="REF">
+    <div class="tier-head">
+      <span class="tier-mark">Ref</span>
+      <h2>Reference — keep these open</h2>
+      <span class="tier-count">5 pages</span>
+    </div>
+    <div class="tier-rule"></div>
+    <p class="tier-lede">Not lessons, and not meant to be read in order. These are the pages you come back to for years.</p>
+    <div class="tools">
+      <a class="tool is-key" href="reference/spoken-norwegian.html">
+        <span class="t">Spoken Norwegian cheat-sheet</span>
+        <span class="d">The one that solves your actual problem: every contraction and reduction, from <em>jeg</em> → "jæ" to <em>ikke</em> → "'ke" to <em>det er</em> → "de e".</span>
+      </a>
+      <a class="tool" href="reference/pronunciation.html">
+        <span class="t">Pronunciation guide</span>
+        <span class="d">Vowels, silent letters, kj vs skj, retroflex r, and the two tonemes.</span>
+      </a>
+      <a class="tool" href="reference/word-order.html">
+        <span class="t">Word order master page</span>
+        <span class="d">The V2 rule, the full sentence schema, and subordinate clauses on one page.</span>
+      </a>
+      <a class="tool" href="reference/irregular-verbs.html">
+        <span class="t">Irregular verbs</span>
+        <span class="d">About a hundred strong verbs in one table, with the vowel-shift families.</span>
+      </a>
+      <a class="tool" href="reference/dialects.html">
+        <span class="t">Dialect crash course</span>
+        <span class="d">Østlandsk, Vestlandsk, Trøndersk, Nordnorsk — told apart by three words each.</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-note"><strong>About this course:</strong> the content here was generated by an AI language model and has <strong>not</strong> been reviewed by a native speaker or a qualified teacher. Most of it is sound, but some of it will be wrong. Treat it as a study aid, not an authority — and check anything that matters against <a href="https://ordbokene.no/" rel="noopener">Ordbøkene</a> or <a href="https://www.sprakradet.no/" rel="noopener">Språkrådet</a>. The pronunciation respellings describe Oslo-area speech.</p>
+    <p>Project Norsk · 64 pages · Norwegian Bokmål, A1 through B2. Built for reading out loud. Content <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, code MIT — <a href="https://github.com/aakashdahake/project-norsk" rel="noopener">source on GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="audio.js?v=4baa76d7"></script>
+<script src="app.js?v=8f9ebf7b"></script>
+</body>
+</html>

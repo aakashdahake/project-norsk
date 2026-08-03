@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 10: Modal verbs | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-09.html">← Lesson 9: Prepositions of place &amp; time</a>
+    <a href="lesson-11.html">Next: Questions &amp; question words →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a2">A2</span>
+  <h1>Lesson 10: Modal verbs</h1>
+  <p class="lesson-intro">Five little verbs — <span class="no-text">kan, skal, vil, må, bør</span> — carry most of what Norwegians say about ability, plans, wishes and obligations. They're everywhere in speech, they get brutally shortened (<span class="sounds">ska, vi'kke</span>), and the biggest trap is that <span class="no-text">vil</span> does <strong>not</strong> mean "will".</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <h3>The five modals and what they mean</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg kan svømme.</td><td>I can swim. (ability, possibility, permission)</td></tr>
+    <tr><td class="no-text">Jeg skal jobbe i morgen.</td><td>I'm going to work tomorrow. (plan, arrangement, promise)</td></tr>
+    <tr><td class="no-text">Jeg vil ha en kaffe.</td><td>I want (to have) a coffee. (wish, desire)</td></tr>
+    <tr><td class="no-text">Jeg må gå nå.</td><td>I must / have to go now. (necessity)</td></tr>
+    <tr><td class="no-text">Du bør hvile litt.</td><td>You should / ought to rest a bit. (advice)</td></tr>
+  </table></div>
+  <p>Modal + <strong>bare infinitive</strong> — no <span class="no-text">å</span>: <span class="no-text">Jeg må gå</span>, never <em>«Jeg må å gå»</em> ❌. Modals can even stand alone when a movement verb is understood: <span class="no-text">Jeg må hjem. Vi skal til byen. Hun vil ut.</span> — "I have to (go) home. We're going (to) town. She wants (to go) out."</p>
+
+  <h3>skal vs vil — the future trap</h3>
+  <p><span class="no-text">skal</span> = a plan or decision; <span class="no-text">vil</span> = wanting. For neutral predictions about the future, Norwegian often just uses the present tense or <span class="no-text">kommer til å</span>:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg skal reise til England i juli.</td><td>I'm going to England in July. (it's decided)</td></tr>
+    <tr><td class="no-text">Jeg vil reise til England.</td><td>I want to go to England. (a wish — maybe it never happens)</td></tr>
+    <tr><td class="no-text">Det kommer til å regne i morgen.</td><td>It's going to rain tomorrow. (prediction)</td></tr>
+    <tr><td class="no-text">Vil du ha noe å drikke?</td><td>Do you want something to drink?</td></tr>
+    <tr><td class="no-text">Hva skal du i helga?</td><td>What are you doing this weekend? (note: no main verb at all!)</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Using <em>vil</em> as English "will": <em>«Jeg vil ringe deg i morgen»</em> means "I <strong>want to</strong> call you tomorrow" — a statement about desire, not a promise. For a plan or promise, say <span class="no-text">«Jeg skal ringe deg i morgen»</span> ✅. Flip side: <em>«Vil du…?»</em> is asking what you <strong>want</strong>, not predicting — answer it like an offer.</p>
+  </div>
+
+  <h3>Past forms, politeness, and «får»</h3>
+  <p>Each modal has a past form, and the past forms double as polite/softened versions — just like English "could you" is softer than "can you":</p>
+  <div class="table-wrap"><table>
+    <tr><th>Present → past</th><th>Example</th><th>English</th></tr>
+    <tr><td class="no-text">kan → kunne</td><td class="no-text">Kunne du hjelpe meg litt?</td><td>Could you help me a bit? (polite)</td></tr>
+    <tr><td class="no-text">skal → skulle</td><td class="no-text">Vi skulle egentlig dra klokka åtte.</td><td>We were actually supposed to leave at eight.</td></tr>
+    <tr><td class="no-text">vil → ville</td><td class="no-text">Kunne du tenke deg å bli med?</td><td>Would you fancy coming along? (very polite invitation)</td></tr>
+    <tr><td class="no-text">må → måtte</td><td class="no-text">Jeg måtte jobbe sent i går.</td><td>I had to work late yesterday.</td></tr>
+    <tr><td class="no-text">bør → burde</td><td class="no-text">Du burde kanskje ringe dem.</td><td>You should perhaps call them. (softer than bør)</td></tr>
+  </table></div>
+  <p><span class="no-text">få</span> works as a semi-modal meaning "get to / be allowed to / might as well": <span class="no-text">Får jeg sitte her?</span> — "May I sit here?"; <span class="no-text">Du får ta bussen.</span> — "You'll just have to take the bus."; <span class="no-text">Vi får se.</span> — "We'll see." That last one is one of the most Norwegian sentences in existence.</p>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">Jeg skal gå nå.</td><td>I'm going to leave now.</td><td class="sounds">jæ ska gå nå</td></tr>
+    <tr><td class="no-text">Kan du sende meg saltet?</td><td>Can you pass me the salt?</td><td class="sounds">kan'u senne mæ salte?</td></tr>
+    <tr><td class="no-text">Jeg vil ikke.</td><td>I don't want to.</td><td class="sounds">jæ vi'kke</td></tr>
+    <tr><td class="no-text">Vi skal ikke dit.</td><td>We're not going there.</td><td class="sounds">vi ska'kke diit</td></tr>
+    <tr><td class="no-text">Jeg må bare innom et sted.</td><td>I just have to stop by somewhere.</td><td class="sounds">jæ må bare innom et steed</td></tr>
+    <tr><td class="no-text">Du må ikke glemme det!</td><td>You mustn't forget it!</td><td class="sounds">du må'kke glemme de</td></tr>
+    <tr><td class="no-text">Kunne du tenke deg en kaffe?</td><td>Would you fancy a coffee?</td><td class="sounds">kunne du tenke dæ en kaffe?</td></tr>
+    <tr><td class="no-text">Vi får se.</td><td>We'll see.</td><td class="sounds">vi får se</td></tr>
+    <tr><td class="no-text">Det kan godt hende.</td><td>That may well be.</td><td class="sounds">de kan gott henne</td></tr>
+    <tr><td class="no-text">Jeg burde egentlig trene.</td><td>I really should work out.</td><td class="sounds">jæ buule eentli treene</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Making plans (or trying to)</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Skal du på konserten på fredag, eller?</span>
+      <span class="en">Are you going to the concert on Friday, or what?</span></p>
+    <p class="line"><span class="speaker">Anders:</span>
+      <span class="no">Jeg vil jo gjerne, men jeg må nok jobbe sent, altså.</span>
+      <span class="en">I'd love to, but I probably have to work late.</span></p>
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Å nei. Kan du ikke bare gå litt tidligere?</span>
+      <span class="en">Oh no. Can't you just leave a bit early?</span></p>
+    <p class="line"><span class="speaker">Anders:</span>
+      <span class="no">Jeg skulle egentlig levere en rapport før helga.</span>
+      <span class="en">I was actually supposed to hand in a report before the weekend.</span></p>
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Du bør si ifra til sjefen din, da. Det går sikkert fint.</span>
+      <span class="en">You should tell your boss, then. It'll probably be fine.</span></p>
+    <p class="line"><span class="speaker">Anders:</span>
+      <span class="no">Kanskje. Jeg får høre med ham i morgen.</span>
+      <span class="en">Maybe. I'll check with him tomorrow.</span></p>
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Gjør det! Vi kan jo møtes utenfor klokka sju.</span>
+      <span class="en">Do that! We can meet outside at seven.</span></p>
+    <p class="line"><span class="speaker">Anders:</span>
+      <span class="no">Vi får se. Jeg vil ikke love noe, men jeg skal prøve!</span>
+      <span class="en">We'll see. I don't want to promise anything, but I'll try!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: ska, vi'kke, må'kke</span>
+    <p><span class="no-text">skal</span> loses its l in normal speech: <span class="sounds">ska</span>. Then <span class="no-text">ikke</span> glues onto the modal and loses its first syllable: <span class="no-text">vil ikke</span> → <span class="sounds">vi'kke</span>, <span class="no-text">skal ikke</span> → <span class="sounds">ska'kke</span>, <span class="no-text">må ikke</span> → <span class="sounds">må'kke</span>, <span class="no-text">kan ikke</span> → <span class="sounds">ka'kke</span>. If someone sounds like they said one strange word — <span class="sounds">jævi'kke</span> — it's three: <span class="no-text">jeg vil ikke</span>.</p>
+    <p>Also listen for <span class="no-text">må bare</span> — Norwegians soften obligations with it constantly: <span class="sounds">jæ må bare svare på en melding</span> ("I just have to answer a message"). And <span class="no-text">får</span> in <span class="sounds">vi får se, du får bare prøve</span> isn't about receiving anything — it's the resigned "well, we'll just have to…".</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>vil = want. Tattoo it.</strong> Every time you're tempted to use <em>vil</em> for the future, ask: am I talking about a desire? If it's a plan → <em>skal</em>; a prediction → present tense or <em>kommer til å</em>.</p>
+    <p><strong>No å after modals:</strong> if the first verb is kan/skal/vil/må/bør (or får), the next verb is bare — no <em>å</em>. Compare: <span class="no-text">Jeg liker å trene</span> (normal verb, needs å) vs <span class="no-text">Jeg må trene</span> (modal, no å).</p>
+    <p><strong>Politeness ladder:</strong> <span class="no-text">Kan du…?</span> (neutral) → <span class="no-text">Kunne du…?</span> (softer) → <span class="no-text">Kunne du tenke deg å…?</span> (invitation-polite). Norwegians rarely go beyond this — no "would you be so kind" needed.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Choose the right modal or translate, then check.</p>
+  <ol class="practice">
+    <li>Translate: "I'll call you tonight." (a promise)
+      <details><summary>Answer</summary><span class="no-text">Jeg skal ringe deg i kveld.</span> — a promise/plan takes <em>skal</em>, not <em>vil</em>.</details></li>
+    <li>Translate: "She wants to learn Spanish, but she has to practice Norwegian first."
+      <details><summary>Answer</summary><span class="no-text">Hun vil lære spansk, men hun må øve på norsk først.</span> — no <em>å</em> after either modal.</details></li>
+    <li>Spot the error: «Vi må å kjøpe melk.»
+      <details><summary>Answer</summary><span class="no-text">Vi må kjøpe melk.</span> — never <em>å</em> after a modal.</details></li>
+    <li>Make this request more polite: «Kan du hjelpe meg?»
+      <details><summary>Answer</summary><span class="no-text">Kunne du hjelpe meg?</span> — or warmer still: <span class="no-text">Kunne du tenke deg å hjelpe meg litt?</span></details></li>
+    <li>Put in the past: «Jeg må jobbe, så jeg kan ikke komme.»
+      <details><summary>Answer</summary><span class="no-text">Jeg måtte jobbe, så jeg kunne ikke komme.</span></details></li>
+    <li>You hear <span class="sounds">«ska'kke du være med, eller?»</span> — full written form?
+      <details><summary>Answer</summary><span class="no-text">Skal ikke du være med, eller?</span> — "Aren't you coming along, or what?"</details></li>
+    <li>Translate using <em>får</em>: "There's no more coffee — you'll just have to drink tea."
+      <details><summary>Answer</summary><span class="no-text">Det er ikke mer kaffe — du får (bare) drikke te.</span></details></li>
+    <li>What's the difference: «Jeg skal slutte i jobben» vs «Jeg vil slutte i jobben»?
+      <details><summary>Answer</summary><span class="no-text">skal slutte</span> = I'm quitting (decided, it's happening). <span class="no-text">vil slutte</span> = I want to quit (a wish — I haven't done anything about it yet).</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-09.html">← Lesson 9: Prepositions of place &amp; time</a>
+    <a href="lesson-11.html">Next: Questions &amp; question words →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

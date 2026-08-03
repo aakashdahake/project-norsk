@@ -1,0 +1,28 @@
+Course content licence
+======================
+
+The course content in this repository — the lesson and reference text under
+a1/, a2/, b1/, b2/ and reference/, together with the vocabulary extracted into
+search-index.json — is licensed under the
+
+    Creative Commons Attribution 4.0 International License (CC BY 4.0)
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the licence, and
+indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution:
+
+    Norwegian course content from "Project Norsk"
+    (https://github.com/aakashdahake/project-norsk), CC BY 4.0.
+    Content generated with an AI language model; not reviewed by a
+    qualified Norwegian teacher.
+
+Please keep the second line, or an equivalent note, on any redistribution. How
+the material was produced is something the next reader deserves to know.
+
+The software in this repository is licensed separately under the MIT License —
+see LICENSE.

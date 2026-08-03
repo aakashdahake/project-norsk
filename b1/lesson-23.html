@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 23: Relative clauses in depth | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-22.html">← Lesson 22: Passive voice</a>
+    <a href="lesson-24.html">Next: Conjunctions &amp; linking words →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b1">B1</span>
+  <h1>Lesson 23: Relative clauses in depth</h1>
+  <p class="lesson-intro">One little word — <span class="no-text">som</span> — does the job of <em>who, which</em> and <em>that</em>. But in speech it often <strong>disappears</strong>, prepositions get stranded at the end, and Norwegians love the emphatic <span class="no-text">Det er … som/jeg …</span> pattern. Learning to <em>hear</em> these structures is the point of this lesson.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p><span class="no-text">Som</span> introduces relative clauses and never changes form. One rule matters: if <span class="no-text">som</span> is the <strong>subject</strong> of the relative clause, it is <strong>obligatory</strong>. If it is the <strong>object</strong>, you can drop it — and in speech, Norwegians usually do.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>Som?</th></tr>
+    <tr><td class="no-text">Mannen som bor der, er lege.</td><td>The man who lives there is a doctor.</td><td>Subject → som required</td></tr>
+    <tr><td class="no-text">Boka (som) jeg leser, er spennende.</td><td>The book (that) I'm reading is exciting.</td><td>Object → som optional</td></tr>
+    <tr><td class="no-text">Filmen (som) vi så i går, var altfor lang.</td><td>The film (that) we saw yesterday was way too long.</td><td>Object → som optional</td></tr>
+    <tr><td class="no-text">Det var hun som ringte.</td><td>She was the one who called.</td><td>Subject → som required</td></tr>
+  </table></div>
+
+  <h3>Preposition stranding — the preposition goes LAST</h3>
+  <p>English lets you say "the man <em>with whom</em> I spoke". Norwegian does <strong>not</strong>. The preposition always stays at the <strong>end</strong> of the relative clause. There is no "med hvem" — ever.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">mannen (som) jeg snakket med</td><td>the man I talked to / with whom I spoke</td></tr>
+    <tr><td class="no-text">huset (som) hun bor i</td><td>the house she lives in</td></tr>
+    <tr><td class="no-text">jobben (som) han søkte på</td><td>the job he applied for</td></tr>
+    <tr><td class="no-text">musikken (som) vi hørte på</td><td>the music we were listening to</td></tr>
+  </table></div>
+
+  <h3>Places: der / hvor</h3>
+  <p>For places, use <span class="no-text">der</span> or <span class="no-text">hvor</span>: <span class="no-text">stedet der jeg vokste opp</span> / <span class="no-text">byen hvor hun bor</span> — "the place where I grew up", "the city where she lives". In everyday speech, preposition stranding often wins instead: <span class="no-text">byen hun bor i</span>.</p>
+
+  <h3>det som, noe som, alt som — and eneste/hele + som</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Det som irriterer meg, er køen.</td><td>What annoys me is the queue.</td></tr>
+    <tr><td class="no-text">Hun sa noe som overrasket meg.</td><td>She said something that surprised me.</td></tr>
+    <tr><td class="no-text">Alt som kan gå galt, går galt.</td><td>Everything that can go wrong, goes wrong.</td></tr>
+    <tr><td class="no-text">Det eneste som mangler, er sola.</td><td>The only thing missing is the sun.</td></tr>
+    <tr><td class="no-text">Det eneste (som) jeg vil, er å sove.</td><td>The only thing I want is to sleep.</td></tr>
+    <tr><td class="no-text">Hele uka (som) vi var der, regnet det.</td><td>The whole week we were there, it rained.</td></tr>
+  </table></div>
+
+  <h3>Cleft sentences: Det er … (som) … for emphasis</h3>
+  <p>Norwegians constantly front the important word with <span class="no-text">Det er/var …</span>. This "cleft" pattern is far more common than in English and is a favourite in speech.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Det er kaffen jeg savner mest.</td><td>It's the coffee I miss most.</td></tr>
+    <tr><td class="no-text">Det er du som bestemmer.</td><td>You're the one who decides.</td></tr>
+    <tr><td class="no-text">Det var Kari som ringte, ikke Ola.</td><td>It was Kari who called, not Ola.</td></tr>
+    <tr><td class="no-text">Det var i fjor vi flyttet hit.</td><td>It was last year that we moved here.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Translating formal English word order: <em>«mannen med hvem jeg jobber»</em> ❌ or <em>«huset i hvilket hun bor»</em> ❌. Norwegian <strong>never</strong> uses <em>hvem/hvilken</em> as a relative pronoun. Say <span class="no-text">«mannen (som) jeg jobber med»</span> ✅, <span class="no-text">«huset (som) hun bor i»</span> ✅ — <span class="no-text">som</span> (or nothing) up front, preposition at the very end. Also: never drop <span class="no-text">som</span> when it's the subject — <em>«mannen ringte i går»</em> means "the man called yesterday", not "the man who called yesterday".</p>
+  </div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">som</td><td>who / which / that</td><td class="sounds">såm (often just s'm)</td></tr>
+    <tr><td class="no-text">Det som …</td><td>what … / the thing that …</td><td class="sounds">de såm</td></tr>
+    <tr><td class="no-text">noe som</td><td>something that</td><td class="sounds">noe såm</td></tr>
+    <tr><td class="no-text">alt som</td><td>everything that</td><td class="sounds">alt såm</td></tr>
+    <tr><td class="no-text">det eneste som</td><td>the only thing that</td><td class="sounds">de eneste såm</td></tr>
+    <tr><td class="no-text">stedet der jeg vokste opp</td><td>the place where I grew up</td><td class="sounds">stede dær jæ vokste opp</td></tr>
+    <tr><td class="no-text">den jeg snakket med</td><td>the one I talked to</td><td class="sounds">den jæ snakka me</td></tr>
+    <tr><td class="no-text">Det er det jeg mener!</td><td>That's (exactly) what I mean!</td><td class="sounds">de e DE jæ mener!</td></tr>
+    <tr><td class="no-text">Det er du som bestemmer.</td><td>You're the one who decides.</td><td class="sounds">de e DU såm bestemmer</td></tr>
+    <tr><td class="no-text">Er det noe som haster?</td><td>Is there anything urgent?</td><td class="sounds">e de noe såm haster?</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: The new colleague</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Har du møtt hun nye som begynte på mandag?</span>
+      <span class="en">Have you met the new woman who started on Monday?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Hun jeg satt ved siden av på møtet? Ja, veldig hyggelig.</span>
+      <span class="en">The one I sat next to in the meeting? Yes, very nice.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Det er hun som skal ta over prosjektet ditt, vet du.</span>
+      <span class="en">She's the one who's taking over your project, you know.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Er det hun?! Det var det ingen som sa til meg, altså.</span>
+      <span class="en">She is?! Nobody told me that, I'll have you know.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Det eneste jeg vet, er at sjefen bestemte det i forrige uke.</span>
+      <span class="en">The only thing I know is that the boss decided it last week.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Typisk. Det jeg ikke skjønner, er hvorfor ingen sier ifra.</span>
+      <span class="en">Typical. What I don't get is why nobody tells anyone.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Sånn er det bare her, da. Alt som skjer, skjer fort.</span>
+      <span class="en">That's just how it is here. Everything that happens, happens fast.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja ja. Det er vel det som gjør jobben spennende, liksom.</span>
+      <span class="en">Oh well. I suppose that's what makes the job exciting, sort of.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: the invisible «som»</span>
+    <p>In fast speech, object-<span class="no-text">som</span> is simply gone: <span class="sounds">"boka jæ leser", "han jæ snakka me", "filmen vi så"</span>. Your listening cue: <strong>two nouns/pronouns back to back with no linking word</strong> — <span class="sounds">boka + jæ</span> — almost always means a relative clause just started. English does the same ("the book I'm reading"), so trust that instinct.</p>
+    <p>Even when <span class="no-text">som</span> is pronounced, it's a weak little <span class="sounds">s'm</span> squeezed between stressed words. And cleft sentences give you a free gift: in <span class="sounds">"de e KAFFEN jæ savner mest"</span> the stressed word right after <span class="sounds">de e / de va</span> is the whole point of the sentence. Catch that one word and you've caught the message.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>The cleft drill:</strong> take any plain sentence and front the key word: <em>Jeg savner kaffen mest → Det er kaffen jeg savner mest.</em> Do it with a person too: <em>Kari ringte → Det var Kari som ringte.</em> Ten a day, out loud — this pattern is everywhere in conversation.</p>
+    <p><strong>Preposition habit:</strong> whenever you learn a verb+preposition pair (<span class="no-text">snakke med, høre på, vente på, jobbe med</span>), immediately build one stranded relative: <span class="no-text">han jeg venter på</span>, <span class="no-text">det vi jobber med</span>. The preposition dangling at the end will start to sound natural instead of "wrong".</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Combine, fix or translate, then check your answer.</p>
+  <ol class="practice">
+    <li>Combine into one sentence: «Jeg har en nabo. Naboen spiller trommer.»
+      <details><summary>Answer</summary><span class="no-text">Jeg har en nabo som spiller trommer.</span> (Som is the subject, so it must stay.)</details></li>
+    <li>Can you drop <span class="no-text">som</span>? «Filmen som vi så i går, var lang.»
+      <details><summary>Answer</summary>Yes — som is the object: <span class="no-text">Filmen vi så i går, var lang.</span></details></li>
+    <li>Can you drop <span class="no-text">som</span>? «Mannen som ringte, var ganske sur.»
+      <details><summary>Answer</summary>No — som is the subject of «ringte». Dropping it leaves an ordinary sentence with a different meaning.</details></li>
+    <li>Fix the error: «Det er mannen med hvem jeg jobber.»
+      <details><summary>Answer</summary><span class="no-text">Det er mannen (som) jeg jobber med.</span> The preposition goes at the end; hvem is never a relative pronoun.</details></li>
+    <li>Translate: "The house I grew up in is gone." (vokse opp, borte)
+      <details><summary>Answer</summary><span class="no-text">Huset (som) jeg vokste opp i, er borte.</span></details></li>
+    <li>Translate with a cleft sentence: "It's the coffee I miss most."
+      <details><summary>Answer</summary><span class="no-text">Det er kaffen jeg savner mest.</span></details></li>
+    <li>Translate: "The only thing that helps is sleep." (hjelpe, søvn)
+      <details><summary>Answer</summary><span class="no-text">Det eneste som hjelper, er søvn.</span></details></li>
+    <li>Fill in: «Hun sa ___ som gjorde meg skikkelig glad.»
+      <details><summary>Answer</summary><span class="no-text">noe</span> — «Hun sa noe som gjorde meg skikkelig glad.» ("She said something that made me really happy.")</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-22.html">← Lesson 22: Passive voice</a>
+    <a href="lesson-24.html">Next: Conjunctions &amp; linking words →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 38: Conditional &amp; hypothetical | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-37.html">← Sentence architecture</a>
+    <a href="lesson-39.html">Next: Nominalization →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b2">B2</span>
+  <h1>Lesson 38: Conditional &amp; hypothetical</h1>
+  <p class="lesson-intro">"If I were you…", "If only I had known…" — Norwegian handles hypotheticals with tense shifts and a very sneaky trick: <strong>dropping <em>hvis</em> entirely and inverting instead</strong>. That inversion is everywhere in speech, and if you don't know it, you'll miss the "if" completely.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <h3>1. The three levels of condition</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Type</th><th>Norwegian</th><th>English</th></tr>
+    <tr><td>Open (real)</td><td class="no-text">Hvis det regner, tar vi bussen.</td><td>If it rains, we'll take the bus.</td></tr>
+    <tr><td>Open (formal)</td><td class="no-text">Dersom du har spørsmål, kan du ringe oss.</td><td>If you have questions, you can call us.</td></tr>
+    <tr><td>Hypothetical present</td><td class="no-text">Hvis jeg var deg, ville jeg sagt nei.</td><td>If I were you, I would say no.</td></tr>
+    <tr><td>Hypothetical present</td><td class="no-text">Hvis jeg hadde tid, skulle jeg gjerne blitt med.</td><td>If I had time, I would gladly join.</td></tr>
+    <tr><td>Hypothetical past</td><td class="no-text">Hvis jeg hadde visst det, ville jeg ha sagt det.</td><td>If I had known, I would have said so.</td></tr>
+    <tr><td>Hypothetical past (spoken)</td><td class="no-text">Hvis jeg hadde visst det, hadde jeg sagt det.</td><td>If I had known, I would have said so.</td></tr>
+  </table></div>
+  <p>Note the last row: in everyday speech, <span class="no-text">hadde</span> in <em>both</em> halves is extremely common — «hadde jeg visst det, hadde jeg sagt det». It sounds wrong to English ears ("had I known it, had I said it") but it's perfectly good Norwegian.</p>
+
+  <h3>2. Dropping hvis: condition by inversion</h3>
+  <p>Start the clause with the verb instead of <span class="no-text">hvis</span> — just like English "Had I known…", except Norwegian does it constantly, at all levels, even for open conditions. Often a little <span class="no-text">så</span> marks where the main clause begins.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Hadde jeg tid, skulle jeg blitt med.</td><td>If I had time, I would join.</td></tr>
+    <tr><td class="no-text">Hadde jeg visst det, så hadde jeg ringt deg.</td><td>If I had known, I would have called you.</td></tr>
+    <tr><td class="no-text">Får du problemer, er det bare å ringe.</td><td>If you run into problems, just call.</td></tr>
+    <tr><td class="no-text">Skulle det bli noe trøbbel, sier du bare ifra.</td><td>Should there be any trouble, just let me know.</td></tr>
+    <tr><td class="no-text">Var det opp til meg, hadde vi dratt i dag.</td><td>If it were up to me, we'd leave today.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Never put <span class="no-text">ville</span> in the if-clause, the way sloppy English does ("if I would have known"): <em>«Hvis jeg ville ha visst det…»</em> ❌. The if-clause takes plain past or pluperfect: <span class="no-text">«Hvis jeg hadde visst det, ville jeg (ha) sagt det»</span> ✅. Also don't confuse <span class="no-text">om</span> = "whether" with <span class="no-text">hvis</span> = conditional "if": <span class="no-text">«Jeg vet ikke om hun kommer»</span> (whether), but <span class="no-text">«Hvis hun kommer, blir det gøy»</span> (condition). <span class="no-text">Om</span> <em>can</em> also mean "if" in conditions, but <span class="no-text">hvis</span> can never mean "whether".</p>
+  </div>
+
+  <h3>3. Skulle ønske — "I wish"</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg skulle ønske jeg kunne bli med.</td><td>I wish I could come along.</td></tr>
+    <tr><td class="no-text">Jeg skulle ønske det var helg.</td><td>I wish it were the weekend.</td></tr>
+    <tr><td class="no-text">Jeg skulle ønske jeg hadde hørt på deg.</td><td>I wish I had listened to you. (regret)</td></tr>
+    <tr><td class="no-text">Skulle ønske vi hadde mer tid, altså.</td><td>(I) wish we had more time, honestly.</td></tr>
+  </table></div>
+  <p>In speech the <span class="no-text">jeg</span> is often dropped: <span class="sounds">sku ønske vi hadde mer tid</span>.</p>
+
+  <h3>4. The conditional connectors</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>Example</th></tr>
+    <tr><td class="no-text">i så fall</td><td>in that case</td><td class="no-text">I så fall må vi bestille nå.</td></tr>
+    <tr><td class="no-text">i tilfelle</td><td>in case</td><td class="no-text">Ta med paraply i tilfelle det regner.</td></tr>
+    <tr><td class="no-text">med mindre</td><td>unless</td><td class="no-text">Vi kommer seks, med mindre det blir kø.</td></tr>
+    <tr><td class="no-text">så lenge</td><td>as long as</td><td class="no-text">Det går fint så lenge du sier ifra.</td></tr>
+    <tr><td class="no-text">forutsatt at</td><td>provided that</td><td class="no-text">Du får lånet, forutsatt at du har fast inntekt.</td></tr>
+    <tr><td class="no-text">dersom</td><td>if (formal)</td><td class="no-text">Dersom fristen ikke overholdes, …</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">Hvis jeg var deg…</td><td>If I were you…</td><td class="sounds">viss jæ va dæ</td></tr>
+    <tr><td class="no-text">Hadde det vært meg…</td><td>If it had been me…</td><td class="sounds">hadde de værrt mæ</td></tr>
+    <tr><td class="no-text">Jeg skulle ønske…</td><td>I wish…</td><td class="sounds">jæ sku ønske</td></tr>
+    <tr><td class="no-text">i så fall</td><td>in that case</td><td class="sounds">i så fall / isåfall</td></tr>
+    <tr><td class="no-text">i tilfelle</td><td>in case</td><td class="sounds">i tilfelle</td></tr>
+    <tr><td class="no-text">med mindre</td><td>unless</td><td class="sounds">me minnre</td></tr>
+    <tr><td class="no-text">så lenge</td><td>as long as</td><td class="sounds">så lenge</td></tr>
+    <tr><td class="no-text">forutsatt at</td><td>provided that</td><td class="sounds">fårut-satt att</td></tr>
+    <tr><td class="no-text">Det er bare å ringe.</td><td>Just call (any time).</td><td class="sounds">de bare å ringe</td></tr>
+    <tr><td class="no-text">Det hadde vært fint.</td><td>That would be nice.</td><td class="sounds">de hadde værrt fint</td></tr>
+    <tr><td class="no-text">Det spørs.</td><td>That depends / we'll see.</td><td class="sounds">de spøsj</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: What if we just moved?</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Jeg skulle ønske vi bodde nærmere fjellet, altså. Hadde vi bodd på Voss, kunne vi stått på ski hver helg.</span>
+      <span class="en">I wish we lived closer to the mountains, honestly. If we lived in Voss, we could ski every weekend.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, men hadde vi flyttet dit, hadde vi jo aldri sett vennene våre.</span>
+      <span class="en">Yeah, but if we moved there, we'd never see our friends.</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Det spørs, da. Hvis de faktisk gadd å reise, kunne de kommet på besøk.</span>
+      <span class="en">That depends, though. If they actually bothered to travel, they could come visit.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Hm. Og jobben? Med mindre du får hjemmekontor, blir det fire timer pendling.</span>
+      <span class="en">Hm. And work? Unless you get to work from home, that's four hours of commuting.</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Sjefen sa faktisk at det går fint, forutsatt at jeg er på kontoret to dager i uka.</span>
+      <span class="en">The boss actually said it's fine, provided I'm in the office two days a week.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Seriøst? I så fall er det jo ikke helt urealistisk, da.</span>
+      <span class="en">Seriously? In that case it's not totally unrealistic, then.</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Nei, ikke sant! Hadde jeg visst det for et år siden, hadde vi vel flyttet allerede.</span>
+      <span class="en">No, right! If I'd known that a year ago, we'd probably have moved already.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ok, ok. Ser vi en fin annonse til våren, så tar vi i hvert fall en visning.</span>
+      <span class="en">Okay, okay. If we see a nice listing in the spring, we'll at least go to a viewing.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: hearing the invisible "if"</span>
+    <p>In fast speech the inversion-condition has no <em>hvis</em> to warn you — the only signal is a clause that <strong>starts with a verb</strong> but isn't a question (the intonation stays flat, not rising): <span class="sounds">hadde jæ tid, sku jæ blitt me</span>. When you hear <span class="sounds">hadde/skulle/får/kommer + subject</span> at the start with statement intonation, mentally insert "if". The little <span class="no-text">så</span> that often follows (<span class="sounds">…så hadde jæ ringt dæ</span>) confirms it: it's the hinge between condition and consequence.</p>
+    <p>Also: after <span class="no-text">ville/skulle/kunne/burde</span>, the <span class="no-text">ha</span> usually disappears — <span class="no-text">ville ha sagt</span> → <span class="sounds">ville sagt</span>. Both are correct in writing too.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>One template to rule them all:</strong> memorize <span class="no-text">«Hadde jeg visst det, hadde jeg aldri gjort det»</span> as a chunk. It contains the inversion, the double <em>hadde</em>, and the adverb placement — you can swap the verbs to build almost any hypothetical.</p>
+    <p><strong>Politeness bonus:</strong> hypothetical forms are how Norwegians soften requests: <span class="no-text">«Det hadde vært fint hvis du kunne sende den i dag»</span> is far more idiomatic than a literal "please". More on this in Lesson 40.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Make it hypothetical: «Hvis jeg har tid, blir jeg med.»
+      <details><summary>Answer</summary><span class="no-text">Hvis jeg hadde tid, ville jeg blitt med.</span> (Also fine: <span class="no-text">…skulle jeg blitt med / …hadde jeg blitt med.</span>)</details></li>
+    <li>Rewrite without <span class="no-text">hvis</span>, using inversion: «Hvis jeg hadde visst det, hadde jeg sagt det.»
+      <details><summary>Answer</summary><span class="no-text">Hadde jeg visst det, (så) hadde jeg sagt det.</span></details></li>
+    <li>Spot the error: «Hvis jeg ville ha visst det, hadde jeg ringt deg.»
+      <details><summary>Answer</summary>No <em>ville</em> in the if-clause: <span class="no-text">Hvis jeg hadde visst det, hadde jeg ringt deg.</span></details></li>
+    <li>Translate: "I wish it were summer." (skulle ønske)
+      <details><summary>Answer</summary><span class="no-text">Jeg skulle ønske det var sommer.</span></details></li>
+    <li>Translate: "Unless it rains, we're grilling on Saturday."
+      <details><summary>Answer</summary><span class="no-text">Med mindre det regner, griller vi på lørdag.</span> (Or: <span class="no-text">Vi griller på lørdag, med mindre det regner.</span>)</details></li>
+    <li>Translate: "Should you have any questions, it's just a matter of calling." (skulle, bare å)
+      <details><summary>Answer</summary><span class="no-text">Skulle du ha noen spørsmål, er det bare å ringe.</span></details></li>
+    <li>Choose <span class="no-text">om</span> or <span class="no-text">hvis</span>: «Jeg lurer på ___ butikken er åpen. ___ den er stengt, drar vi hjem.»
+      <details><summary>Answer</summary><span class="no-text">om</span> (= whether, after <em>lurer på</em>), then <span class="no-text">hvis</span> (condition). <span class="no-text">Jeg lurer på om butikken er åpen. Hvis den er stengt, drar vi hjem.</span></details></li>
+    <li>Translate: "If it were up to me, we would have left an hour ago."
+      <details><summary>Answer</summary><span class="no-text">Hadde det vært opp til meg, hadde vi dratt for en time siden.</span> (Or: <span class="no-text">Hvis det var opp til meg, ville vi (ha) dratt for en time siden.</span>)</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-37.html">← Sentence architecture</a>
+    <a href="lesson-39.html">Next: Nominalization →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

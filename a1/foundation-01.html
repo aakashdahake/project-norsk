@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundation 1: The alphabet &amp; the sounds behind it | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="foundation-02.html">Next: Greetings →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a1">A1</span>
+  <h1>Foundation 1: The alphabet &amp; the sounds behind it</h1>
+  <p class="lesson-intro">You can already read Norwegian. The problem is that <strong>the written word and the spoken word are not the same object</strong>. This page rebuilds the link: what each letter actually sounds like, which letters lie to you, and which ones aren't pronounced at all.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>Norwegian uses the 26 Latin letters plus three of its own at the very end of the alphabet: <span class="no-text">æ, ø, å</span>. They are <em>not</em> decorated versions of a, o and a — they are separate letters with their own sounds and their own place in the dictionary. <span class="no-text">Å</span> is the <em>last</em> letter, so <em>ålesund</em> sorts after <em>zebra</em>.</p>
+
+  <h3>The 29 letters</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">A a — B b — C c — D d</td><td>"ah, beh, seh, deh" — c is only used in loanwords (<em>camping</em>)</td></tr>
+    <tr><td class="no-text">E e — F f — G g — H h</td><td>"eh, eff, geh, hoh"</td></tr>
+    <tr><td class="no-text">I i — J j — K k — L l</td><td>"ee, yodd, koh, ell" — j is said "yodd" and sounds like English <em>y</em></td></tr>
+    <tr><td class="no-text">M m — N n — O o — P p</td><td>"emm, enn, oo, peh" — o is usually "oo", not English "oh"</td></tr>
+    <tr><td class="no-text">Q q — R r — S s — T t</td><td>"kuh, ærr, ess, teh" — q only in names</td></tr>
+    <tr><td class="no-text">U u — V v — W w — X x</td><td>"ew, veh, dobbelt-veh, eks" — w only in loanwords, said like v</td></tr>
+    <tr><td class="no-text">Y y — Z z</td><td>"yy, sett" — z only in loanwords, said like s</td></tr>
+    <tr><td class="no-text">Æ æ — Ø ø — Å å</td><td>"æh, øh, åh" — the three Norwegian letters, always last, in this order</td></tr>
+  </table></div>
+
+  <h3>The seven letters that do NOT sound like English</h3>
+  <p>These are the ones that break your listening. Read the middle column out loud — it is far more important than the spelling.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">u — hus, du, gutt</td><td>Not English "oo". Round your lips tightly, almost whistling, and say "ee" behind them. <em>hus</em> = house, <em>du</em> = you, <em>gutt</em> = boy.</td></tr>
+    <tr><td class="no-text">y — ny, by, mye</td><td>Say English "ee", then push your lips forward into a kiss without moving your tongue. <em>ny</em> = new, <em>by</em> = city, <em>mye</em> = much.</td></tr>
+    <tr><td class="no-text">o — bok, sol, stor</td><td>Usually "oo" as in <em>boot</em>, not "oh". <em>bok</em> = book, <em>sol</em> = sun, <em>stor</em> = big. But before a doubled consonant it often drops to "å": <em>komme, sommer</em>.</td></tr>
+    <tr><td class="no-text">i — fin, is, sitte</td><td>"ee" as in <em>see</em>, never English "eye". <em>fin</em> = nice, <em>is</em> = ice, <em>sitte</em> = to sit.</td></tr>
+    <tr><td class="no-text">e — se, ler, tre</td><td>Long e is "eh/ay" as in <em>bed</em> stretched out, never "ee". Unstressed final -e is a weak "uh": <em>gutte-ne</em>. <em>se</em> = to see, <em>tre</em> = three/tree.</td></tr>
+    <tr><td class="no-text">j — ja, jeg, jobbe</td><td>Always English <em>y</em>, never English <em>j</em>. <em>ja</em> = yes ("yah"), <em>jobbe</em> = to work ("yobbe").</td></tr>
+    <tr><td class="no-text">r — rød, bra, norsk</td><td>In Oslo/Urban East, a tapped or rolled tongue-tip r. On the west coast (Bergen, Stavanger) it is a throaty French-style r. Either is correct — but recognise both.</td></tr>
+  </table></div>
+
+  <h3>The three Norwegian vowels</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">æ — være, lærer, her (æ-sound)</td><td>Like the <em>a</em> in English <em>cat</em>, held longer. <em>lærer</em> = teacher.</td></tr>
+    <tr><td class="no-text">ø — øl, søster, første</td><td>Like the <em>ur</em> in <em>burn</em>, but with rounded lips and no r. <em>øl</em> = beer, <em>søster</em> = sister.</td></tr>
+    <tr><td class="no-text">å — gå, båt, språk</td><td>Like the <em>aw</em> in <em>saw</em>. <em>gå</em> = to walk, <em>båt</em> = boat, <em>språk</em> = language.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ Silent letters — the biggest reason you don't recognise words you know</span>
+    <p>You read <em>hvor</em> and understand it instantly. You hear <span class="sounds">vor</span> and don't. Same word. Learn these five patterns and a large chunk of spoken Norwegian suddenly resolves:</p>
+    <ul>
+      <li><strong>hv-</strong> → the h is silent: <span class="no-text">hva, hvem, hvor, hvordan, hvorfor, hvit</span> = <span class="sounds">va, vem, vor, vordan, vorfor, vit</span>.</li>
+      <li><strong>gj-</strong> → the g is silent: <span class="no-text">gjøre, gjerne, gjennom, gjøre det</span> = <span class="sounds">jøre, jærne, jennom, jøre de</span>.</li>
+      <li><strong>hj-</strong> → the h is silent: <span class="no-text">hjem, hjelp, hjerte, hjul</span> = <span class="sounds">jem, jelp, jærte, jul</span>.</li>
+      <li><strong>d after l or n</strong> → silent: <span class="no-text">kveld, holde, land, blond, mild</span> = <span class="sounds">kvell, holle, lann, blonn, mill</span>. Also final -d in <span class="no-text">god, med, ved</span> = <span class="sounds">go, me, ve</span>.</li>
+      <li><strong>t in <em>det</em> and in the neuter definite -et</strong> → silent: <span class="no-text">det</span> = <span class="sounds">de</span>; <span class="no-text">huset, eplet, året</span> = <span class="sounds">huse, eple, åre</span>.</li>
+    </ul>
+  </div>
+
+  <h3>kj, skj and sj — two sounds, many spellings</h3>
+  <p>These trip up learners because five different spellings collapse into just two sounds.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">kj-, ki-, ky- → the "ç" sound</td><td>A hissy sound like the <em>h</em> in <em>huge</em> said with a smile. <em>kjøre</em> (to drive), <em>kjøkken</em> (kitchen), <em>kino</em> (cinema), <em>kylling</em> (chicken).</td></tr>
+    <tr><td class="no-text">skj-, sj-, sk+i/y, rs → the "sh" sound</td><td>English <em>sh</em>. <em>skje</em> (spoon), <em>sju</em> (seven), <em>ski</em> (ski = "shee"), <em>norsk</em> + <em>er</em> often merges to "sh".</td></tr>
+    <tr><td class="no-text">kjole vs. sjokolade</td><td>dress ("çoo-le") vs. chocolate ("shoo-ko-la-de") — the classic minimal contrast.</td></tr>
+    <tr><td class="no-text">kjære vs. skjære</td><td>dear vs. to cut — many younger Norwegians now merge both into "sh". Don't panic if you hear it.</td></tr>
+  </table></div>
+
+  <h3>Long vs short vowels: count the consonants</h3>
+  <p>Norwegian has no separate "long vowel letters". Instead, <strong>the consonant after the vowel tells you the vowel's length</strong>: one consonant = long vowel, two consonants = short vowel. This single rule changes meaning.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">tak (long a) vs. takk (short a)</td><td>roof/ceiling vs. thanks</td></tr>
+    <tr><td class="no-text">pen (long e) vs. penn (short e)</td><td>good-looking vs. pen</td></tr>
+    <tr><td class="no-text">hat (long a) vs. hatt (short a)</td><td>hatred vs. hat</td></tr>
+    <tr><td class="no-text">lese (long e) vs. lesse (short e)</td><td>to read vs. to load</td></tr>
+    <tr><td class="no-text">bit (long i) vs. bitt (short i)</td><td>a bit/piece vs. a bite</td></tr>
+    <tr><td class="no-text">fine (long i) vs. finne (short i)</td><td>nice (plural) vs. to find</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <p>Every word here exists to demonstrate a sound rule. Say the third column, not the first.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">jeg</td><td>I</td><td class="sounds">jæ</td></tr>
+    <tr><td class="no-text">det</td><td>it / that</td><td class="sounds">de</td></tr>
+    <tr><td class="no-text">det er</td><td>it is / there is</td><td class="sounds">de e</td></tr>
+    <tr><td class="no-text">og</td><td>and</td><td class="sounds">å</td></tr>
+    <tr><td class="no-text">ikke</td><td>not</td><td class="sounds">'ke / ikke</td></tr>
+    <tr><td class="no-text">hva</td><td>what</td><td class="sounds">va</td></tr>
+    <tr><td class="no-text">hvor</td><td>where</td><td class="sounds">vor</td></tr>
+    <tr><td class="no-text">hvordan</td><td>how</td><td class="sounds">vordan</td></tr>
+    <tr><td class="no-text">hvem</td><td>who</td><td class="sounds">vem</td></tr>
+    <tr><td class="no-text">hvorfor</td><td>why</td><td class="sounds">vorfor</td></tr>
+    <tr><td class="no-text">gjøre</td><td>to do</td><td class="sounds">jøre</td></tr>
+    <tr><td class="no-text">gjerne</td><td>gladly / I'd love to</td><td class="sounds">jærne</td></tr>
+    <tr><td class="no-text">hjem</td><td>home</td><td class="sounds">jem</td></tr>
+    <tr><td class="no-text">hjelp</td><td>help</td><td class="sounds">jelp</td></tr>
+    <tr><td class="no-text">god</td><td>good</td><td class="sounds">go</td></tr>
+    <tr><td class="no-text">med</td><td>with</td><td class="sounds">me</td></tr>
+    <tr><td class="no-text">kveld</td><td>evening</td><td class="sounds">kvell</td></tr>
+    <tr><td class="no-text">land</td><td>country</td><td class="sounds">lann</td></tr>
+    <tr><td class="no-text">huset</td><td>the house</td><td class="sounds">huse</td></tr>
+    <tr><td class="no-text">året</td><td>the year</td><td class="sounds">åre</td></tr>
+    <tr><td class="no-text">kjøkken</td><td>kitchen</td><td class="sounds">çøkken (hiss, not "k")</td></tr>
+    <tr><td class="no-text">kjøre</td><td>to drive</td><td class="sounds">çøre</td></tr>
+    <tr><td class="no-text">skje</td><td>spoon</td><td class="sounds">she</td></tr>
+    <tr><td class="no-text">sju</td><td>seven</td><td class="sounds">shu</td></tr>
+    <tr><td class="no-text">ski</td><td>ski</td><td class="sounds">shee</td></tr>
+    <tr><td class="no-text">takk</td><td>thanks</td><td class="sounds">takk (short a)</td></tr>
+    <tr><td class="no-text">tak</td><td>roof / ceiling</td><td class="sounds">taak (long a)</td></tr>
+    <tr><td class="no-text">unnskyld</td><td>sorry / excuse me</td><td class="sounds">unn-shyll</td></tr>
+    <tr><td class="no-text">nordmann</td><td>a Norwegian (person)</td><td class="sounds">nor-mann</td></tr>
+    <tr><td class="no-text">Hva heter du?</td><td>What's your name?</td><td class="sounds">va he-ter du?</td></tr>
+    <tr><td class="no-text">Kan du gjenta det?</td><td>Can you repeat that?</td><td class="sounds">kan du jen-ta de?</td></tr>
+    <tr><td class="no-text">Hvordan staver du det?</td><td>How do you spell that?</td><td class="sounds">vordan sta-ver du de?</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Spelling a name over the phone</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Resepsjonist:</span>
+      <span class="no">Hei, hva heter du?</span>
+      <span class="en">Hi, what's your name?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Jeg heter Sam Wright.</span>
+      <span class="en">My name is Sam Wright.</span></p>
+    <p class="line"><span class="speaker">Resepsjonist:</span>
+      <span class="no">Kan du stave etternavnet, er du snill?</span>
+      <span class="en">Could you spell the surname, please?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, gjerne. Dobbelt-veh, ærr, i, geh, hoh, teh.</span>
+      <span class="en">Yes, of course. W, R, I, G, H, T.</span></p>
+    <p class="line"><span class="speaker">Resepsjonist:</span>
+      <span class="no">Takk. Og fornavnet — er det med én em eller to?</span>
+      <span class="en">Thanks. And the first name — is that with one M or two?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Med én. Unnskyld, kan du snakke litt saktere?</span>
+      <span class="en">With one. Sorry, could you speak a bit more slowly?</span></p>
+    <p class="line"><span class="speaker">Resepsjonist:</span>
+      <span class="no">Selvfølgelig. Bor du i Norge?</span>
+      <span class="en">Of course. Do you live in Norway?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, jeg bor i Bergen. Jeg forstår ganske mye, men det går fort når dere snakker.</span>
+      <span class="en">Yes, I live in Bergen. I understand quite a lot, but it goes fast when you speak.</span></p>
+    <p class="line"><span class="speaker">Resepsjonist:</span>
+      <span class="no">Det er helt vanlig. Da er du registrert — ha en fin dag!</span>
+      <span class="en">That's completely normal. You're registered now — have a nice day!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: the words that vanish</span>
+    <p>The four highest-frequency words in Norwegian are also the four most reduced. If you only fix these, your comprehension jumps:</p>
+    <p><span class="no-text">jeg</span> → <span class="sounds">jæ</span> (the -g is silent). <span class="no-text">det</span> → <span class="sounds">de</span>. <span class="no-text">og</span> → <span class="sounds">å</span> — identical to <span class="no-text">å</span> (the infinitive marker), so <em>å spise og drikke</em> comes out as <span class="sounds">å spise å drikke</span>. And <span class="no-text">ikke</span> often shrinks to a single clipped <span class="sounds">'ke</span>: <em>Jeg vet ikke</em> → <span class="sounds">jæ vet'ke</span>, sometimes just <span class="sounds">vekke</span>.</p>
+    <p>Then there's <span class="no-text">det er</span>, which is not two words in speech — it is one syllable-and-a-half: <span class="sounds">de e</span>. Since this is how a huge share of Norwegian sentences begin (see Foundation 3), missing it means missing the start of the sentence and then playing catch-up for the rest of it.</p>
+    <p>Two more silent-letter victims worth memorising as sound, not spelling: <span class="no-text">selvfølgelig</span> = <span class="sounds">sell-føl-li</span> (of course), and <span class="no-text">nordmann</span> = <span class="sounds">nor-mann</span> (rd merges).</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Re-spell before you memorise.</strong> When you meet a new word, write down how it <em>sounds</em> next to how it's spelled. Your reading brain already stores the spelling; it's the sound file that's missing. <em>kjøleskap</em> → <span class="sounds">çøle-skap</span> (fridge).</p>
+    <p><strong>The consonant-count trick.</strong> Before saying a word, glance at the consonant after the stressed vowel. One letter = stretch the vowel. Two letters = clip it hard. Norwegians hear <em>tak</em>/<em>takk</em> as clearly as English hears <em>ship</em>/<em>sheep</em>.</p>
+    <p><strong>Ignore pitch accent for now.</strong> Norwegian has two tones (<em>bønner</em> = beans vs. prayers) and yes, they're real. But nobody will misunderstand you over it, and it comes for free with listening exposure. Spend your effort on vowels and silent letters instead.</p>
+    <p><strong>Deeper dive:</strong> see the <a href="../reference/pronunciation.html">📖 pronunciation reference</a> for the full sound inventory, dialect variation and the pitch accent explanation.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Say each answer out loud before opening it — the point is the sound, not the spelling.</p>
+  <ol class="practice">
+    <li>How is <span class="no-text">hvorfor</span> actually pronounced, and why?
+      <details><summary>Answer</summary><span class="sounds">vorfor</span> — the <strong>h</strong> is silent in every <strong>hv-</strong> word (hva, hvem, hvor, hvordan, hvorfor, hvilken, hvit).</details></li>
+    <li>Which of these has a <em>short</em> vowel: <span class="no-text">hat</span> or <span class="no-text">hatt</span>? What does each mean?
+      <details><summary>Answer</summary><span class="no-text">hatt</span> has the short vowel (double consonant) and means "hat". <span class="no-text">hat</span> has the long vowel and means "hatred".</details></li>
+    <li>Write out how a Norwegian would say <span class="no-text">Jeg vet ikke hva det er.</span>
+      <details><summary>Answer</summary><span class="sounds">jæ vet'ke va de e</span> — "I don't know what it is." Four reductions in six words: jeg→jæ, ikke→'ke, hva→va, det er→de e.</details></li>
+    <li>Group these by sound: <span class="no-text">kjøtt, sjø, kino, skje, kylling, sju</span>.
+      <details><summary>Answer</summary>"ç" (hissy) group: <span class="no-text">kjøtt</span> (meat), <span class="no-text">kino</span> (cinema), <span class="no-text">kylling</span> (chicken). "sh" group: <span class="no-text">sjø</span> (sea), <span class="no-text">skje</span> (spoon), <span class="no-text">sju</span> (seven).</details></li>
+    <li>Why does <span class="no-text">kveld</span> not rhyme with English "veld"?
+      <details><summary>Answer</summary>The <strong>d</strong> after <strong>l</strong> is silent: <span class="sounds">kvell</span>. Same pattern in <em>holde</em> → <span class="sounds">holle</span>, <em>mild</em> → <span class="sounds">mill</span>, <em>land</em> → <span class="sounds">lann</span>.</details></li>
+    <li>What is the last letter of the Norwegian alphabet, and where would <span class="no-text">øl</span> appear in a dictionary?
+      <details><summary>Answer</summary><span class="no-text">å</span> is last (order: … x, y, z, æ, ø, å). <span class="no-text">øl</span> (beer) sorts near the very end — after all z-words and after æ, but before å-words.</details></li>
+    <li>Translate and pronounce: "The house is big and nice." (hus, stor, fin)
+      <details><summary>Answer</summary><span class="no-text">Huset er stort og fint.</span> Sounds like <span class="sounds">huse e stort å fint</span> — note the silent t in <em>huset</em> and <em>og</em> = <span class="sounds">å</span>.</details></li>
+    <li>A colleague says something that sounds like <span class="sounds">jæ jør de i morra</span>. Write it in standard Bokmål and translate.
+      <details><summary>Answer</summary><span class="no-text">Jeg gjør det i morgen.</span> = "I'll do it tomorrow." (jeg→jæ, gjør→jør, det→de, i morgen→<span class="sounds">i morra/i månn</span>.)</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../reference/pronunciation.html">📖 Pronunciation reference</a>
+    <a href="foundation-02.html">Next: Greetings →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

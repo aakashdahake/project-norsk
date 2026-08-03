@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dialect crash course | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="spoken-norwegian.html">🎧 Spoken Norwegian cheat-sheet</a>
+    <a href="pronunciation.html">🔊 Pronunciation guide</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-ref">REF</span>
+  <h1>Dialect crash course: what you're actually hearing</h1>
+  <p class="lesson-intro">Norway has no spoken standard — everyone speaks their dialect everywhere: on TV, in parliament, in your Tuesday meeting. The good news: the differences are systematic, and 80% of comprehension comes from recognizing each region's <strong>pronouns, negation, and question words</strong>. This page gives you exactly that for the four main groups.</p>
+</header>
+
+<section>
+  <h2>The map in one paragraph</h2>
+  <p>Linguists divide Norwegian dialects into four broad groups: <strong>Østlandsk</strong> (the East, incl. Oslo — closest to what textbooks teach), <strong>Vestlandsk</strong> (the West coast, incl. Bergen and Stavanger), <strong>Trøndersk</strong> (around Trondheim), and <strong>Nordnorsk</strong> (everything north of Trøndelag). Written Bokmål is nobody's dialect — it's a written compromise — so even "standard-sounding" Oslo speech differs from the page. What varies most: the word for "I" (<span class="no-text">jeg / eg / æ / e / i</span>), the word for "not" (<span class="no-text">ikke / ikkje / itj</span>), the question words (<span class="no-text">hva/ka, hvor/kor, hvem/kem</span>), and the melody.</p>
+</section>
+
+<section>
+  <h2>1. Østlandsk (Eastern Norway, incl. Oslo)</h2>
+  <p>The dialect group underlying "standard" spoken Bokmål — this is what the <a href="spoken-norwegian.html">spoken Norwegian cheat-sheet</a> describes in detail. Landmarks:</p>
+  <ul>
+    <li><strong>Pronouns:</strong> <span class="sounds">jæi/jæ, dæi, mæi</span>; <span class="no-text">hun</span> → <span class="sounds">hu</span>.</li>
+    <li><strong>The thick L</strong> (a tongue-flap) in words like <span class="no-text">sol, blå, gård</span> — thicker the further from central Oslo you get.</li>
+    <li><strong>Retroflex rt/rd/rn/rl</strong> and <strong>rs → "sh"</strong> (<span class="no-text">norsk</span> = <span class="sounds">nåshk</span>).</li>
+    <li><strong>The kj → sj merger:</strong> many younger speakers pronounce the <span class="no-text">kj</span>-sound as "sh", so <span class="no-text">kjøtt</span> and <span class="no-text">skjørt</span> start sounding alike, and <span class="no-text">kino</span> = <span class="sounds">shino</span>. Older speakers keep them apart.</li>
+    <li>Feminine <span class="no-text">-a</span> endings are alive: <span class="sounds">jenta, boka, hytta, sola</span>.</li>
+  </ul>
+  <div class="table-wrap"><table>
+    <tr><th>Written Bokmål</th><th>🔊 How it sounds in Oslo</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg vet ikke.</td><td class="sounds">jæ ve'kke</td><td>I don't know.</td></tr>
+    <tr><td class="no-text">Hva sier du?</td><td class="sounds">va sier'u?</td><td>What are you saying?</td></tr>
+    <tr><td class="no-text">Hva heter du?</td><td class="sounds">va heter'u?</td><td>What's your name?</td></tr>
+    <tr><td class="no-text">Jeg har ikke tid nå.</td><td class="sounds">jæ har'ke tid nå</td><td>I don't have time now.</td></tr>
+    <tr><td class="no-text">Skal du være med?</td><td class="sounds">ska'ru være me?</td><td>Are you coming along?</td></tr>
+    <tr><td class="no-text">Det er ikke sant!</td><td class="sounds">de e'ke sant!</td><td>No way!</td></tr>
+    <tr><td class="no-text">Nå kommer sola.</td><td class="sounds">nå kommer soLa (thick L)</td><td>The sun's coming out.</td></tr>
+    <tr><td class="no-text">Det var kjempekjedelig.</td><td class="sounds">de var shempeshedeli (young speakers)</td><td>It was super boring.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>2. Vestlandsk / Bergensk (the West, incl. Bergen &amp; Stavanger)</h2>
+  <p>Landmarks:</p>
+  <ul>
+    <li><strong>The uvular "French" R</strong> (<em>skarre-r</em>) — throaty, like Parisian French or German. This alone identifies a west-coaster instantly. Because the r isn't made with the tongue tip, there are <strong>no retroflex rt/rd/rn</strong> sounds and no rs→"sh": <span class="no-text">norsk</span> keeps its r + s.</li>
+    <li><strong>"eg" for jeg</strong> <span class="sounds">(eg / e)</span>, and <strong>ikkje</strong> for <span class="no-text">ikke</span>.</li>
+    <li><strong>K-question words:</strong> <span class="no-text">hva → ka</span>, <span class="no-text">hvor → kor</span>, <span class="no-text">hvem → kem</span>, <span class="no-text">hvordan → kordan/koss</span>.</li>
+    <li><strong>Bergen has no feminine gender</strong> — the only Norwegian dialect without it: <span class="sounds">solen, jenten, hytten</span> (never <em>sola, jenta</em>). Sounds posh/Danish-ish to other Norwegians.</li>
+    <li>Diphthongs are kept as written (<span class="no-text">stein, øy</span>) — vowels are generally close to the spelling, which actually helps you.</li>
+    <li>The tag <span class="no-text">sant?</span> ("right?") after every other sentence is a Bergen trademark.</li>
+  </ul>
+  <div class="table-wrap"><table>
+    <tr><th>Written Bokmål</th><th>🔊 How it sounds in Bergen</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg vet ikke.</td><td class="sounds">eg vet ikkje (uvular R throughout)</td><td>I don't know.</td></tr>
+    <tr><td class="no-text">Hva sier du?</td><td class="sounds">ka sier du?</td><td>What are you saying?</td></tr>
+    <tr><td class="no-text">Hvor er du?</td><td class="sounds">kor e du?</td><td>Where are you?</td></tr>
+    <tr><td class="no-text">Hvem er det?</td><td class="sounds">kem e det?</td><td>Who is that?</td></tr>
+    <tr><td class="no-text">Hvordan går det?</td><td class="sounds">kordan går det?</td><td>How's it going?</td></tr>
+    <tr><td class="no-text">Jeg er fra Bergen.</td><td class="sounds">eg e fra Bæ'gen (throaty R)</td><td>I'm from Bergen.</td></tr>
+    <tr><td class="no-text">Ikke sant?</td><td class="sounds">ikkje sant?</td><td>Right? / Don't you agree?</td></tr>
+    <tr><td class="no-text">Sola skinner. / Jenta kommer.</td><td class="sounds">solen skinner / jenten kommer (no -a forms)</td><td>The sun is shining. / The girl is coming.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>3. Trøndersk (Trondheim &amp; Trøndelag)</h2>
+  <p>Landmarks:</p>
+  <ul>
+    <li><strong>Apocope — endings simply disappear:</strong> <span class="no-text">å være</span> → <span class="sounds">å vær / å værra</span>, <span class="no-text">å kaste</span> → <span class="sounds">å kast</span>, <span class="no-text">å skrive</span> → <span class="sounds">å skriv</span>. Whole syllables you're waiting for never arrive.</li>
+    <li><strong>Palatalization:</strong> n, l, d after short vowels get a "y" glide: <span class="no-text">mann</span> → <span class="sounds">mainn</span>, <span class="no-text">ball</span> → <span class="sounds">baill</span>, <span class="no-text">vann</span> → <span class="sounds">vainn</span>.</li>
+    <li><strong>"æ" for jeg</strong>, <span class="sounds">dæ/mæ</span> for deg/meg, and the famous <strong>"itj" for ikke</strong>.</li>
+    <li>K-question words like the West: <span class="sounds">ka, kor, kem</span>; "how" is often <span class="sounds">koss/kolles</span>.</li>
+    <li>The tag <span class="sounds">sjø</span> (from <em>skjønner du</em> — "you see") ends sentences: <span class="sounds">«De va kaldt, sjø!»</span></li>
+    <li><span class="no-text">veit</span> for <span class="no-text">vet</span> (also common in eastern working-class speech).</li>
+  </ul>
+  <div class="table-wrap"><table>
+    <tr><th>Written Bokmål</th><th>🔊 How it sounds in Trøndelag</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg vet ikke.</td><td class="sounds">æ veit itj</td><td>I don't know.</td></tr>
+    <tr><td class="no-text">Hva sier du?</td><td class="sounds">ka sei du?</td><td>What are you saying?</td></tr>
+    <tr><td class="no-text">Jeg er ikke sulten.</td><td class="sounds">æ e itj sulten</td><td>I'm not hungry.</td></tr>
+    <tr><td class="no-text">Hva gjør du?</td><td class="sounds">ka gjør du? / ka du gjør?</td><td>What are you doing?</td></tr>
+    <tr><td class="no-text">Vi må kaste den.</td><td class="sounds">vi må kast den (apocope)</td><td>We have to throw it out.</td></tr>
+    <tr><td class="no-text">Mannen i vannet!</td><td class="sounds">mainn i vainne! (palatalization)</td><td>The man in the water!</td></tr>
+    <tr><td class="no-text">Det var gøy.</td><td class="sounds">de va arti</td><td>That was fun. (<em>artig</em> = trøndersk for fun)</td></tr>
+    <tr><td class="no-text">Det var kaldt, skjønner du.</td><td class="sounds">de va kaldt, sjø!</td><td>It was cold, you see.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>4. Nordnorsk (Northern Norway)</h2>
+  <p>Landmarks:</p>
+  <ul>
+    <li><strong>Pronouns like Trøndersk:</strong> <span class="sounds">æ, dæ, mæ</span>; negation is <span class="sounds">ikkje</span> (or <span class="sounds">ikke</span> in cities like Bodø/Tromsø).</li>
+    <li><strong>K-question words plus two specials:</strong> <span class="sounds">ka</span> (what), <span class="sounds">kor</span> (where), <span class="sounds">kem</span> (who), <span class="sounds">koffer</span> (why!), <span class="sounds">katti</span> (when!).</li>
+    <li><strong>No inversion after question words:</strong> Northerners often say <span class="sounds">«Ka du sa?»</span> ("what you said?") instead of <em>Hva sa du?</em> — subject before verb. Sounds wrong to your Bokmål-trained ear; it's just the northern rule.</li>
+    <li><strong>The melody</strong> rises and falls more dramatically — often described as "singing" — and sentences can end on a rise that sounds like a question but isn't.</li>
+    <li><strong>The swearing:</strong> Northern Norway is famous (and proud) of using swear words as friendly intensifiers. <span class="sounds">«Hælvetes fint vær!»</span> is a warm compliment about the weather, not anger. Recalibrate accordingly.</li>
+    <li><span class="sounds">e</span> for <span class="no-text">er</span>, and <span class="sounds">hen</span> tagged onto "where": <span class="sounds">kor e du hen?</span></li>
+  </ul>
+  <div class="table-wrap"><table>
+    <tr><th>Written Bokmål</th><th>🔊 How it sounds up north</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg vet ikke.</td><td class="sounds">æ vet ikkje</td><td>I don't know.</td></tr>
+    <tr><td class="no-text">Hva sa du?</td><td class="sounds">ka du sa?</td><td>What did you say?</td></tr>
+    <tr><td class="no-text">Hvor er du (hen)?</td><td class="sounds">kor e du hen?</td><td>Where are you?</td></tr>
+    <tr><td class="no-text">Hvorfor det?</td><td class="sounds">koffer det?</td><td>Why's that?</td></tr>
+    <tr><td class="no-text">Når kommer du?</td><td class="sounds">katti kommer du?</td><td>When are you coming?</td></tr>
+    <tr><td class="no-text">Hvem er det?</td><td class="sounds">kem e det?</td><td>Who is that?</td></tr>
+    <tr><td class="no-text">Jeg er ikke helt sikker.</td><td class="sounds">æ e ikkje heilt sikker</td><td>I'm not quite sure.</td></tr>
+    <tr><td class="no-text">Det er veldig fint vær!</td><td class="sounds">de e hælvetes fint vær!</td><td>The weather is really nice! (friendly swearing)</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Quick recognition grid</h2>
+  <div class="table-wrap"><table>
+    <tr><th></th><th>I</th><th>not</th><th>what</th><th>where</th><th>who</th><th>Instant giveaway</th></tr>
+    <tr><td><strong>Østlandsk</strong></td><td class="sounds">jæi/jæ</td><td class="sounds">ikke / 'ke</td><td class="sounds">va</td><td class="sounds">vor</td><td class="sounds">vem</td><td>thick L, rs→"sh"</td></tr>
+    <tr><td><strong>Vestlandsk/Bergen</strong></td><td class="sounds">eg</td><td class="sounds">ikkje</td><td class="sounds">ka</td><td class="sounds">kor</td><td class="sounds">kem</td><td>uvular French R</td></tr>
+    <tr><td><strong>Trøndersk</strong></td><td class="sounds">æ</td><td class="sounds">itj</td><td class="sounds">ka</td><td class="sounds">kor</td><td class="sounds">kem</td><td>apocope + <span class="sounds">mainn</span> palatalization</td></tr>
+    <tr><td><strong>Nordnorsk</strong></td><td class="sounds">æ</td><td class="sounds">ikkje</td><td class="sounds">ka</td><td class="sounds">kor</td><td class="sounds">kem</td><td>singing melody, <span class="sounds">koffer/katti</span>, friendly swearing</td></tr>
+  </table></div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 The 80% shortcut</span>
+    <p>You do <strong>not</strong> need to speak any dialect, and you don't need to study them systematically. You need exactly three things per region: the <strong>pronouns</strong> (who's doing what), the <strong>negation</strong> (is the sentence positive or negative?), and the <strong>question words</strong> (is this a question, and about what?). Everything else — vocabulary, verbs, word order — is close enough to Bokmål that context carries you. When a new colleague's speech sounds alien, find their "I", their "not" and their "what" in the grid above, and the fog clears within a day or two of exposure.</p>
+  </div>
+
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Where to train each ear</span>
+    <p>NRK is a dialect gym: <em>Dagsrevyen</em> reporters cover the whole map, <em>Nytt på nytt</em> mixes Oslo and Bergen voices, and series set in the north (e.g. <em>Himmelblå</em>, or <em>Twin</em> from Lofoten) deliver Nordnorsk with subtitles. Watch with Norwegian subtitles on: your reading is strong, so the subtitles label the sounds for you — exactly the mapping this course trains.</p>
+  </div>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="spoken-norwegian.html">🎧 Spoken Norwegian cheat-sheet</a>
+    <a href="pronunciation.html">🔊 Pronunciation guide</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

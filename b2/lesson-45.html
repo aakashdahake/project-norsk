@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 45: News &amp; media Norwegian | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-44.html">← Lesson 44: Synonyms &amp; precision</a>
+    <a href="lesson-46.html">Next: Debate &amp; argumentation →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b2">B2</span>
+  <h1>Lesson 45: News &amp; media Norwegian</h1>
+  <p class="lesson-intro">The news is the best free B2 classroom in Norway: standard Bokmål-close speech, predictable structure, endless supply. But headlines use their own compressed grammar, and news vocabulary is a genre of its own. This lesson decodes both — plus the institutions and abbreviations every bulletin assumes you know.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <h3>Headline grammar — what got deleted?</h3>
+  <p>Norwegian headlines drop articles, the verb <span class="no-text">å være</span>, and usually the auxiliary <span class="no-text">ble/har blitt</span> in passives. A bare past participle in a headline = "has been / was …-ed". To understand a headline, mentally restore the deleted words:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Headline</th><th>Restored sentence</th><th>English</th></tr>
+    <tr><td class="no-text">Mann pågrepet etter brann</td><td class="no-text">En mann ble pågrepet etter en brann.</td><td>A man was arrested after a fire.</td></tr>
+    <tr><td class="no-text">Kvinne til sykehus etter ulykke på E6</td><td class="no-text">En kvinne ble kjørt til sykehus etter en ulykke på E6.</td><td>A woman was taken to hospital after an accident on the E6.</td></tr>
+    <tr><td class="no-text">Skole stengt etter vannlekkasje</td><td class="no-text">En skole er stengt etter en vannlekkasje.</td><td>A school is closed after a water leak.</td></tr>
+    <tr><td class="no-text">Frykter flere oppsigelser</td><td class="no-text">Man/de frykter flere oppsigelser.</td><td>(They/people) fear more layoffs. (Subject dropped!)</td></tr>
+    <tr><td class="no-text">Får kritikk for pengebruken</td><td class="no-text">Kommunen/han får kritikk for pengebruken.</td><td>(Someone) is being criticized for the spending.</td></tr>
+  </table></div>
+  <p>Note the last two: headlines often drop the <em>subject</em> when it's in the picture caption or previous headline — <span class="no-text">Frykter…</span>, <span class="no-text">Får…</span>, <span class="no-text">Vil…</span> starting a headline means "somebody (named elsewhere) fears/gets/wants".</p>
+
+  <h3>Reporting verbs — the credibility scale</h3>
+  <p>News language grades how sure the information is by choice of verb. This is the same <span class="no-text">påstå/hevde</span> system from Lesson 44, now in its natural habitat:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Ifølge politiet skjedde ulykken ved midnatt.</td><td>According to the police, the accident happened at midnight.</td></tr>
+    <tr><td class="no-text">Politiet opplyser at tre personer er skadd.</td><td>The police state/inform that three people are injured. (neutral, official)</td></tr>
+    <tr><td class="no-text">Selskapet bekrefter at direktøren går av.</td><td>The company confirms that the director is stepping down.</td></tr>
+    <tr><td class="no-text">Statsråden avviser kritikken.</td><td>The minister rejects/dismisses the criticism.</td></tr>
+    <tr><td class="no-text">Vitner hevder at det ble ropt om hjelp.</td><td>Witnesses claim that cries for help were heard. (unverified)</td></tr>
+    <tr><td class="no-text">Naboen påstår at han ikke hørte noe.</td><td>The neighbour claims he heard nothing. (doubt implied)</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Reading <span class="no-text">«Mann pågrepet»</span> as a present-tense "man arrests" or a noun phrase — and missing that a whole passive verb was deleted. The bare participle (<span class="no-text">pågrepet, dømt, skadd, drept, stengt, avlyst</span>) always means <strong>was/has been X-ed</strong>. Related trap: <span class="no-text">tiltalt</span> vs <span class="no-text">dømt</span> — <span class="no-text">tiltalt</span> = charged/indicted (trial not finished), <span class="no-text">dømt</span> = convicted and sentenced. Norwegian media are careful about this distinction; you should be too when retelling a story.</p>
+  </div>
+
+  <h3>Anatomy of a news lead — annotated</h3>
+  <p>A typical first sentence (<span class="no-text">ingress</span>) packs who-what-where-when into one line. Real-style example:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Piece</th><th>Text</th><th>What it does</th></tr>
+    <tr><td>Lead</td><td class="no-text">En mann i 40-årene er pågrepet etter en boligbrann i Trondheim natt til søndag, opplyser politiet.</td><td>A man in his 40s has been arrested after a house fire in Trondheim in the early hours of Sunday, police state.</td></tr>
+    <tr><td class="no-text">En mann i 40-årene</td><td>—</td><td>WHO — age given as a decade, standard style ("in his forties").</td></tr>
+    <tr><td class="no-text">er pågrepet</td><td>—</td><td>WHAT — passive; the doer (police) comes last.</td></tr>
+    <tr><td class="no-text">etter en boligbrann i Trondheim</td><td>—</td><td>WHY/WHERE — compound noun <em>bolig+brann</em> = residential fire.</td></tr>
+    <tr><td class="no-text">natt til søndag</td><td>—</td><td>WHEN — "the night leading into Sunday", classic news time phrase.</td></tr>
+    <tr><td class="no-text">, opplyser politiet</td><td>—</td><td>SOURCE — tagged on at the end with an inverted reporting verb.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">ifølge</td><td>according to</td><td class="sounds">i-FØL-ge</td></tr>
+    <tr><td class="no-text">en granskning</td><td>an investigation/inquiry</td><td class="sounds">GRANSK-ning</td></tr>
+    <tr><td class="no-text">pågrepet</td><td>arrested (apprehended)</td><td class="sounds">PÅ-greppet</td></tr>
+    <tr><td class="no-text">tiltalt</td><td>charged, indicted</td><td class="sounds">TILL-talt</td></tr>
+    <tr><td class="no-text">dømt</td><td>convicted, sentenced</td><td class="sounds">dømt</td></tr>
+    <tr><td class="no-text">et vitne</td><td>a witness</td><td class="sounds">et VITT-ne</td></tr>
+    <tr><td class="no-text">en ordfører</td><td>a mayor</td><td class="sounds">OR-fører</td></tr>
+    <tr><td class="no-text">en statsråd</td><td>a government minister</td><td class="sounds">STATS-råd</td></tr>
+    <tr><td class="no-text">regjeringen</td><td>the government (cabinet)</td><td class="sounds">re-JÆÆR-ingen</td></tr>
+    <tr><td class="no-text">Stortinget</td><td>the (Norwegian) Parliament</td><td class="sounds">STOOR-tinge</td></tr>
+    <tr><td class="no-text">kommunen</td><td>the municipality</td><td class="sounds">kom-MUU-nen</td></tr>
+    <tr><td class="no-text">NAV</td><td>the welfare/labour agency (benefits, unemployment)</td><td class="sounds">naav</td></tr>
+    <tr><td class="no-text">LO</td><td>the trade union confederation</td><td class="sounds">ell-oo</td></tr>
+    <tr><td class="no-text">NHO</td><td>the employers' organisation</td><td class="sounds">enn-hå-oo</td></tr>
+    <tr><td class="no-text">natt til søndag</td><td>in the early hours of Sunday</td><td class="sounds">natt te SØNN-da</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Did you see the news?</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Så du Dagsrevyen i går? Det brant i et leilighetsbygg i sentrum.</span>
+      <span class="en">Did you watch Dagsrevyen yesterday? There was a fire in an apartment building downtown.</span></p>
+    <p class="line"><span class="speaker">Ben:</span>
+      <span class="no">Jeg leste bare overskriften: «Mann pågrepet etter brann». Ble noen skadd?</span>
+      <span class="en">I only read the headline: "Man arrested after fire". Was anyone hurt?</span></p>
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Ifølge politiet er to personer lettere skadd. De opplyste at brannen trolig var påsatt.</span>
+      <span class="en">According to the police, two people were slightly injured. They stated that the fire was probably arson.</span></p>
+    <p class="line"><span class="speaker">Ben:</span>
+      <span class="no">Uff. Er han dømt allerede, da?</span>
+      <span class="en">Ugh. So has he been convicted already?</span></p>
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Nei, nei — han er bare pågrepet. Han er ikke engang tiltalt ennå. Det tar tid, det der.</span>
+      <span class="en">No, no — he's only been arrested. He hasn't even been charged yet. That stuff takes time.</span></p>
+    <p class="line"><span class="speaker">Ben:</span>
+      <span class="no">Sant. Og naboene, da? Et vitne hevdet visst at han hadde truet noen tidligere.</span>
+      <span class="en">True. And the neighbours? Apparently a witness claimed he had threatened someone before.</span></p>
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Ja, men det avviste advokaten hans fullstendig. Vi får se hva granskningen viser.</span>
+      <span class="en">Yes, but his lawyer completely rejected that. We'll see what the investigation shows.</span></p>
+    <p class="line"><span class="speaker">Ben:</span>
+      <span class="no">Du er jo helt journalist snart. Jeg må begynne å se nyhetene på norsk igjen, altså.</span>
+      <span class="en">You're practically a journalist by now. I really need to start watching the news in Norwegian again.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: Dagsrevyen and the learner's ladder</span>
+    <p>NRK's <strong>Dagsrevyen</strong> (19:00) is fast but standard — anchors speak clear Urban East Norwegian with newsroom rhythm, which makes it ideal B2 listening. Expect: a headline block, then items that always follow lead → reporter on location → interview clips. The interview clips are where dialects appear; that's a feature, not a bug — a farmer from Trøndelag on the news is the gentlest dialect exposure you'll find, because the topic and context are already known.</p>
+    <p><strong>Sources ranked by difficulty:</strong> 1) <span class="no-text">Klar Tale</span> — news written AND read aloud in deliberately simple, slow Norwegian: start here if bulletins feel like a wall. 2) <span class="no-text">NRK</span> (radio/TV/nrk.no) — standard speech, professional pacing. 3) <span class="no-text">Aftenposten</span> and the other big papers — denser written style, great for vocabulary mining. Routine that works: read the nrk.no article first, then watch the TV item on the same story — you'll hear words you just read.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Decode the org-chart once and for all:</strong> <span class="no-text">regjeringen</span> = the cabinet (executive), <span class="no-text">Stortinget</span> = parliament (makes laws), <span class="no-text">kommunen</span> = your municipality (schools, roads, barnehage), <span class="no-text">statsråd</span> = minister, <span class="no-text">ordfører</span> = mayor. <span class="no-text">NAV</span> pays benefits, <span class="no-text">LO</span> is the big union bloc, <span class="no-text">NHO</span> is the employers' side — every spring they fight about wages in the <span class="no-text">lønnsoppgjør</span>, and it dominates the news for weeks.</p>
+    <p><strong>Headline drill:</strong> open nrk.no, take five headlines, and say the restored full sentence out loud (<span class="no-text">«Skole stengt» → «En skole er stengt»</span>). Two minutes a day and headline grammar becomes automatic.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Restore the full sentence: «Kvinne dømt etter hytteinnbrudd»
+      <details><summary>Answer</summary><span class="no-text">En kvinne er/ble dømt etter et hytteinnbrudd.</span> — A woman was convicted after a cabin break-in.</details></li>
+    <li>Restore the full sentence: «Frykter dyrere strøm til vinteren»
+      <details><summary>Answer</summary><span class="no-text">Man/eksperter frykter dyrere strøm til vinteren.</span> — (People/experts) fear more expensive electricity this winter. The subject is dropped and named elsewhere.</details></li>
+    <li>What's the difference between <span class="no-text">tiltalt</span> and <span class="no-text">dømt</span>?
+      <details><summary>Answer</summary><span class="no-text">tiltalt</span> = formally charged, awaiting/undergoing trial; <span class="no-text">dømt</span> = convicted and sentenced. <span class="no-text">pågrepet</span> is earlier still: arrested.</details></li>
+    <li>Which reporting verb signals doubt: <span class="no-text">opplyser, bekrefter, påstår</span>?
+      <details><summary>Answer</summary><span class="no-text">påstår</span> — the journalist is flagging an unverified or disputed claim. <span class="no-text">opplyser</span> and <span class="no-text">bekrefter</span> present information as reliable/official.</details></li>
+    <li>Translate: "According to the municipality, the school will be closed on Monday."
+      <details><summary>Answer</summary><span class="no-text">Ifølge kommunen blir skolen stengt på mandag.</span> (Note the inversion after <em>ifølge kommunen</em> — V2!)</details></li>
+    <li>In a bulletin you hear <span class="sounds">«ell-oo å enn-hå-oo møtes te forhandlinger»</span>. Who is meeting?
+      <details><summary>Answer</summary><span class="no-text">LO og NHO møtes til forhandlinger.</span> — The trade union confederation and the employers' organisation are meeting for (wage) negotiations.</details></li>
+    <li>What does <span class="no-text">natt til lørdag</span> mean — Friday night or Saturday night?
+      <details><summary>Answer</summary>The night from Friday <em>into</em> Saturday (the early hours of Saturday). News time phrases count the night by the morning it leads to.</details></li>
+    <li>Rank for a learner, easiest first: Aftenposten, Klar Tale, NRK.
+      <details><summary>Answer</summary><span class="no-text">Klar Tale</span> (simplified, slow audio) → <span class="no-text">NRK</span> (standard broadcast speech) → <span class="no-text">Aftenposten</span> (dense written prose).</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-44.html">← Lesson 44: Synonyms &amp; precision</a>
+    <a href="lesson-46.html">Next: Debate &amp; argumentation →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

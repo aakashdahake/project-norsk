@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundation 11: Places, directions &amp; getting around | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="foundation-10.html">← Foundation 10: Days, months, seasons &amp; the clock</a>
+    <a href="foundation-12.html">Next: Questions &amp; 40 survival phrases →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a1">A1</span>
+  <h1>Foundation 11: Places, directions &amp; getting around</h1>
+  <p class="lesson-intro">Where you are, where you're going, and how you'll get there. This foundation covers the everyday place words, the <span class="no-text">på</span>/<span class="no-text">i</span> split that makes learners freeze mid-sentence, the directions you need when someone points down a street, and the transport phrases that get you onto the right bus.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>Norwegian splits location prepositions three ways: <strong>på</strong> and <strong>i</strong> for where you <em>are</em>, and <strong>til</strong> for where you're <em>going</em>. The English "at / in / to" mapping is not one-to-one, so the safest approach at A1 is to learn the common places as fixed pairs and absorb the logic underneath.</p>
+
+  <h3>På vs. i — the rough logic</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">på jobb / på jobben</td><td>at work</td></tr>
+    <tr><td class="no-text">på skolen</td><td>at school</td></tr>
+    <tr><td class="no-text">på butikken</td><td>at the shop</td></tr>
+    <tr><td class="no-text">på kino</td><td>at the cinema</td></tr>
+    <tr><td class="no-text">på apoteket</td><td>at the pharmacy</td></tr>
+    <tr><td class="no-text">på stasjonen</td><td>at the station</td></tr>
+    <tr><td class="no-text">i byen</td><td>in town / downtown</td></tr>
+    <tr><td class="no-text">i Oslo</td><td>in Oslo</td></tr>
+    <tr><td class="no-text">i Norge</td><td>in Norway</td></tr>
+    <tr><td class="no-text">i huset / i leiligheten</td><td>in the house / in the flat</td></tr>
+    <tr><td class="no-text">i banken</td><td>in / at the bank</td></tr>
+    <tr><td class="no-text">i butikken</td><td>inside the shop</td></tr>
+  </table></div>
+  <p><strong>The rough rule:</strong> use <span class="no-text">i</span> when you mean genuinely <em>inside an enclosed space</em>, or for towns, countries and regions. Use <span class="no-text">på</span> for <em>institutions and activity places</em> — places you go to <em>do something</em>: work, school, the shop, the cinema, the doctor, the station. That's why both <span class="no-text">på butikken</span> and <span class="no-text">i butikken</span> exist: <span class="no-text">på butikken</span> = "at the shop" (out doing the shopping), <span class="no-text">i butikken</span> = "inside the shop building".</p>
+  <p>There are plenty of exceptions and idioms — <span class="no-text">på hytta</span>, <span class="no-text">på landet</span>, <span class="no-text">i barnehagen</span> — so don't try to derive every case. <em>Lesson 9 gives the full treatment.</em> For now, memorise the table above; it covers most of daily life.</p>
+
+  <h3>Til for direction</h3>
+  <p>When you're <strong>moving towards</strong> a place, the preposition is <span class="no-text">til</span> — regardless of whether the static form uses <em>på</em> or <em>i</em>.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg skal til Oslo.</td><td>I'm going to Oslo.</td></tr>
+    <tr><td class="no-text">Jeg skal til legen.</td><td>I'm going to the doctor.</td></tr>
+    <tr><td class="no-text">Bussen går til sentrum.</td><td>The bus goes to the city centre.</td></tr>
+    <tr><td class="no-text">Hvordan kommer jeg til stasjonen?</td><td>How do I get to the station?</td></tr>
+    <tr><td class="no-text">Jeg er på jobb. / Jeg skal på jobb.</td><td>I'm at work. / I'm going to work.</td></tr>
+    <tr><td class="no-text">Jeg er hjemme. / Jeg skal hjem.</td><td>I'm at home. / I'm going home.</td></tr>
+  </table></div>
+  <p>Two things to notice. First, <span class="no-text">på</span> can also express movement with activity places — <span class="no-text">«Jeg skal på jobb»</span> and <span class="no-text">«Jeg skal på kino»</span> are both normal. Second, "home" is irregular and has two forms: <span class="no-text">hjemme</span> (static, "at home") vs. <span class="no-text">hjem</span> (motion, "homewards"). The same pattern applies to <span class="no-text">inne/inn</span>, <span class="no-text">ute/ut</span>, <span class="no-text">oppe/opp</span>, <span class="no-text">nede/ned</span>.</p>
+
+  <h3>Direction words</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">til høyre</td><td>to the right</td></tr>
+    <tr><td class="no-text">til venstre</td><td>to the left</td></tr>
+    <tr><td class="no-text">rett fram</td><td>straight ahead</td></tr>
+    <tr><td class="no-text">over gata</td><td>across the street</td></tr>
+    <tr><td class="no-text">forbi kirka</td><td>past the church</td></tr>
+    <tr><td class="no-text">ved siden av banken</td><td>next to the bank</td></tr>
+    <tr><td class="no-text">bak stasjonen</td><td>behind the station</td></tr>
+    <tr><td class="no-text">foran inngangen</td><td>in front of the entrance</td></tr>
+    <tr><td class="no-text">rundt hjørnet</td><td>around the corner</td></tr>
+    <tr><td class="no-text">rett over gata</td><td>directly across the street</td></tr>
+    <tr><td class="no-text">i andre etasje</td><td>on the second floor</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">butikk</td><td>shop</td><td class="sounds">bu-tikk</td></tr>
+    <tr><td class="no-text">apotek</td><td>pharmacy</td><td class="sounds">a-po-tek</td></tr>
+    <tr><td class="no-text">bank</td><td>bank</td><td class="sounds">bank</td></tr>
+    <tr><td class="no-text">post / postkontor</td><td>post / post office</td><td class="sounds">påst</td></tr>
+    <tr><td class="no-text">lege</td><td>doctor</td><td class="sounds">le-ge</td></tr>
+    <tr><td class="no-text">legekontor</td><td>doctor's surgery</td><td class="sounds">le-ge-kon-tor</td></tr>
+    <tr><td class="no-text">skole</td><td>school</td><td class="sounds">sko-le</td></tr>
+    <tr><td class="no-text">jobb</td><td>work / job</td><td class="sounds">jobb</td></tr>
+    <tr><td class="no-text">sentrum</td><td>city centre</td><td class="sounds">sen-trum</td></tr>
+    <tr><td class="no-text">stasjon</td><td>station</td><td class="sounds">sta-sjon</td></tr>
+    <tr><td class="no-text">holdeplass</td><td>bus stop</td><td class="sounds">holle-plass</td></tr>
+    <tr><td class="no-text">flyplass</td><td>airport</td><td class="sounds">fly-plass</td></tr>
+    <tr><td class="no-text">bibliotek</td><td>library</td><td class="sounds">bi-blio-tek</td></tr>
+    <tr><td class="no-text">kino</td><td>cinema</td><td class="sounds">chi-no</td></tr>
+    <tr><td class="no-text">buss</td><td>bus</td><td class="sounds">buss</td></tr>
+    <tr><td class="no-text">trikk</td><td>tram</td><td class="sounds">trikk</td></tr>
+    <tr><td class="no-text">T-bane</td><td>metro / underground</td><td class="sounds">te-ba-ne</td></tr>
+    <tr><td class="no-text">tog</td><td>train</td><td class="sounds">tåg</td></tr>
+    <tr><td class="no-text">bil</td><td>car</td><td class="sounds">bil</td></tr>
+    <tr><td class="no-text">sykkel</td><td>bicycle</td><td class="sounds">sykkel</td></tr>
+    <tr><td class="no-text">til fots</td><td>on foot</td><td class="sounds">til fots</td></tr>
+    <tr><td class="no-text">billett</td><td>ticket</td><td class="sounds">bi-lett</td></tr>
+    <tr><td class="no-text">Når går bussen?</td><td>When does the bus leave?</td><td class="sounds">når går bussen?</td></tr>
+    <tr><td class="no-text">Hvor er nærmeste holdeplass?</td><td>Where is the nearest bus stop?</td><td class="sounds">vor e nærmeste holleplass?</td></tr>
+    <tr><td class="no-text">Går denne til sentrum?</td><td>Does this one go to the centre?</td><td class="sounds">går denne til sentrum?</td></tr>
+    <tr><td class="no-text">Hvor lang tid tar det?</td><td>How long does it take?</td><td class="sounds">vor lang ti tar de?</td></tr>
+    <tr><td class="no-text">Hvordan kommer jeg til…?</td><td>How do I get to…?</td><td class="sounds">vordan kommer jæ til…?</td></tr>
+    <tr><td class="no-text">Er det langt herfra?</td><td>Is it far from here?</td><td class="sounds">e de langt hærfra?</td></tr>
+    <tr><td class="no-text">Det er ikke langt.</td><td>It's not far.</td><td class="sounds">de e 'ke langt</td></tr>
+    <tr><td class="no-text">Jeg går av på neste.</td><td>I'm getting off at the next stop.</td><td class="sounds">jæ går a på neste</td></tr>
+    <tr><td class="no-text">Må jeg bytte?</td><td>Do I have to change (lines)?</td><td class="sounds">må jæ bytte?</td></tr>
+    <tr><td class="no-text">Jeg tar trikken til jobb.</td><td>I take the tram to work.</td><td class="sounds">jæ tar trikken til jobb</td></tr>
+    <tr><td class="no-text">Jeg sykler hver dag.</td><td>I cycle every day.</td><td class="sounds">jæ sykler vær dag</td></tr>
+    <tr><td class="no-text">Det tar tjue minutter.</td><td>It takes twenty minutes.</td><td class="sounds">de tar tjue minutter</td></tr>
+    <tr><td class="no-text">til høyre</td><td>to the right</td><td class="sounds">til høyre</td></tr>
+    <tr><td class="no-text">til venstre</td><td>to the left</td><td class="sounds">til venstre</td></tr>
+    <tr><td class="no-text">rett fram</td><td>straight ahead</td><td class="sounds">rett framm</td></tr>
+    <tr><td class="no-text">ved siden av</td><td>next to</td><td class="sounds">ve sian a</td></tr>
+    <tr><td class="no-text">Jeg går meg bort.</td><td>I get lost.</td><td class="sounds">jæ går mæ bort</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Asking the way</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Unnskyld, vet du hvor nærmeste apotek er?</span>
+      <span class="en">Excuse me, do you know where the nearest pharmacy is?</span></p>
+    <p class="line"><span class="speaker">Dame:</span>
+      <span class="no">Ja, du går rett fram, så til venstre ved banken.</span>
+      <span class="en">Yes, you go straight ahead, then left at the bank.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Rett fram og til venstre. Er det langt herfra?</span>
+      <span class="en">Straight ahead and to the left. Is it far from here?</span></p>
+    <p class="line"><span class="speaker">Dame:</span>
+      <span class="no">Nei, fem minutter til fots. Det ligger ved siden av biblioteket.</span>
+      <span class="en">No, five minutes on foot. It's next to the library.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Takk! Og hvordan kommer jeg til sentrum etterpå?</span>
+      <span class="en">Thanks! And how do I get to the city centre afterwards?</span></p>
+    <p class="line"><span class="speaker">Dame:</span>
+      <span class="no">Da tar du bussen. Holdeplassen er rett over gata, bak kiosken.</span>
+      <span class="en">Then you take the bus. The stop is right across the street, behind the kiosk.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Går den bussen til stasjonen også?</span>
+      <span class="en">Does that bus go to the station too?</span></p>
+    <p class="line"><span class="speaker">Dame:</span>
+      <span class="no">Ja, men du må bytte på Jernbanetorget. Det tar cirka tjue minutter.</span>
+      <span class="en">Yes, but you have to change at Jernbanetorget. It takes about twenty minutes.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Supert. Tusen takk for hjelpen!</span>
+      <span class="en">Great. Thanks a lot for the help!</span></p>
+    <p class="line"><span class="speaker">Dame:</span>
+      <span class="no">Bare hyggelig. Lykke til!</span>
+      <span class="en">You're welcome. Good luck!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: directions come at you fast</span>
+    <p>Directions are the classic "I asked in Norwegian and then understood nothing" situation, because the answer arrives as one long compressed stream. Three things collapse:</p>
+    <ul>
+      <li><span class="no-text">ved siden av</span> → <span class="sounds">ve sian a</span>. Both <em>d</em>'s and the final <em>v</em> disappear. It's three syllables, not five.</li>
+      <li><span class="no-text">hvor</span> and <span class="no-text">hvordan</span> lose the h entirely: <span class="sounds">vor</span>, <span class="sounds">vordan</span>. So <span class="no-text">«Hvordan kommer jeg til…»</span> is <span class="sounds">vordan kommer jæ til…</span></li>
+      <li><span class="no-text">holdeplass</span> → <span class="sounds">holle-plass</span>. The <em>ld</em> assimilates, like in <span class="no-text">kveld</span> → <span class="sounds">kvell</span> and <span class="no-text">holde</span> → <span class="sounds">holle</span>.</li>
+    </ul>
+    <p>Also: <span class="no-text">kino</span> starts with the soft <em>kj</em>-sound, <span class="sounds">chi-no</span>, not a hard "k". And <span class="no-text">tog</span> is <span class="sounds">tåg</span> with a silent-ish g — a short, dark vowel.</p>
+    <p><strong>Survival strategy:</strong> you don't need every word. Listen for the four anchors — <span class="sounds">høyre, venstre, rett fram, forbi</span> — and the number of minutes. Then confirm what you caught: <span class="no-text">«Så til venstre ved banken?»</span> — "Then left at the bank?" Repeating it back is what native speakers do too.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Learn places as chunks, not rules.</strong> Store <span class="no-text">på jobb</span>, <span class="no-text">på skolen</span>, <span class="no-text">i byen</span>, <span class="no-text">til Oslo</span> as single units the way you stored "at work" in English. Trying to derive the preposition mid-sentence is what causes the pause that makes people switch to English.</p>
+    <p><strong>Ask closed questions.</strong> An open question gets you a paragraph you can't parse. <span class="no-text">«Går denne til sentrum?»</span> gets you <span class="no-text">ja</span> or <span class="no-text">nei</span>. At A1 that's a much better trade.</p>
+    <p><strong>Norwegian transport vocabulary is compound-heavy.</strong> Once you know <span class="no-text">plass</span> (place/square) you get <span class="no-text">holdeplass</span> (stop) and <span class="no-text">flyplass</span> (airport). <span class="no-text">bane</span> (track) gives <span class="no-text">T-bane</span> and <span class="no-text">jernbane</span> (railway). Break long words at the seams and they stop being scary.</p>
+    <p><strong>Two false friends.</strong> <span class="no-text">post</span> means mail, not a job posting. And <span class="no-text">et kontor</span> is an office; <span class="no-text">legekontor</span> is a doctor's surgery, not an administrative office.</p>
+  </div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ Don't say «på Oslo»</span>
+    <p>Cities, countries and regions always take <span class="no-text">i</span>: <span class="no-text">i Oslo, i Bergen, i Norge, i Nord-Norge</span>. Saying <em>«på Oslo»</em> ❌ is one of the most immediately foreign-sounding errors you can make. (Small islands and a handful of place names are the exception — <span class="no-text">på Island</span>, <span class="no-text">på Nesodden</span> — but treat those as memorised oddities.)</p>
+    <p>Also don't confuse <span class="no-text">hjem</span> and <span class="no-text">hjemme</span>. <span class="no-text">«Jeg er hjemme»</span> = "I'm at home." <span class="no-text">«Jeg går hjem»</span> = "I'm going home." Saying <em>«Jeg er hjem»</em> ❌ is ungrammatical — the <em>-e</em> form marks staying put.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Produce each answer aloud, then check.</p>
+  <ol class="practice">
+    <li>Fill in <span class="no-text">på</span> or <span class="no-text">i</span>: «Jeg jobber ___ sentrum, men jeg bor ___ Bergen.»
+      <details><summary>Answer</summary><span class="no-text">Jeg jobber i sentrum, men jeg bor i Bergen.</span> — "I work in the city centre, but I live in Bergen." Towns take <em>i</em>, and <em>sentrum</em> is treated as an area, so also <em>i</em>.</details></li>
+    <li>Ask where the nearest bus stop is.
+      <details><summary>Answer</summary><span class="no-text">Hvor er nærmeste holdeplass?</span> — "Where is the nearest bus stop?" Sounds like <span class="sounds">vor e nærmeste holleplass?</span></details></li>
+    <li>Translate: "I'm going to the doctor tomorrow, and then I'm going home."
+      <details><summary>Answer</summary><span class="no-text">Jeg skal til legen i morgen, og så skal jeg hjem.</span> (Motion → <em>til</em>; "home" as motion → <em>hjem</em>, not <em>hjemme</em>.)</details></li>
+    <li>You're on a bus and unsure it's the right one. Ask.
+      <details><summary>Answer</summary><span class="no-text">Unnskyld, går denne til sentrum?</span> — "Excuse me, does this one go to the city centre?" Or with the line number: <span class="no-text">«Går trettien til stasjonen?»</span></details></li>
+    <li>Give these directions in Norwegian: straight ahead, past the church, then right — it's next to the library.
+      <details><summary>Answer</summary><span class="no-text">Rett fram, forbi kirka, så til høyre. Det ligger ved siden av biblioteket.</span></details></li>
+    <li>Spot the error: «Jeg bor på Oslo og jobber på en bank i sentrum.»
+      <details><summary>Answer</summary>Cities take <em>i</em>: <span class="no-text">Jeg bor i Oslo og jobber i en bank i sentrum.</span> — "I live in Oslo and work at a bank in the city centre."</details></li>
+    <li>Translate: "How long does it take by train? — About forty minutes."
+      <details><summary>Answer</summary><span class="no-text">Hvor lang tid tar det med tog? — Cirka førti minutter.</span> (Means of transport takes <em>med</em>: <span class="no-text">med buss, med bil, med tog</span> — but "on foot" is <span class="no-text">til fots</span>.)</details></li>
+    <li>Say how you get to work, using at least two words from this foundation.
+      <details><summary>Answer</summary>For example: <span class="no-text">Jeg tar T-banen til jobb, og så går jeg fem minutter til fots.</span> — "I take the metro to work, and then I walk five minutes." Or: <span class="no-text">Jeg sykler til jobb hver dag.</span> — "I cycle to work every day."</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="foundation-10.html">← Foundation 10: Days, months, seasons &amp; the clock</a>
+    <a href="foundation-12.html">Next: Questions &amp; 40 survival phrases →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

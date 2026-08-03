@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The ~100 irregular verbs you actually need | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="word-order.html">🧱 Word order master page</a>
+    <a href="spoken-norwegian.html">🎧 Spoken Norwegian cheat-sheet</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-ref">REF</span>
+  <h1>The ~100 irregular (strong) verbs you actually need</h1>
+  <p class="lesson-intro">Norwegian has only about 150 irregular verbs in real use, and the 100 below cover essentially all everyday speech. The <strong>~20 highest-frequency verbs are in bold</strong> — those you must know cold, in all forms, because they appear reduced and swallowed in fast speech. The rest you can learn by pattern (see the vowel-shift box at the bottom).</p>
+</header>
+
+<section>
+  <h2>How to read this table</h2>
+  <p>Forms given: <em>Infinitive</em> (å-form) — <em>Present</em> (what happens now) — <em>Past / preteritum</em> (yesterday) — <em>Perfect</em> (with <span class="no-text">har</span>). Where Bokmål officially allows two spellings, the most common spoken-Oslo form is listed first. Verbs like <span class="no-text">brenne</span> and <span class="no-text">henge</span> have a strong form (intransitive: something burns/hangs by itself) and a weak form (transitive: you burn/hang something) — noted in the English column.</p>
+</section>
+
+<section>
+  <h2>The table (alphabetical, Norwegian order: æ ø å last)</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Infinitive</th><th>Present</th><th>Past (preteritum)</th><th>Perfect (har …)</th><th>English</th></tr>
+    <tr><td class="no-text">be</td><td class="no-text">ber</td><td class="no-text">ba</td><td class="no-text">har bedt</td><td>ask (someone to), pray</td></tr>
+    <tr><td class="no-text">bestå</td><td class="no-text">består</td><td class="no-text">besto</td><td class="no-text">har bestått</td><td>pass (an exam); consist of</td></tr>
+    <tr><td class="no-text">binde</td><td class="no-text">binder</td><td class="no-text">bandt</td><td class="no-text">har bundet</td><td>tie, bind</td></tr>
+    <tr><td class="no-text">bite</td><td class="no-text">biter</td><td class="no-text">bet</td><td class="no-text">har bitt</td><td>bite</td></tr>
+    <tr><td class="no-text"><strong>bli</strong></td><td class="no-text"><strong>blir</strong></td><td class="no-text"><strong>ble</strong></td><td class="no-text"><strong>har blitt</strong></td><td><strong>become, get; stay; (passive aux.)</strong></td></tr>
+    <tr><td class="no-text">brekke</td><td class="no-text">brekker</td><td class="no-text">brakk</td><td class="no-text">har brukket</td><td>break (a bone, a stick)</td></tr>
+    <tr><td class="no-text">brenne</td><td class="no-text">brenner</td><td class="no-text">brant</td><td class="no-text">har brent</td><td>burn (be on fire; weak <em>brente</em> = burn sth.)</td></tr>
+    <tr><td class="no-text">bringe</td><td class="no-text">bringer</td><td class="no-text">brakte</td><td class="no-text">har brakt</td><td>bring</td></tr>
+    <tr><td class="no-text">bryte</td><td class="no-text">bryter</td><td class="no-text">brøt</td><td class="no-text">har brutt</td><td>break (a rule, a habit)</td></tr>
+    <tr><td class="no-text">burde</td><td class="no-text">bør</td><td class="no-text">burde</td><td class="no-text">har burdet</td><td>ought to, should</td></tr>
+    <tr><td class="no-text">by</td><td class="no-text">byr</td><td class="no-text">bød</td><td class="no-text">har budt</td><td>offer, bid</td></tr>
+    <tr><td class="no-text">bære</td><td class="no-text">bærer</td><td class="no-text">bar</td><td class="no-text">har båret</td><td>carry</td></tr>
+    <tr><td class="no-text"><strong>dra</strong></td><td class="no-text"><strong>drar</strong></td><td class="no-text"><strong>dro</strong></td><td class="no-text"><strong>har dratt</strong></td><td><strong>go, leave; pull</strong></td></tr>
+    <tr><td class="no-text">drikke</td><td class="no-text">drikker</td><td class="no-text">drakk</td><td class="no-text">har drukket</td><td>drink</td></tr>
+    <tr><td class="no-text">drive</td><td class="no-text">driver</td><td class="no-text">drev</td><td class="no-text">har drevet</td><td>run (a business); be busy doing (<em>drive med</em>)</td></tr>
+    <tr><td class="no-text">ete</td><td class="no-text">eter</td><td class="no-text">åt</td><td class="no-text">har ett</td><td>eat (animals; rough/dialect for people)</td></tr>
+    <tr><td class="no-text">falle</td><td class="no-text">faller</td><td class="no-text">falt</td><td class="no-text">har falt</td><td>fall</td></tr>
+    <tr><td class="no-text"><strong>finne</strong></td><td class="no-text"><strong>finner</strong></td><td class="no-text"><strong>fant</strong></td><td class="no-text"><strong>har funnet</strong></td><td><strong>find</strong></td></tr>
+    <tr><td class="no-text">fly</td><td class="no-text">flyr</td><td class="no-text">fløy</td><td class="no-text">har fløyet</td><td>fly</td></tr>
+    <tr><td class="no-text">flyte</td><td class="no-text">flyter</td><td class="no-text">fløt</td><td class="no-text">har flytt</td><td>float, flow</td></tr>
+    <tr><td class="no-text">forlate</td><td class="no-text">forlater</td><td class="no-text">forlot</td><td class="no-text">har forlatt</td><td>leave (a place/person)</td></tr>
+    <tr><td class="no-text"><strong>forstå</strong></td><td class="no-text"><strong>forstår</strong></td><td class="no-text"><strong>forsto</strong></td><td class="no-text"><strong>har forstått</strong></td><td><strong>understand</strong></td></tr>
+    <tr><td class="no-text">forsvinne</td><td class="no-text">forsvinner</td><td class="no-text">forsvant</td><td class="no-text">har forsvunnet</td><td>disappear</td></tr>
+    <tr><td class="no-text">fortelle</td><td class="no-text">forteller</td><td class="no-text">fortalte</td><td class="no-text">har fortalt</td><td>tell (a story, news)</td></tr>
+    <tr><td class="no-text">fryse</td><td class="no-text">fryser</td><td class="no-text">frøs</td><td class="no-text">har frosset</td><td>freeze; be cold</td></tr>
+    <tr><td class="no-text"><strong>få</strong></td><td class="no-text"><strong>får</strong></td><td class="no-text"><strong>fikk</strong></td><td class="no-text"><strong>har fått</strong></td><td><strong>get, receive; be allowed to</strong></td></tr>
+    <tr><td class="no-text"><strong>gi</strong></td><td class="no-text"><strong>gir</strong></td><td class="no-text"><strong>ga</strong></td><td class="no-text"><strong>har gitt</strong></td><td><strong>give</strong></td></tr>
+    <tr><td class="no-text">gidde</td><td class="no-text">gidder</td><td class="no-text">gadd</td><td class="no-text">har giddet</td><td>be bothered to (<em>jeg gidder ikke</em> = I can't be bothered)</td></tr>
+    <tr><td class="no-text">gjelde</td><td class="no-text">gjelder</td><td class="no-text">gjaldt</td><td class="no-text">har gjeldt</td><td>apply to, be valid, concern</td></tr>
+    <tr><td class="no-text"><strong>gjøre</strong></td><td class="no-text"><strong>gjør</strong></td><td class="no-text"><strong>gjorde</strong></td><td class="no-text"><strong>har gjort</strong></td><td><strong>do, make</strong></td></tr>
+    <tr><td class="no-text">gli</td><td class="no-text">glir</td><td class="no-text">gled</td><td class="no-text">har glidd</td><td>slide, glide, slip</td></tr>
+    <tr><td class="no-text">gripe</td><td class="no-text">griper</td><td class="no-text">grep</td><td class="no-text">har grepet</td><td>grab, seize</td></tr>
+    <tr><td class="no-text">gråte</td><td class="no-text">gråter</td><td class="no-text">gråt</td><td class="no-text">har grått</td><td>cry, weep</td></tr>
+    <tr><td class="no-text"><strong>gå</strong></td><td class="no-text"><strong>går</strong></td><td class="no-text"><strong>gikk</strong></td><td class="no-text"><strong>har gått</strong></td><td><strong>go, walk</strong></td></tr>
+    <tr><td class="no-text">henge</td><td class="no-text">henger</td><td class="no-text">hang</td><td class="no-text">har hengt</td><td>hang (be hanging; weak <em>hengte</em> = hang sth. up)</td></tr>
+    <tr><td class="no-text">hete</td><td class="no-text">heter</td><td class="no-text">het</td><td class="no-text">har hett</td><td>be called (named)</td></tr>
+    <tr><td class="no-text">hjelpe</td><td class="no-text">hjelper</td><td class="no-text">hjalp</td><td class="no-text">har hjulpet</td><td>help</td></tr>
+    <tr><td class="no-text"><strong>holde</strong></td><td class="no-text"><strong>holder</strong></td><td class="no-text"><strong>holdt</strong></td><td class="no-text"><strong>har holdt</strong></td><td><strong>hold, keep</strong></td></tr>
+    <tr><td class="no-text">hugge</td><td class="no-text">hugger</td><td class="no-text">hugg</td><td class="no-text">har hugget</td><td>chop, hew (also spelled <em>hogge/hogg</em>)</td></tr>
+    <tr><td class="no-text">klype</td><td class="no-text">klyper</td><td class="no-text">kløp</td><td class="no-text">har kløpet</td><td>pinch</td></tr>
+    <tr><td class="no-text">knekke</td><td class="no-text">knekker</td><td class="no-text">knakk</td><td class="no-text">har knekt</td><td>snap, crack</td></tr>
+    <tr><td class="no-text"><strong>komme</strong></td><td class="no-text"><strong>kommer</strong></td><td class="no-text"><strong>kom</strong></td><td class="no-text"><strong>har kommet</strong></td><td><strong>come</strong></td></tr>
+    <tr><td class="no-text">krype</td><td class="no-text">kryper</td><td class="no-text">krøp</td><td class="no-text">har krøpet</td><td>crawl, creep</td></tr>
+    <tr><td class="no-text"><strong>kunne</strong></td><td class="no-text"><strong>kan</strong></td><td class="no-text"><strong>kunne</strong></td><td class="no-text"><strong>har kunnet</strong></td><td><strong>can, be able to</strong></td></tr>
+    <tr><td class="no-text">la</td><td class="no-text">lar</td><td class="no-text">lot</td><td class="no-text">har latt</td><td>let, allow</td></tr>
+    <tr><td class="no-text">late (som)</td><td class="no-text">later</td><td class="no-text">lot</td><td class="no-text">har latt</td><td>pretend (<em>late som</em>)</td></tr>
+    <tr><td class="no-text">le</td><td class="no-text">ler</td><td class="no-text">lo</td><td class="no-text">har ledd</td><td>laugh</td></tr>
+    <tr><td class="no-text">legge</td><td class="no-text">legger</td><td class="no-text">la</td><td class="no-text">har lagt</td><td>lay, put (down)</td></tr>
+    <tr><td class="no-text">lide</td><td class="no-text">lider</td><td class="no-text">led</td><td class="no-text">har lidd</td><td>suffer</td></tr>
+    <tr><td class="no-text">ligge</td><td class="no-text">ligger</td><td class="no-text">lå</td><td class="no-text">har ligget</td><td>lie, be lying (position)</td></tr>
+    <tr><td class="no-text">lyve</td><td class="no-text">lyver</td><td class="no-text">løy</td><td class="no-text">har løyet</td><td>lie (tell untruths)</td></tr>
+    <tr><td class="no-text">løpe</td><td class="no-text">løper</td><td class="no-text">løp</td><td class="no-text">har løpt</td><td>run</td></tr>
+    <tr><td class="no-text"><strong>måtte</strong></td><td class="no-text"><strong>må</strong></td><td class="no-text"><strong>måtte</strong></td><td class="no-text"><strong>har måttet</strong></td><td><strong>must, have to</strong></td></tr>
+    <tr><td class="no-text">nyte</td><td class="no-text">nyter</td><td class="no-text">nøt</td><td class="no-text">har nytt</td><td>enjoy</td></tr>
+    <tr><td class="no-text">rekke</td><td class="no-text">rekker</td><td class="no-text">rakk</td><td class="no-text">har rukket</td><td>make it in time, manage; reach</td></tr>
+    <tr><td class="no-text">renne</td><td class="no-text">renner</td><td class="no-text">rant</td><td class="no-text">har rent</td><td>run, flow (liquid)</td></tr>
+    <tr><td class="no-text">ri</td><td class="no-text">rir</td><td class="no-text">red</td><td class="no-text">har ridd</td><td>ride (a horse)</td></tr>
+    <tr><td class="no-text">rive</td><td class="no-text">river</td><td class="no-text">rev</td><td class="no-text">har revet</td><td>tear, rip; demolish</td></tr>
+    <tr><td class="no-text">ryke</td><td class="no-text">ryker</td><td class="no-text">røk</td><td class="no-text">har røket</td><td>smoke (give off smoke); snap/break (colloq.)</td></tr>
+    <tr><td class="no-text"><strong>se</strong></td><td class="no-text"><strong>ser</strong></td><td class="no-text"><strong>så</strong></td><td class="no-text"><strong>har sett</strong></td><td><strong>see, look</strong></td></tr>
+    <tr><td class="no-text">selge</td><td class="no-text">selger</td><td class="no-text">solgte</td><td class="no-text">har solgt</td><td>sell</td></tr>
+    <tr><td class="no-text">sette</td><td class="no-text">setter</td><td class="no-text">satte</td><td class="no-text">har satt</td><td>set, put (upright)</td></tr>
+    <tr><td class="no-text"><strong>si</strong></td><td class="no-text"><strong>sier</strong></td><td class="no-text"><strong>sa</strong></td><td class="no-text"><strong>har sagt</strong></td><td><strong>say</strong></td></tr>
+    <tr><td class="no-text">sitte</td><td class="no-text">sitter</td><td class="no-text">satt</td><td class="no-text">har sittet</td><td>sit, be sitting</td></tr>
+    <tr><td class="no-text">skjære</td><td class="no-text">skjærer</td><td class="no-text">skar</td><td class="no-text">har skåret</td><td>cut, carve</td></tr>
+    <tr><td class="no-text">skride</td><td class="no-text">skrider</td><td class="no-text">skred</td><td class="no-text">har skredet</td><td>stride, proceed (formal)</td></tr>
+    <tr><td class="no-text">skrike</td><td class="no-text">skriker</td><td class="no-text">skrek</td><td class="no-text">har skreket</td><td>scream, shriek</td></tr>
+    <tr><td class="no-text"><strong>skrive</strong></td><td class="no-text"><strong>skriver</strong></td><td class="no-text"><strong>skrev</strong></td><td class="no-text"><strong>har skrevet</strong></td><td><strong>write</strong></td></tr>
+    <tr><td class="no-text"><strong>skulle</strong></td><td class="no-text"><strong>skal</strong></td><td class="no-text"><strong>skulle</strong></td><td class="no-text"><strong>har skullet</strong></td><td><strong>shall, will, be going to</strong></td></tr>
+    <tr><td class="no-text">skyte</td><td class="no-text">skyter</td><td class="no-text">skjøt</td><td class="no-text">har skutt</td><td>shoot</td></tr>
+    <tr><td class="no-text">skyve</td><td class="no-text">skyver</td><td class="no-text">skjøv</td><td class="no-text">har skjøvet</td><td>push, shove</td></tr>
+    <tr><td class="no-text">slippe</td><td class="no-text">slipper</td><td class="no-text">slapp</td><td class="no-text">har sluppet</td><td>avoid having to; let go, drop</td></tr>
+    <tr><td class="no-text">slå</td><td class="no-text">slår</td><td class="no-text">slo</td><td class="no-text">har slått</td><td>hit, strike; mow; turn (on/off)</td></tr>
+    <tr><td class="no-text">slåss</td><td class="no-text">slåss</td><td class="no-text">sloss</td><td class="no-text">har slåss</td><td>fight (each other)</td></tr>
+    <tr><td class="no-text">smelle</td><td class="no-text">smeller</td><td class="no-text">smalt</td><td class="no-text">har smelt</td><td>bang, slam</td></tr>
+    <tr><td class="no-text">smøre</td><td class="no-text">smører</td><td class="no-text">smurte</td><td class="no-text">har smurt</td><td>butter (bread), grease; wax (skis)</td></tr>
+    <tr><td class="no-text">snyte</td><td class="no-text">snyter</td><td class="no-text">snøt</td><td class="no-text">har snytt</td><td>cheat; blow (one's nose)</td></tr>
+    <tr><td class="no-text">sove</td><td class="no-text">sover</td><td class="no-text">sov</td><td class="no-text">har sovet</td><td>sleep</td></tr>
+    <tr><td class="no-text">sprekke</td><td class="no-text">sprekker</td><td class="no-text">sprakk</td><td class="no-text">har sprukket</td><td>crack, burst</td></tr>
+    <tr><td class="no-text">springe</td><td class="no-text">springer</td><td class="no-text">sprang</td><td class="no-text">har sprunget</td><td>run, sprint</td></tr>
+    <tr><td class="no-text">spørre</td><td class="no-text">spør</td><td class="no-text">spurte</td><td class="no-text">har spurt</td><td>ask (a question)</td></tr>
+    <tr><td class="no-text">stige</td><td class="no-text">stiger</td><td class="no-text">steg</td><td class="no-text">har steget</td><td>rise, climb, increase</td></tr>
+    <tr><td class="no-text">stikke</td><td class="no-text">stikker</td><td class="no-text">stakk</td><td class="no-text">har stukket</td><td>sting, stick; pop by / dash off (colloq.)</td></tr>
+    <tr><td class="no-text">stjele</td><td class="no-text">stjeler</td><td class="no-text">stjal</td><td class="no-text">har stjålet</td><td>steal</td></tr>
+    <tr><td class="no-text">stryke</td><td class="no-text">stryker</td><td class="no-text">strøk</td><td class="no-text">har strøket</td><td>iron; fail (an exam); stroke</td></tr>
+    <tr><td class="no-text"><strong>stå</strong></td><td class="no-text"><strong>står</strong></td><td class="no-text"><strong>sto</strong></td><td class="no-text"><strong>har stått</strong></td><td><strong>stand; pass (an exam)</strong></td></tr>
+    <tr><td class="no-text">svi</td><td class="no-text">svir</td><td class="no-text">sved</td><td class="no-text">har svidd</td><td>sting, smart; scorch</td></tr>
+    <tr><td class="no-text">synge</td><td class="no-text">synger</td><td class="no-text">sang</td><td class="no-text">har sunget</td><td>sing</td></tr>
+    <tr><td class="no-text">synke</td><td class="no-text">synker</td><td class="no-text">sank</td><td class="no-text">har sunket</td><td>sink</td></tr>
+    <tr><td class="no-text"><strong>ta</strong></td><td class="no-text"><strong>tar</strong></td><td class="no-text"><strong>tok</strong></td><td class="no-text"><strong>har tatt</strong></td><td><strong>take</strong></td></tr>
+    <tr><td class="no-text">telle</td><td class="no-text">teller</td><td class="no-text">talte</td><td class="no-text">har talt</td><td>count</td></tr>
+    <tr><td class="no-text">tore</td><td class="no-text">tør</td><td class="no-text">torde</td><td class="no-text">har turt</td><td>dare</td></tr>
+    <tr><td class="no-text">treffe</td><td class="no-text">treffer</td><td class="no-text">traff</td><td class="no-text">har truffet</td><td>meet (by chance); hit (a target)</td></tr>
+    <tr><td class="no-text">trekke</td><td class="no-text">trekker</td><td class="no-text">trakk</td><td class="no-text">har trukket</td><td>pull, draw; deduct</td></tr>
+    <tr><td class="no-text">tvinge</td><td class="no-text">tvinger</td><td class="no-text">tvang</td><td class="no-text">har tvunget</td><td>force</td></tr>
+    <tr><td class="no-text">velge</td><td class="no-text">velger</td><td class="no-text">valgte</td><td class="no-text">har valgt</td><td>choose, elect</td></tr>
+    <tr><td class="no-text"><strong>ville</strong></td><td class="no-text"><strong>vil</strong></td><td class="no-text"><strong>ville</strong></td><td class="no-text"><strong>har villet</strong></td><td><strong>want to, will</strong></td></tr>
+    <tr><td class="no-text">vinne</td><td class="no-text">vinner</td><td class="no-text">vant</td><td class="no-text">har vunnet</td><td>win</td></tr>
+    <tr><td class="no-text"><strong>vite</strong></td><td class="no-text"><strong>vet</strong></td><td class="no-text"><strong>visste</strong></td><td class="no-text"><strong>har visst</strong></td><td><strong>know (a fact)</strong></td></tr>
+    <tr><td class="no-text">vokse</td><td class="no-text">vokser</td><td class="no-text">vokste</td><td class="no-text">har vokst</td><td>grow</td></tr>
+    <tr><td class="no-text"><strong>være</strong></td><td class="no-text"><strong>er</strong></td><td class="no-text"><strong>var</strong></td><td class="no-text"><strong>har vært</strong></td><td><strong>be</strong></td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>The patterns behind the chaos</h2>
+  <div class="box box-tips">
+    <span class="box-title">💡 Vowel-shift families — learn one, get ten free</span>
+    <p>Most strong verbs follow one of a handful of vowel-shift (ablaut) patterns. Spot the family and you can often guess the forms of a verb you've never studied:</p>
+    <p><strong>i – a – u:</strong> <span class="no-text">drikke–drakk–drukket, finne–fant–funnet, vinne–vant–vunnet, binde–bandt–bundet, springe–sprang–sprunget, synge–sang–sunget, stikke–stakk–stukket, forsvinne–forsvant–forsvunnet</span></p>
+    <p><strong>i – e – e:</strong> <span class="no-text">skrive–skrev–skrevet, bite–bet–bitt, gripe–grep–grepet, rive–rev–revet, stige–steg–steget, drive–drev–drevet</span></p>
+    <p><strong>y – ø – u/ø:</strong> <span class="no-text">bryte–brøt–brutt, skyte–skjøt–skutt, fryse–frøs–frosset, krype–krøp–krøpet, nyte–nøt–nytt, lyve–løy–løyet</span></p>
+    <p><strong>e/æ – a – å/u:</strong> <span class="no-text">bære–bar–båret, skjære–skar–skåret, stjele–stjal–stjålet, hjelpe–hjalp–hjulpet, treffe–traff–truffet, brekke–brakk–brukket</span></p>
+    <p><strong>-nne/-lle short verbs (a – e):</strong> <span class="no-text">brenne–brant–brent, renne–rant–rent, smelle–smalt–smelt, henge–hang–hengt</span></p>
+  </div>
+
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Hearing these verbs in the wild</span>
+    <p>The bold verbs are exactly the ones that get most reduced in speech: <span class="no-text">skal</span> → <span class="sounds">ska</span>, <span class="no-text">vet ikke</span> → <span class="sounds">ve'kke</span>, <span class="no-text">har ikke</span> → <span class="sounds">har'ke</span>. Past forms are often the <em>only</em> clearly audible clue that a sentence is about the past — <span class="sounds">jæ TOK bussen</span> vs <span class="sounds">jæ TAR bussen</span> — so drill the past forms of the bold verbs until recognition is instant. See the <a href="spoken-norwegian.html">spoken Norwegian cheat-sheet</a>.</p>
+  </div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ Four pairs that trip everyone</span>
+    <p><span class="no-text">ligge</span> (lie, be lying — <em>lå, har ligget</em>) vs <span class="no-text">legge</span> (lay sth. down — <em>la, har lagt</em>). <span class="no-text">sitte</span> (sit — <em>satt, har sittet</em>) vs <span class="no-text">sette</span> (set sth. — <em>satte, har satt</em>). Yes, the past of <em>sitte</em> (<em>satt</em>) looks like the perfect of <em>sette</em> (<em>har satt</em>) — context decides. Also don't confuse <span class="no-text">så</span> = "saw" (past of <em>se</em>) with <span class="no-text">så</span> = "so/then", one of the most frequent words in speech.</p>
+  </div>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="word-order.html">🧱 Word order master page</a>
+    <a href="spoken-norwegian.html">🎧 Spoken Norwegian cheat-sheet</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

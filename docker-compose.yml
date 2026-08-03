@@ -1,0 +1,7 @@
+services:
+  norsk:
+    build: .
+    container_name: norsk
+    ports:
+      - "8080:80"
+    restart: unless-stopped

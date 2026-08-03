@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundation 10: Days, months, seasons &amp; the clock | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="foundation-09.html">← Foundation 9: Food, drink &amp; shopping</a>
+    <a href="foundation-11.html">Next: Places, directions &amp; getting around →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a1">A1</span>
+  <h1>Foundation 10: Days, months, seasons &amp; the clock</h1>
+  <p class="lesson-intro">Time expressions are where "I read Norwegian fine" collapses in conversation — someone says <span class="no-text">«halv åtte»</span> and you show up an hour late. This foundation fixes the calendar words, the time-of-day words, and above all the Norwegian clock, which counts <em>towards</em> the coming hour, not away from the last one.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>Three rules govern almost everything here. First, <strong>days and months are written in lowercase</strong> in Norwegian — <span class="no-text">mandag</span>, not <em>Mandag</em>. Capitalising them is an instant tell that you're translating from English. Second, time expressions are built with <strong>i</strong> and <strong>på</strong>, and the choice is fixed per phrase — learn them as chunks. Third, the clock is stated in terms of the <strong>hour you are heading towards</strong>.</p>
+
+  <h3>Days of the week — all lowercase</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">mandag</td><td>Monday</td></tr>
+    <tr><td class="no-text">tirsdag</td><td>Tuesday</td></tr>
+    <tr><td class="no-text">onsdag</td><td>Wednesday</td></tr>
+    <tr><td class="no-text">torsdag</td><td>Thursday</td></tr>
+    <tr><td class="no-text">fredag</td><td>Friday</td></tr>
+    <tr><td class="no-text">lørdag</td><td>Saturday</td></tr>
+    <tr><td class="no-text">søndag</td><td>Sunday</td></tr>
+    <tr><td class="no-text">i helga / i helgen</td><td>this weekend / at the weekend</td></tr>
+    <tr><td class="no-text">en ukedag / en hverdag</td><td>a weekday</td></tr>
+  </table></div>
+
+  <h3>Months and seasons — also lowercase</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">januar, februar, mars, april</td><td>January, February, March, April</td></tr>
+    <tr><td class="no-text">mai, juni, juli, august</td><td>May, June, July, August</td></tr>
+    <tr><td class="no-text">september, oktober, november, desember</td><td>September, October, November, December</td></tr>
+    <tr><td class="no-text">vår — om våren / i vår</td><td>spring — in spring / this spring</td></tr>
+    <tr><td class="no-text">sommer — om sommeren / i sommer</td><td>summer — in summer / this summer</td></tr>
+    <tr><td class="no-text">høst — om høsten / i høst</td><td>autumn — in autumn / this autumn</td></tr>
+    <tr><td class="no-text">vinter — om vinteren / i vinter</td><td>winter — in winter / this winter</td></tr>
+  </table></div>
+  <p><strong>The om / i split:</strong> <span class="no-text">om sommeren</span> means "in summers generally" (a habit), while <span class="no-text">i sommer</span> means "this particular summer" — either the coming one or the one just past, depending on tense. <span class="no-text">«Om vinteren går vi på ski»</span> = "In winter we go skiing" (every year). <span class="no-text">«I vinter var det veldig kaldt»</span> = "This past winter it was very cold."</p>
+
+  <h3>The clock: Norwegian counts forward</h3>
+  <p>English says "half <em>past</em> seven". Norwegian says <span class="no-text">halv åtte</span> — "half <em>to</em> eight", i.e. the eighth hour is half complete. The reference point is the <strong>hour ahead</strong>. Same logic as German <em>halb acht</em>.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Klokka er sju.</td><td>It's seven o'clock. (7:00)</td></tr>
+    <tr><td class="no-text">Klokka er fem over sju.</td><td>It's five past seven. (7:05)</td></tr>
+    <tr><td class="no-text">Klokka er kvart over sju.</td><td>It's quarter past seven. (7:15)</td></tr>
+    <tr><td class="no-text">Klokka er ti over sju.</td><td>It's ten past seven. (7:10)</td></tr>
+    <tr><td class="no-text">Klokka er fem på halv åtte.</td><td>It's 7:25 — literally "five to half eight".</td></tr>
+    <tr><td class="no-text">Klokka er halv åtte.</td><td>It's <strong>7:30</strong>. (Not 8:30!)</td></tr>
+    <tr><td class="no-text">Klokka er fem over halv åtte.</td><td>It's 7:35 — "five past half eight".</td></tr>
+    <tr><td class="no-text">Klokka er kvart på åtte.</td><td>It's quarter to eight. (7:45)</td></tr>
+    <tr><td class="no-text">Klokka er fem på åtte.</td><td>It's five to eight. (7:55)</td></tr>
+    <tr><td class="no-text">Klokka er åtte.</td><td>It's eight o'clock. (8:00)</td></tr>
+  </table></div>
+  <p>Asking the time: <span class="no-text">«Hva er klokka?»</span> — "What time is it?" Asking when something happens: <span class="no-text">«Når begynner møtet?»</span> — "When does the meeting start?" Answering: <span class="no-text">«Klokka halv ni.»</span> — "At 8:30."</p>
+
+  <h3>The 24-hour clock in official contexts</h3>
+  <p>Timetables, appointment letters, opening hours, NRK news and anything from a public office use the 24-hour clock, read out as plain numbers with no "halv" logic at all:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">klokka fjorten tretti (14.30)</td><td>14:30 / 2:30 pm</td></tr>
+    <tr><td class="no-text">Toget går klokka sytten null fem.</td><td>The train leaves at 17:05.</td></tr>
+    <tr><td class="no-text">Timen din er klokka tolv femten.</td><td>Your appointment is at 12:15.</td></tr>
+    <tr><td class="no-text">Åpent 08.00–16.00 på hverdager.</td><td>Open 08:00–16:00 on weekdays.</td></tr>
+  </table></div>
+  <p>So the same moment can be <span class="no-text">halv tre</span> in speech and <span class="no-text">fjorten tretti</span> on the letter. Norwegians switch between the two without noticing. Note that written Norwegian usually separates hours and minutes with a <strong>full stop</strong>: <span class="no-text">14.30</span>.</p>
+
+  <h3>På mandag vs. på mandager</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">på mandag</td><td>on Monday — one specific, upcoming Monday</td></tr>
+    <tr><td class="no-text">på mandager</td><td>on Mondays — every Monday, a habit</td></tr>
+    <tr><td class="no-text">Jeg har møte på mandag.</td><td>I have a meeting on Monday.</td></tr>
+    <tr><td class="no-text">Jeg trener på mandager og torsdager.</td><td>I train on Mondays and Thursdays.</td></tr>
+    <tr><td class="no-text">i mandags / sist mandag</td><td>last Monday (the one just past)</td></tr>
+    <tr><td class="no-text">neste mandag</td><td>next Monday</td></tr>
+  </table></div>
+  <p>The plural <span class="no-text">-er</span> is doing all the work: singular = one occasion, plural = a recurring pattern. Same for <span class="no-text">på lørdager</span>, <span class="no-text">på søndager</span>.</p>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">mandag</td><td>Monday</td><td class="sounds">mann-da</td></tr>
+    <tr><td class="no-text">tirsdag</td><td>Tuesday</td><td class="sounds">tisj-da</td></tr>
+    <tr><td class="no-text">onsdag</td><td>Wednesday</td><td class="sounds">onss-da</td></tr>
+    <tr><td class="no-text">torsdag</td><td>Thursday</td><td class="sounds">tosj-da</td></tr>
+    <tr><td class="no-text">fredag</td><td>Friday</td><td class="sounds">fre-da</td></tr>
+    <tr><td class="no-text">lørdag</td><td>Saturday</td><td class="sounds">lør-da</td></tr>
+    <tr><td class="no-text">søndag</td><td>Sunday</td><td class="sounds">sønn-da</td></tr>
+    <tr><td class="no-text">i dag</td><td>today</td><td class="sounds">i dag</td></tr>
+    <tr><td class="no-text">i morgen</td><td>tomorrow</td><td class="sounds">i månn</td></tr>
+    <tr><td class="no-text">i går</td><td>yesterday</td><td class="sounds">i gåår</td></tr>
+    <tr><td class="no-text">i kveld</td><td>tonight / this evening</td><td class="sounds">i kvell</td></tr>
+    <tr><td class="no-text">i natt</td><td>tonight (late) / last night</td><td class="sounds">i natt</td></tr>
+    <tr><td class="no-text">i morges</td><td>this morning (already past)</td><td class="sounds">i måress</td></tr>
+    <tr><td class="no-text">i forgårs</td><td>the day before yesterday</td><td class="sounds">i for-gåsj</td></tr>
+    <tr><td class="no-text">i overmorgen</td><td>the day after tomorrow</td><td class="sounds">i åver-månn</td></tr>
+    <tr><td class="no-text">i helga</td><td>this weekend</td><td class="sounds">i hell-ga</td></tr>
+    <tr><td class="no-text">i forrige uke</td><td>last week</td><td class="sounds">i forrie uke</td></tr>
+    <tr><td class="no-text">neste uke</td><td>next week</td><td class="sounds">neste uke</td></tr>
+    <tr><td class="no-text">vår</td><td>spring</td><td class="sounds">vår</td></tr>
+    <tr><td class="no-text">sommer</td><td>summer</td><td class="sounds">såmmer</td></tr>
+    <tr><td class="no-text">høst</td><td>autumn</td><td class="sounds">høst</td></tr>
+    <tr><td class="no-text">vinter</td><td>winter</td><td class="sounds">vinter</td></tr>
+    <tr><td class="no-text">Hva er klokka?</td><td>What time is it?</td><td class="sounds">va e klokka?</td></tr>
+    <tr><td class="no-text">Klokka er halv åtte.</td><td>It's 7:30.</td><td class="sounds">klokka e hall åtte</td></tr>
+    <tr><td class="no-text">halv ni</td><td>8:30</td><td class="sounds">hall ni</td></tr>
+    <tr><td class="no-text">kvart over ti</td><td>quarter past ten (10:15)</td><td class="sounds">kvart åver ti</td></tr>
+    <tr><td class="no-text">kvart på ti</td><td>quarter to ten (9:45)</td><td class="sounds">kvart på ti</td></tr>
+    <tr><td class="no-text">fem over tolv</td><td>five past twelve (12:05)</td><td class="sounds">fem åver tåll</td></tr>
+    <tr><td class="no-text">fem på tolv</td><td>five to twelve (11:55)</td><td class="sounds">fem på tåll</td></tr>
+    <tr><td class="no-text">Når begynner det?</td><td>When does it start?</td><td class="sounds">når bejynner de?</td></tr>
+    <tr><td class="no-text">Jeg er der klokka fem.</td><td>I'll be there at five.</td><td class="sounds">jæ e der klokka fem</td></tr>
+    <tr><td class="no-text">Jeg rekker det ikke.</td><td>I won't make it in time.</td><td class="sounds">jæ rekker de 'ke</td></tr>
+    <tr><td class="no-text">Kan vi si halv seks?</td><td>Can we say 5:30?</td><td class="sounds">kan vi si hall seks?</td></tr>
+    <tr><td class="no-text">Jeg er litt sen.</td><td>I'm a bit late.</td><td class="sounds">jæ e litt sen</td></tr>
+    <tr><td class="no-text">i tide</td><td>in time / on time</td><td class="sounds">i ti-de</td></tr>
+    <tr><td class="no-text">med en gang</td><td>right away</td><td class="sounds">me en gang</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Fixing a time</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Mari:</span>
+      <span class="no">Skal vi ta en kaffe i morgen?</span>
+      <span class="en">Shall we have a coffee tomorrow?</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Gjerne. Når passer det for deg?</span>
+      <span class="en">I'd love to. When suits you?</span></p>
+    <p class="line"><span class="speaker">Mari:</span>
+      <span class="no">Jeg er ledig etter jobb. Halv fem?</span>
+      <span class="en">I'm free after work. Four thirty?</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Halv fem — altså klokka seksten tretti?</span>
+      <span class="en">Half five — meaning 16:30?</span></p>
+    <p class="line"><span class="speaker">Mari:</span>
+      <span class="no">Ja, nettopp. Halv fem er 16.30, ikke 17.30.</span>
+      <span class="en">Yes, exactly. "Halv fem" is 16:30, not 17:30.</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Den tabben har jeg gjort før. Men på onsdager har jeg trening, så i morgen passer bra.</span>
+      <span class="en">I've made that mistake before. But on Wednesdays I have training, so tomorrow works well.</span></p>
+    <p class="line"><span class="speaker">Mari:</span>
+      <span class="no">Fint. Kafeen stenger klokka sju, så vi har god tid.</span>
+      <span class="en">Great. The café closes at seven, so we have plenty of time.</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Perfekt. Hvis jeg blir litt sen, sender jeg en melding.</span>
+      <span class="en">Perfect. If I'm a bit late, I'll send a message.</span></p>
+    <p class="line"><span class="speaker">Mari:</span>
+      <span class="no">Ingen fare. Vi ses i morgen!</span>
+      <span class="en">No worries. See you tomorrow!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-warn">
+    <span class="box-title">⚠️ «halv åtte» means 7:30 — NOT 8:30</span>
+    <p>This is the single most common mistake foreigners make in Norwegian, and it costs people meetings, trains and dinner invitations. Norwegian counts <strong>towards</strong> the coming hour:</p>
+    <div class="table-wrap"><table>
+      <tr><th>Norwegian</th><th>English</th></tr>
+      <tr><td class="no-text">halv sju</td><td>6:30 (not 7:30)</td></tr>
+      <tr><td class="no-text">halv åtte</td><td><strong>7:30</strong> (not 8:30)</td></tr>
+      <tr><td class="no-text">halv ni</td><td>8:30 (not 9:30)</td></tr>
+      <tr><td class="no-text">halv tolv</td><td>11:30 (not 12:30)</td></tr>
+    </table></div>
+    <p><strong>The fix:</strong> always subtract one from the number you hear, then add :30. <span class="no-text">halv åtte</span> → eight minus one = seven → <strong>7:30</strong>. Think of it as "half<em>way to</em> eight", because that's literally what it means: the eighth hour is half over.</p>
+    <p>If you're ever unsure in real life, just confirm with the 24-hour form: <span class="no-text">«Halv åtte — altså 19.30?»</span> — "Half eight — so 19:30?" Nobody will think less of you, and it beats arriving an hour late.</p>
+  </div>
+
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: days and clock times get eaten</span>
+    <p>The days of the week all end in <span class="no-text">-dag</span>, but in speech that <strong>g is silent and the vowel is short</strong>: <span class="sounds">mann-da, tisj-da, onss-da, tosj-da, fre-da, lør-da, sønn-da</span>. If you're listening for "dag" you'll miss all seven.</p>
+    <p>The <strong>rs</strong> in <span class="no-text">tirsdag</span> and <span class="no-text">torsdag</span> merges into a single retroflex "sh" sound — <span class="sounds">tisj-da</span>, <span class="sounds">tosj-da</span>. Same rule turns <span class="no-text">i forgårs</span> into <span class="sounds">i for-gåsj</span>. This <em>rs → sh</em> merge happens across word boundaries too: <span class="no-text">for sent</span> comes out <span class="sounds">fo-shent</span>.</p>
+    <p>In clock phrases, <span class="no-text">halv</span> loses its v: <span class="sounds">hall</span>. And <span class="no-text">over</span> is usually <span class="sounds">åver</span>. So <span class="no-text">«Klokka er halv åtte»</span> hits your ear as <span class="sounds">klokka e hall åtte</span> — five quick syllables. Also note <span class="no-text">i morgen</span> = <span class="sounds">i månn</span>, while <span class="no-text">i morges</span> = <span class="sounds">i måress</span>: one syllable of difference separates "tomorrow" from "this morning".</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>The 25/35 minutes trap.</strong> Norwegian doesn't say "twenty-five past" — it orbits the half hour instead: 7:25 is <span class="no-text">fem på halv åtte</span> ("five to half-eight") and 7:35 is <span class="no-text">fem over halv åtte</span> ("five past half-eight"). Learn these two as fixed shapes; they're extremely common.</p>
+    <p><strong>i morgen vs. om morgenen.</strong> <span class="no-text">i morgen</span> = tomorrow. <span class="no-text">om morgenen</span> = in the mornings (habitually). <span class="no-text">i morges</span> = earlier this morning, already past. Three near-identical words, three different meanings — drill them as a trio.</p>
+    <p><strong>Set your phone to Norwegian.</strong> Calendar and clock notifications in Norwegian give you dozens of free repetitions of <span class="no-text">mandag</span>, <span class="no-text">14.30</span> and <span class="no-text">i morgen</span> per week, in exactly the contexts you need them.</p>
+    <p><strong>Dates.</strong> Say the day as an ordinal plus the month: <span class="no-text">«den femte mai»</span> = "the fifth of May", written <span class="no-text">5. mai</span>. Norwegian writes dates day-first — <span class="no-text">02.08.2026</span> is 2 August, not 8 February.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Say each answer out loud before opening it.</p>
+  <ol class="practice">
+    <li>What time is <span class="no-text">halv ti</span>?
+      <details><summary>Answer</summary><strong>9:30.</strong> Subtract one from "ti" (ten) → nine, then add :30.</details></li>
+    <li>Say 6:45 and 6:15 in Norwegian.
+      <details><summary>Answer</summary>6:45 = <span class="no-text">kvart på sju</span> ("quarter to seven"). 6:15 = <span class="no-text">kvart over seks</span> ("quarter past six").</details></li>
+    <li>Translate: "The train leaves at 17:05."
+      <details><summary>Answer</summary><span class="no-text">Toget går klokka sytten null fem.</span> (Official 24-hour style — no <em>halv</em> logic.)</details></li>
+    <li>What's the difference between <span class="no-text">«Jeg jobber på lørdag»</span> and <span class="no-text">«Jeg jobber på lørdager»</span>?
+      <details><summary>Answer</summary><span class="no-text">på lørdag</span> = "on Saturday", one specific upcoming Saturday. <span class="no-text">på lørdager</span> = "on Saturdays", every Saturday as a routine.</details></li>
+    <li>Fix the capitalisation: «Vi reiser til Bergen i Juni, på en Fredag.»
+      <details><summary>Answer</summary><span class="no-text">Vi reiser til Bergen i juni, på en fredag.</span> — "We're travelling to Bergen in June, on a Friday." Months and days are always lowercase in Norwegian.</details></li>
+    <li>Translate: "I got up at seven this morning, and tomorrow I have to get up at half six."
+      <details><summary>Answer</summary><span class="no-text">Jeg sto opp klokka sju i morges, og i morgen må jeg stå opp halv seks.</span> (Note: <span class="no-text">halv seks</span> = 5:30.)</details></li>
+    <li>Someone says <span class="no-text">«Vi ses i overmorgen.»</span> Today is Monday — when will you meet?
+      <details><summary>Answer</summary><strong>Wednesday</strong> (<span class="no-text">onsdag</span>). <span class="no-text">i overmorgen</span> = the day after tomorrow. Its opposite is <span class="no-text">i forgårs</span> = the day before yesterday.</details></li>
+    <li>Translate: "In winter it gets dark early, but in summer it's light all night."
+      <details><summary>Answer</summary><span class="no-text">Om vinteren blir det mørkt tidlig, men om sommeren er det lyst hele natta.</span> (Habitual seasons take <em>om</em> + definite form. Note the V2 inversion after <em>om vinteren</em>.)</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="foundation-09.html">← Foundation 9: Food, drink &amp; shopping</a>
+    <a href="foundation-11.html">Next: Places, directions &amp; getting around →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+# Render blueprint. The site is fully static, so this deploys it as a static site:
+# free, always on, served from a CDN, no cold starts.
+#
+# Prefer a container (Fly, Cloud Run, App Runner, your own box)? Use the Dockerfile
+# instead — it reads $PORT, so it runs unchanged on any of them.
+
+services:
+  - type: web
+    name: project-norsk
+    runtime: static
+    staticPublishPath: .
+    buildCommand: python3 tools/build-search-index.py
+    pullRequestPreviewsEnabled: false
+    headers:
+      # css/js URLs carry a content hash, so revalidating HTML is enough and
+      # nobody ever gets a stale stylesheet.
+      - path: /*
+        name: Cache-Control
+        value: no-cache, must-revalidate
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer

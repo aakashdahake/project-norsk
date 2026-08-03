@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 32: Talking about opinions &amp; feelings | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-31.html">← Lesson 31: Pragmatic particles</a>
+    <a href="lesson-33.html">Next: Workplace Norwegian 2 →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b1">B1</span>
+  <h1>Lesson 32: Talking about opinions &amp; feelings</h1>
+  <p class="lesson-intro">Norwegian has <strong>four different verbs</strong> where English mostly says "think" or "feel" — and mixing up <span class="no-text">synes</span> and <span class="no-text">tror</span> is <em>the</em> classic foreigner tell at B1. This lesson drills the difference until it's automatic, then gives you the vocabulary to say how you actually feel about things.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>English "I think" covers two completely different ideas that Norwegian keeps apart. Add <span class="no-text">mener</span> (a considered position) and <span class="no-text">føler</span> (a feeling), and you get this four-way system:</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Verb</th><th>Use it for…</th><th>Example</th><th>English</th></tr>
+    <tr><td class="no-text">synes</td><td><strong>Opinions from your own experience</strong> — taste, judgment, evaluation. You've seen it, tasted it, tried it.</td><td class="no-text">Jeg synes kaffen her er god.</td><td>I think the coffee here is good. <em>(I've tasted it)</em></td></tr>
+    <tr><td class="no-text">tror</td><td><strong>Beliefs about facts</strong> you're not sure of — things that could turn out true or false.</td><td class="no-text">Jeg tror butikken er stengt.</td><td>I think the shop is closed. <em>(but I haven't checked)</em></td></tr>
+    <tr><td class="no-text">mener</td><td><strong>A considered position</strong> you could argue for — politics, principles, "in my view".</td><td class="no-text">Jeg mener at prisene er altfor høye.</td><td>I'm of the opinion that the prices are far too high.</td></tr>
+    <tr><td class="no-text">føler</td><td><strong>Feelings</strong> — emotional or physical. With <span class="no-text">meg</span> for states: <span class="no-text">føler meg trøtt</span>.</td><td class="no-text">Jeg føler meg litt stresset i dag.</td><td>I feel a bit stressed today.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The synes/tror trap — drill this</span>
+    <p><strong>Quick test:</strong> could the statement be <em>checked and proven right or wrong</em>? Then it's <span class="no-text">tror</span>. Is it a matter of <em>taste or judgment</em> based on something you've experienced? Then it's <span class="no-text">synes</span>.</p>
+    <p><span class="no-text">Jeg <strong>synes</strong> filmen var god</span> = I saw it, and my verdict is: good. ✅<br>
+    <span class="no-text">Jeg <strong>tror</strong> filmen er god</span> = I haven't seen it, but I expect it's good. ✅<br>
+    <em>«Jeg tror filmen var god»</em> after watching it together sounds bizarre to Norwegians — as if you can't remember your own experience. ❌</p>
+    <p>Same trap in questions: <span class="no-text">Hva <strong>synes</strong> du om leiligheten?</span> (you've seen it) vs. <span class="no-text"><strong>Tror</strong> du leiligheten er dyr?</span> (guessing at a fact).</p>
+  </div>
+
+  <h3>The tenses — one spelling detail that trips readers</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Verb</th><th>Present</th><th>Past</th><th>Perfect</th><th>Example</th></tr>
+    <tr><td>synes</td><td class="no-text">synes</td><td class="no-text">syntes</td><td class="no-text">har syntes</td><td class="no-text">Jeg syntes foredraget var kjedelig. <em>(I found the talk boring.)</em></td></tr>
+    <tr><td>tro</td><td class="no-text">tror</td><td class="no-text">trodde</td><td class="no-text">har trodd</td><td class="no-text">Jeg trodde du var bortreist. <em>(I thought you were away.)</em></td></tr>
+    <tr><td>mene</td><td class="no-text">mener</td><td class="no-text">mente</td><td class="no-text">har ment</td><td class="no-text">Hun mente det ikke sånn. <em>(She didn't mean it like that.)</em></td></tr>
+    <tr><td>føle</td><td class="no-text">føler</td><td class="no-text">følte</td><td class="no-text">har følt</td><td class="no-text">Jeg følte meg ikke helt i form. <em>(I didn't feel quite well.)</em></td></tr>
+  </table></div>
+  <p>Note that <span class="no-text">synes</span> (present) and <span class="no-text">syntes</span> (past) differ by one letter and sound almost identical in speech — context carries the tense.</p>
+
+  <h3>Grading your opinion — the intensity ladder</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Grader</th><th>Strength</th><th>Example</th><th>English</th></tr>
+    <tr><td class="no-text">litt</td><td>a little</td><td class="no-text">Jeg er litt skuffet.</td><td>I'm a little disappointed.</td></tr>
+    <tr><td class="no-text">ganske</td><td>quite / pretty</td><td class="no-text">Det var ganske bra, faktisk.</td><td>It was pretty good, actually.</td></tr>
+    <tr><td class="no-text">veldig</td><td>very</td><td class="no-text">Jeg er veldig fornøyd med resultatet.</td><td>I'm very happy with the result.</td></tr>
+    <tr><td class="no-text">skikkelig</td><td>really / properly (informal)</td><td class="no-text">Det var skikkelig irriterende.</td><td>That was really annoying.</td></tr>
+    <tr><td class="no-text">utrolig</td><td>incredibly</td><td class="no-text">Hun er utrolig flink.</td><td>She is incredibly good (at it).</td></tr>
+    <tr><td class="no-text">altfor</td><td>far too (negative)</td><td class="no-text">Leia er altfor høy.</td><td>The rent is far too high.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">glad</td><td>happy, glad</td><td class="sounds">gla (d is silent!)</td></tr>
+    <tr><td class="no-text">lei meg</td><td>sad / sorry</td><td class="sounds">læi mæi</td></tr>
+    <tr><td class="no-text">skuffet</td><td>disappointed</td><td class="sounds">skuffet / skuffa</td></tr>
+    <tr><td class="no-text">irritert</td><td>annoyed, irritated</td><td class="sounds">irri-teert</td></tr>
+    <tr><td class="no-text">stresset</td><td>stressed</td><td class="sounds">stresset / stressa</td></tr>
+    <tr><td class="no-text">stolt (av)</td><td>proud (of)</td><td class="sounds">stålt (a)</td></tr>
+    <tr><td class="no-text">bekymret (for)</td><td>worried (about)</td><td class="sounds">be-kjym-ret / be-kjym-ra</td></tr>
+    <tr><td class="no-text">spent (på)</td><td>excited / eagerly curious (about) — <strong>false friend!</strong> not "spent/exhausted"</td><td class="sounds">spent</td></tr>
+    <tr><td class="no-text">sliten</td><td>tired, worn out (what English "spent" means)</td><td class="sounds">sjliiten</td></tr>
+    <tr><td class="no-text">sint (på)</td><td>angry (at)</td><td class="sounds">sint</td></tr>
+    <tr><td class="no-text">redd (for)</td><td>afraid (of)</td><td class="sounds">redd (får)</td></tr>
+    <tr><td class="no-text">fornøyd (med)</td><td>satisfied, pleased (with)</td><td class="sounds">får-nøyd</td></tr>
+    <tr><td class="no-text">lettet</td><td>relieved</td><td class="sounds">lettet / letta</td></tr>
+    <tr><td class="no-text">flau</td><td>embarrassed</td><td class="sounds">flæu</td></tr>
+    <tr><td class="no-text">overrasket</td><td>surprised</td><td class="sounds">åver-rasket / åver-raska</td></tr>
+    <tr><td class="no-text">å glede seg til</td><td>to look forward to</td><td class="sounds">å gleede sæi te</td></tr>
+    <tr><td class="no-text">å grue seg til</td><td>to dread</td><td class="sounds">å gruue sæi te</td></tr>
+    <tr><td class="no-text">Hva synes du om …?</td><td>What do you think of …?</td><td class="sounds">va syns du åm …?</td></tr>
+    <tr><td class="no-text">Jeg synes at …</td><td>I think (find/judge) that …</td><td class="sounds">jæi syns at …</td></tr>
+    <tr><td class="no-text">etter min mening</td><td>in my opinion</td><td class="sounds">etter min meening</td></tr>
+    <tr><td class="no-text">for min del</td><td>for my part / as far as I'm concerned</td><td class="sounds">får min deel</td></tr>
+    <tr><td class="no-text">sånn jeg ser det</td><td>the way I see it</td><td class="sounds">sånn jæi seer de</td></tr>
+    <tr><td class="no-text">Jeg er helt enig.</td><td>I completely agree.</td><td class="sounds">jæi æ helt eenig</td></tr>
+    <tr><td class="no-text">Jeg er ikke helt enig.</td><td>I don't quite agree.</td><td class="sounds">jæi ække helt eenig</td></tr>
+    <tr><td class="no-text">Det kommer an på.</td><td>It depends.</td><td class="sounds">de kommer an på</td></tr>
+    <tr><td class="no-text">Jeg er ikke sikker.</td><td>I'm not sure.</td><td class="sounds">jæi ække sikker</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: After the cinema</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Hva syntes du om filmen, da?</span>
+      <span class="en">So what did you think of the movie?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Jeg synes den var ganske bra, men slutten var litt skuffende.</span>
+      <span class="en">I thought it was pretty good, but the ending was a bit disappointing.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Enig. Jeg tror boka er bedre, ass.</span>
+      <span class="en">Agreed. I think the book is better, honestly.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Har du lest den?</span>
+      <span class="en">Have you read it?</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Nei, men alle sier det. Du — hvordan gikk det med jobbintervjuet?</span>
+      <span class="en">No, but everyone says so. Hey — how did the job interview go?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Vet ikke helt. Jeg tror det gikk bra, men jeg er skikkelig spent på svaret.</span>
+      <span class="en">Not quite sure. I think it went well, but I'm really eager to hear the answer.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Når får du vite det?</span>
+      <span class="en">When will you find out?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">På fredag. Jeg er litt bekymret for lønna — for min del er det faktisk det viktigste.</span>
+      <span class="en">On Friday. I'm a bit worried about the salary — for my part that's actually the most important thing.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Sånn jeg ser det, bør du bare spørre rett ut.</span>
+      <span class="en">The way I see it, you should just ask straight out.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, du har nok rett. Jeg mener jo at man bør være ærlig om sånt.</span>
+      <span class="en">Yeah, you're probably right. I do believe you should be honest about that kind of thing.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Nettopp. Og uansett — jeg synes du er altfor flink for den gamle jobben din.</span>
+      <span class="en">Exactly. And anyway — I think you're far too good for your old job.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Haha, takk! Nå ble jeg glad.</span>
+      <span class="en">Haha, thanks! That made me happy.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: «syns», «trur» and the -a endings</span>
+    <p><span class="no-text">Synes</span> is almost always pronounced <span class="sounds">syns</span> — one syllable. Many Oslo speakers also say <span class="sounds">trur</span> for <span class="no-text">tror</span>, so listen for both. And the past tense <span class="no-text">syntes</span> sounds identical to <span class="sounds">syns</span> in fast speech — you have to catch the tense from the rest of the sentence: <span class="sounds">jæi syns filmen VAR bra</span> → past.</p>
+    <p>Adjectives ending in <strong>-et</strong> very often come out as <strong>-a</strong> in casual speech: <span class="sounds">skuffa, stressa, bekymra, letta, overraska</span>. Same word, same meaning — just the spoken form. Also note the hidden negation in <span class="sounds">jæi ække sikker</span> = <span class="no-text">jeg er ikke sikker</span>: <em>er ikke</em> fuses into <span class="sounds">ække</span>. That fusion hides "ikke" from learners constantly.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>The verify test:</strong> before saying "jeg synes/tror", ask yourself: <em>could Google settle this?</em> Facts → <span class="no-text">tror</span>. Taste → <span class="no-text">synes</span>. Debate-position → <span class="no-text">mener</span>. Run the test out loud for a week and the choice becomes instinct.</p>
+    <p><strong>Two false friends to lock down:</strong> <span class="no-text">spent</span> = excited/curious-with-anticipation (<span class="no-text">Jeg er spent på resultatet</span>), never "exhausted" — that's <span class="no-text">sliten</span>. And <span class="no-text">Jeg gleder meg!</span> is the standard way to say "I'm excited / can't wait!" — Norwegians say it constantly; its gloomy twin <span class="no-text">Jeg gruer meg</span> means "I'm dreading it."</p>
+    <p><strong>Culture:</strong> Norwegians often understate opinions. <span class="no-text">Ikke så verst</span> ("not too bad") is genuine praise, and a hedged <span class="no-text">Jeg synes kanskje at…</span> can carry firm criticism. Don't mistake mildness of form for mildness of opinion.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Fill in <span class="no-text">synes</span>, <span class="no-text">tror</span>, <span class="no-text">mener</span> or <span class="no-text">føler</span> — or translate — then check.</p>
+  <ol class="practice">
+    <li>Jeg ___ at det blir fint vær i morgen.
+      <details><summary>Answer</summary><span class="no-text">tror</span> — a guess about a checkable fact.</details></li>
+    <li>Jeg ___ at denne kaffen smaker vondt.
+      <details><summary>Answer</summary><span class="no-text">synes</span> — you've tasted it; it's your judgment.</details></li>
+    <li>___ du at bussen har gått allerede?
+      <details><summary>Answer</summary><span class="no-text">Tror</span> — the bus either has or hasn't; it's a fact you're unsure of.</details></li>
+    <li>Hva ___ du om den nye sjefen?
+      <details><summary>Answer</summary><span class="no-text">synes</span> — asking for an opinion based on experience: <span class="no-text">Hva synes du om den nye sjefen?</span></details></li>
+    <li>Translate: "I'm really looking forward to the weekend, but I'm a bit worried about Monday."
+      <details><summary>Answer</summary><span class="no-text">Jeg gleder meg skikkelig til helga, men jeg er litt bekymret for mandagen.</span></details></li>
+    <li>Your Norwegian friend says <span class="no-text">«Jeg er så spent!»</span> before her exam results. Is she exhausted?
+      <details><summary>Answer</summary>No — <span class="no-text">spent</span> means excited/tense with anticipation. "Exhausted" would be <span class="no-text">sliten</span> (or <span class="no-text">utslitt</span> for completely drained).</details></li>
+    <li>Translate: "In my opinion, the tickets are far too expensive." (Watch the word order!)
+      <details><summary>Answer</summary><span class="no-text">Etter min mening er billettene altfor dyre.</span> — <em>Etter min mening</em> fills position 1, so the verb comes next (V2).</details></li>
+    <li>Put in the past tense: <span class="no-text">Jeg ___ (synes) foredraget var altfor langt.</span>
+      <details><summary>Answer</summary><span class="no-text">syntes</span> — <span class="no-text">Jeg syntes foredraget var altfor langt.</span> One letter of difference; nearly identical in speech.</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-31.html">← Lesson 31: Pragmatic particles</a>
+    <a href="lesson-33.html">Next: Workplace Norwegian 2 →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

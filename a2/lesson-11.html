@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 11: Questions &amp; question words | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-10.html">← Lesson 10: Modal verbs</a>
+    <a href="lesson-12.html">Next: Everyday small talk →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a2">A2</span>
+  <h1>Lesson 11: Questions &amp; question words</h1>
+  <p class="lesson-intro">Half of every conversation is questions — and in Norwegian they hide in plain sight: the <strong>h</strong> in <span class="no-text">hva</span> is silent, yes/no questions are made by pure inversion, and in real speech many questions are just statements with a raised eyebrow and an <span class="no-text">«eller?»</span> tacked on the end.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <h3>The hv-words (all with silent h)</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Hva heter du?</td><td>What's your name?</td></tr>
+    <tr><td class="no-text">Hvem er det?</td><td>Who is that?</td></tr>
+    <tr><td class="no-text">Hvor bor du?</td><td>Where do you live?</td></tr>
+    <tr><td class="no-text">Hvor mye koster det? / Hvor lenge har du bodd her?</td><td>How much does it cost? / How long have you lived here? (hvor + adjective/adverb = "how …")</td></tr>
+    <tr><td class="no-text">Hvordan går det?</td><td>How is it going?</td></tr>
+    <tr><td class="no-text">Hvorfor lærer du norsk?</td><td>Why are you learning Norwegian?</td></tr>
+    <tr><td class="no-text">Når kommer du hjem?</td><td>When are you coming home?</td></tr>
+    <tr><td class="no-text">Hvilken buss tar du? / Hvilket år? / Hvilke dager?</td><td>Which bus do you take? / Which year? / Which days? (hvilken/hvilket/hvilke agree with the noun)</td></tr>
+  </table></div>
+  <p>The question word fills position 1, so the verb comes second and the subject third — exactly the V2 rule from Lesson 1: <span class="no-text">Hvorfor <u>kommer</u> <u>hun</u> ikke?</span></p>
+
+  <h3>Yes/no questions: just flip verb and subject</h3>
+  <p>No "do", no extra words — the verb simply moves in front of the subject:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Statement</th><th>Question</th><th>English</th></tr>
+    <tr><td class="no-text">Du kommer i morgen.</td><td class="no-text">Kommer du i morgen?</td><td>Are you coming tomorrow?</td></tr>
+    <tr><td class="no-text">Hun snakker norsk.</td><td class="no-text">Snakker hun norsk?</td><td>Does she speak Norwegian?</td></tr>
+    <tr><td class="no-text">Dere har spist.</td><td class="no-text">Har dere spist?</td><td>Have you eaten?</td></tr>
+    <tr><td class="no-text">Det er ledig her.</td><td class="no-text">Er det ledig her?</td><td>Is this seat free?</td></tr>
+  </table></div>
+
+  <h3>Answering: ja vs jo</h3>
+  <p>Norwegian has <strong>two</strong> words for yes. <span class="no-text">Ja</span> answers a normal question; <span class="no-text">jo</span> answers a <strong>negative</strong> question or contradicts a negative statement:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">— Kommer du? — Ja.</td><td>— Are you coming? — Yes.</td></tr>
+    <tr><td class="no-text">— Kommer du ikke? — Jo!</td><td>— Aren't you coming? — Yes (I am)!</td></tr>
+    <tr><td class="no-text">— Du liker ikke fisk. — Jo, det gjør jeg!</td><td>— You don't like fish. — Yes I do!</td></tr>
+    <tr><td class="no-text">— Har du ikke bil? — Jo, men den er på verksted.</td><td>— Don't you have a car? — I do, but it's at the garage.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Answering a negative question with <em>ja</em>: someone asks <span class="no-text">«Skal du ikke ha kaffe?»</span> ("Aren't you having coffee?") and you say <em>«Ja»</em> ❌ — a Norwegian now genuinely doesn't know whether you want coffee or not. <span class="no-text">Jo</span> ✅ = "yes, I am (despite the ikke)". <span class="no-text">Nei</span> = "correct, I'm not". If the question contains <em>ikke</em>, "yes" is always <em>jo</em>.</p>
+  </div>
+
+  <h3>Short answers: Ja, det gjør jeg</h3>
+  <p>Instead of bare <em>ja/nei</em>, Norwegians often echo with <span class="no-text">det + verb + subject</span>: <span class="no-text">gjør</span> stands in for most action verbs, while <span class="no-text">er, har, kan, skal, vil, må</span> repeat themselves: <span class="no-text">— Snakker du norsk? — Ja, det gjør jeg. — Er du sulten? — Nei, det er jeg ikke. — Kan du komme? — Ja, det kan jeg.</span> More on these in a later lesson — but start listening for them now.</p>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">Hva sa du?</td><td>What did you say?</td><td class="sounds">va sa'ru?</td></tr>
+    <tr><td class="no-text">Hvem er det?</td><td>Who is that?</td><td class="sounds">vem æ de?</td></tr>
+    <tr><td class="no-text">Hvor er du hen?</td><td>Where are you? (hen adds "whereabouts")</td><td class="sounds">vor æ'ru hen?</td></tr>
+    <tr><td class="no-text">Hvordan går det?</td><td>How's it going?</td><td class="sounds">vordan går'e? / åssen går'e?</td></tr>
+    <tr><td class="no-text">Hvorfor det?</td><td>Why's that? / How come?</td><td class="sounds">vorfor de?</td></tr>
+    <tr><td class="no-text">Når da?</td><td>When, exactly?</td><td class="sounds">når da?</td></tr>
+    <tr><td class="no-text">Hvilken en?</td><td>Which one?</td><td class="sounds">vilken en?</td></tr>
+    <tr><td class="no-text">Du blir med, eller?</td><td>You're coming along, right?</td><td class="sounds">du blir me, eller?</td></tr>
+    <tr><td class="no-text">Er det sant?</td><td>Really? / Is that true?</td><td class="sounds">æ de sant?</td></tr>
+    <tr><td class="no-text">Jo, det gjør jeg.</td><td>Yes, I do. (after a negative question)</td><td class="sounds">jo, de jør jæ</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Twenty questions at the lunch table</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Hanne:</span>
+      <span class="no">Du var ikke på jobb i går? Var du syk?</span>
+      <span class="en">You weren't at work yesterday? Were you sick?</span></p>
+    <p class="line"><span class="speaker">David:</span>
+      <span class="no">Nei da, jeg jobbet hjemmefra. Hvorfor lurer du på det, da?</span>
+      <span class="en">No no, I worked from home. Why do you ask, then?</span></p>
+    <p class="line"><span class="speaker">Hanne:</span>
+      <span class="no">Vi hadde kake på møterommet! Fikk du ikke e-posten?</span>
+      <span class="en">We had cake in the meeting room! Didn't you get the email?</span></p>
+    <p class="line"><span class="speaker">David:</span>
+      <span class="no">Jo, men jeg leste den for sent. Typisk. Hvem sin bursdag var det?</span>
+      <span class="en">Yes (I did), but I read it too late. Typical. Whose birthday was it?</span></p>
+    <p class="line"><span class="speaker">Hanne:</span>
+      <span class="no">Ingen bursdag — Kristin sluttet jo. Visste du ikke det?</span>
+      <span class="en">No birthday — Kristin quit, you know. Didn't you know?</span></p>
+    <p class="line"><span class="speaker">David:</span>
+      <span class="no">Hæ? Nei! Når da? Og hvor skal hun begynne?</span>
+      <span class="en">What? No! When? And where is she starting?</span></p>
+    <p class="line"><span class="speaker">Hanne:</span>
+      <span class="no">I et firma i Bergen, tror jeg. Hun flytter i oktober.</span>
+      <span class="en">At a company in Bergen, I think. She's moving in October.</span></p>
+    <p class="line"><span class="speaker">David:</span>
+      <span class="no">Så rart. Vi burde finne på noe før hun drar. Du blir med, eller?</span>
+      <span class="en">So strange. We should organize something before she leaves. You're in, right?</span></p>
+    <p class="line"><span class="speaker">Hanne:</span>
+      <span class="no">Ja, selvfølgelig gjør jeg det!</span>
+      <span class="en">Yes, of course I am!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: questions you can't see coming</span>
+    <p>All the hv-words lose their h: <span class="sounds">va, vem, vor, vordan, vorfor</span>. Oslo speech often replaces <em>hvordan</em> with <span class="sounds">åssen</span> (<span class="sounds">åssen går'e?</span>) — same meaning. After a verb, <em>du</em> shrinks to <span class="sounds">'u</span> or <span class="sounds">'ru</span>: <span class="no-text">Hva sa du?</span> → <span class="sounds">va sa'ru?</span>, <span class="no-text">Kommer du?</span> → <span class="sounds">kommer'u?</span></p>
+    <p>Crucially, many spoken questions <strong>never invert at all</strong>: <span class="sounds">«Du kommer i morgen?»</span> with rising intonation is a perfectly normal question. And listen for the tags: a soft <span class="no-text">da</span> at the end (<span class="sounds">va jør'u i hælja, da?</span>) just smooths the question, while <span class="no-text">eller?</span> turns any statement into one: <span class="sounds">du blir me, eller?</span> — "…or (not)?". If a sentence ends in <em>eller</em> hanging in the air, it was a question.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>The jo reflex:</strong> hear <em>ikke</em> in a question → your "yes" is <em>jo</em>. Drill the pair out loud: <em>«Kommer du? — Ja!» / «Kommer du ikke? — Jo!»</em> until it's automatic. Bonus: this same <em>jo</em> is the particle in <em>«Det er jo dyrt»</em> ("it's expensive, as we both know") — different job, same friendly pushback flavour.</p>
+    <p><strong>hvilken agrees like an adjective:</strong> <em>hvilken bil</em> (en), <em>hvilket hus</em> (et), <em>hvilke sko</em> (plural). In speech you'll also hear <span class="sounds">va slags</span> (hva slags = what kind of) doing much of hvilken's job: <span class="no-text">Hva slags musikk liker du?</span></p>
+    <p><strong>Listening hook:</strong> you can't rely on word order to spot spoken questions — rely on <strong>melody</strong> (rising at the end) and <strong>tags</strong> (da? eller? ikke sant?). Train with radio: every time the pitch rises at a sentence end, ask yourself what the question was.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Form the question or pick the right answer word, then check.</p>
+  <ol class="practice">
+    <li>Ask where she lives, and which tram (trikk) she takes.
+      <details><summary>Answer</summary><span class="no-text">Hvor bor hun? Hvilken trikk tar hun?</span></details></li>
+    <li>Turn into a yes/no question: «Dere har vært i Tromsø.»
+      <details><summary>Answer</summary><span class="no-text">Har dere vært i Tromsø?</span> — invert verb and subject; no "do"-word.</details></li>
+    <li>— Liker du ikke brunost? — ______, jeg spiser det hver dag!
+      <details><summary>Answer</summary><span class="no-text">Jo, jeg spiser det hver dag!</span> — negative question, so "yes" = <em>jo</em>.</details></li>
+    <li>Translate: "How long have you lived in Norway?"
+      <details><summary>Answer</summary><span class="no-text">Hvor lenge har du bodd i Norge?</span> — "how" + adverb = <em>hvor lenge</em>, and the verb stays second.</details></li>
+    <li>Spot the error: «Hvorfor du kommer ikke?»
+      <details><summary>Answer</summary><span class="no-text">Hvorfor kommer du ikke?</span> — question word first, then verb, then subject (V2).</details></li>
+    <li>You hear <span class="sounds">«åssen går'e me deg, da?»</span> — standard written form?
+      <details><summary>Answer</summary><span class="no-text">Hvordan går det med deg, da?</span> — "How are things with you, then?"</details></li>
+    <li>Make this statement into a spoken-style question two ways: «Du skal til Bergen.»
+      <details><summary>Answer</summary>Inversion: <span class="no-text">Skal du til Bergen?</span> Or intonation/tag: <span class="no-text">Du skal til Bergen? / Du skal til Bergen, eller?</span></details></li>
+    <li>Give the short answer: — Snakker du norsk? — Yes, I do.
+      <details><summary>Answer</summary><span class="no-text">Ja, det gjør jeg.</span> — <em>gjøre</em> stands in for the action verb, like English "do".</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-10.html">← Lesson 10: Modal verbs</a>
+    <a href="lesson-12.html">Next: Everyday small talk →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

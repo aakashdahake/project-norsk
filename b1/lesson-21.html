@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 21: Perfect vs preterite | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-20.html">← Future forms</a>
+    <a href="lesson-22.html">Next: Passive voice →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b1">B1</span>
+  <h1>Lesson 21: Perfect vs preterite</h1>
+  <p class="lesson-intro">«Jeg kjøpte» or «jeg har kjøpt»? Norwegian draws the line differently from English in a few crucial spots — above all in the sentence you say every week: <span class="no-text">«Jeg har bodd her i fem år»</span>. This lesson maps the whole system, plus the pluperfect for storytelling.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+
+  <h3>Preteritum — finished, time-stamped past</h3>
+  <p>Use the <strong>preteritum</strong> (simple past) when the action is over <em>and</em> anchored to a specific time — <span class="no-text">i går, i fjor, forrige uke, da jeg var liten</span>. The time stamp often comes first, triggering inversion:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">I går kjøpte jeg ny jakke.</td><td>Yesterday I bought a new jacket.</td></tr>
+    <tr><td class="no-text">Vi flyttet hit i 2021.</td><td>We moved here in 2021.</td></tr>
+    <tr><td class="no-text">Hun ringte meg forrige uke.</td><td>She called me last week.</td></tr>
+    <tr><td class="no-text">Da jeg var liten, bodde vi på landet.</td><td>When I was little, we lived in the countryside.</td></tr>
+  </table></div>
+
+  <h3>Perfektum — experience, result, unfinished time</h3>
+  <p>Use <strong>perfektum</strong> (<span class="no-text">har</span> + past participle) when the <em>when</em> doesn't matter or isn't over: life experience, a result that matters now, or a period that continues into the present.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>Why perfect</th></tr>
+    <tr><td class="no-text">Har du vært i Lofoten?</td><td>Have you been to Lofoten?</td><td>Experience — anytime in life.</td></tr>
+    <tr><td class="no-text">Jeg har mistet nøklene mine.</td><td>I've lost my keys.</td><td>Result now: they're still gone.</td></tr>
+    <tr><td class="no-text">Jeg har bodd her i fem år.</td><td>I've lived here for five years.</td><td>Unfinished — still living here.</td></tr>
+    <tr><td class="no-text">Vi har kjent hverandre lenge.</td><td>We've known each other a long time.</td><td>Still ongoing.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>The "for five years" trap. English "for" tempts you into <em>«Jeg bodde her for fem år»</em> ❌ — which a Norwegian hears as broken "I lived here five years ago." If you <strong>still</strong> live here: perfect + <span class="no-text">i</span> → <span class="no-text">«Jeg har bodd her i fem år»</span> ✅. If it's over: preteritum + <span class="no-text">i</span> → <span class="no-text">«Jeg bodde der i fem år»</span> (I lived there for five years — then moved). And "five years ago" is <span class="no-text">for fem år siden</span>. Three little patterns: <span class="no-text">har bodd i</span> (still true), <span class="no-text">bodde i</span> (over), <span class="no-text">for … siden</span> (ago).</p>
+  </div>
+
+  <h3>The big contrast table</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Situation</th><th>Preteritum</th><th>Perfektum</th><th>English</th></tr>
+    <tr><td>Time-stamped vs open</td><td class="no-text">Jeg så den filmen i fjor.</td><td class="no-text">Jeg har sett den filmen.</td><td>I saw that film last year. / I've seen that film.</td></tr>
+    <tr><td>Finished vs continuing stay</td><td class="no-text">Hun bodde i Oslo i ti år.</td><td class="no-text">Hun har bodd i Oslo i ti år.</td><td>She lived in Oslo for ten years (moved away). / She's lived in Oslo for ten years (still there).</td></tr>
+    <tr><td>Narrative vs result</td><td class="no-text">Jeg mistet lommeboka på bussen.</td><td class="no-text">Jeg har mistet lommeboka!</td><td>I lost my wallet on the bus (story). / I've lost my wallet! (it's gone now — help!)</td></tr>
+    <tr><td>Specific question vs experience</td><td class="no-text">Når reiste du til Japan?</td><td class="no-text">Har du reist til Japan?</td><td>When did you go to Japan? / Have you (ever) been to Japan?</td></tr>
+    <tr><td>This morning (over) vs today (ongoing)</td><td class="no-text">Jeg drakk to kaffe i morges.</td><td class="no-text">Jeg har drukket to kaffe i dag.</td><td>I drank two coffees this morning. / I've had two coffees today (day's not over).</td></tr>
+  </table></div>
+
+  <h3>nettopp / akkurat + perfect = "just did"</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg har nettopp spist.</td><td>I've just eaten.</td></tr>
+    <tr><td class="no-text">Toget har akkurat gått.</td><td>The train has just left.</td></tr>
+    <tr><td class="no-text">Vi har nettopp kommet hjem.</td><td>We've just got home.</td></tr>
+  </table></div>
+
+  <h3>hadde — the pluperfect for background in stories</h3>
+  <p><span class="no-text">Hadde</span> + participle pushes an event one step further back: what had <em>already</em> happened before the story's main events. It's the backbone of storytelling.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Da vi kom fram, hadde festen allerede begynt.</td><td>When we arrived, the party had already started.</td></tr>
+    <tr><td class="no-text">Jeg var sliten fordi jeg ikke hadde sovet i natt.</td><td>I was tired because I hadn't slept that night.</td></tr>
+    <tr><td class="no-text">Hun hadde aldri sett snø før hun flyttet hit.</td><td>She had never seen snow before she moved here.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">i fjor</td><td>last year</td><td class="sounds">i fjor</td></tr>
+    <tr><td class="no-text">i morges</td><td>this morning (earlier today)</td><td class="sounds">i mårres</td></tr>
+    <tr><td class="no-text">for … siden</td><td>… ago</td><td class="sounds">for … sia / si'n</td></tr>
+    <tr><td class="no-text">nettopp</td><td>just (now)</td><td class="sounds">nettopp</td></tr>
+    <tr><td class="no-text">akkurat</td><td>just / exactly</td><td class="sounds">akkurat / akk'rat</td></tr>
+    <tr><td class="no-text">allerede</td><td>already</td><td class="sounds">allerede / a'rede</td></tr>
+    <tr><td class="no-text">Jeg har bodd her i fem år.</td><td>I've lived here for five years.</td><td class="sounds">jæ har bodd her i fem år</td></tr>
+    <tr><td class="no-text">Har du vært der noen gang?</td><td>Have you ever been there?</td><td class="sounds">har'u vært der no'n gang?</td></tr>
+    <tr><td class="no-text">Det har jeg aldri hørt om.</td><td>I've never heard of that.</td><td class="sounds">de har jæ alldri hørt åm</td></tr>
+    <tr><td class="no-text">Hva har skjedd?</td><td>What's happened?</td><td class="sounds">va har sjedd?</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Five years in Norway</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Kaja:</span>
+      <span class="no">Hvor lenge har du bodd i Norge nå, egentlig?</span>
+      <span class="en">How long have you lived in Norway now, actually?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Jeg har bodd her i fem år. Jeg flyttet hit i 2021.</span>
+      <span class="en">I've lived here for five years. I moved here in 2021.</span></p>
+    <p class="line"><span class="speaker">Kaja:</span>
+      <span class="no">Oi, så lenge! Har du vært nordpå noen gang, da?</span>
+      <span class="en">Wow, that long! Have you ever been up north, then?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, vi var i Tromsø i februar i fjor. Helt magisk, altså.</span>
+      <span class="en">Yes, we were in Tromsø last February. Absolutely magical, honestly.</span></p>
+    <p class="line"><span class="speaker">Kaja:</span>
+      <span class="no">Så dere nordlyset?</span>
+      <span class="en">Did you see the northern lights?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja! Jeg hadde aldri sett det før, så jeg sto ute i to timer og bare glodde.</span>
+      <span class="en">Yes! I'd never seen it before, so I stood outside for two hours just staring.</span></p>
+    <p class="line"><span class="speaker">Kaja:</span>
+      <span class="no">Haha, klassisk. Jeg har faktisk aldri vært der selv, jeg.</span>
+      <span class="en">Haha, classic. I've actually never been there myself.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Seriøst? Du som har bodd her hele livet! Da må vi jo dra sammen.</span>
+      <span class="en">Seriously? You who've lived here your whole life! Then we'll just have to go together.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: the shrinking «har» and «hadde»</span>
+    <p>Unstressed <span class="no-text">har</span> compresses to a breath of an <span class="sounds">(h)ar</span> or fuses with the pronoun: <span class="no-text">jeg har vært</span> → <span class="sounds">jæ'ar vært / jær't vært</span>, <span class="no-text">har du</span> → <span class="sounds">har'u / ha'ru</span>. Often the participle is your only clue that it's perfect: catch <span class="sounds">bodd, sett, vært, gjort</span> and you know a <em>har</em> flew past.</p>
+    <p><span class="no-text">Hadde</span> loses its final vowel at speed: <span class="sounds">hadd'</span> — <span class="no-text">jeg hadde aldri sett det</span> → <span class="sounds">jæ hadd'alldri sett de</span>. And <span class="no-text">for … siden</span> is nearly always <span class="sounds">for … sia</span>: <span class="sounds">for fem år sia</span>. If you hear <span class="sounds">sia</span> at the end of a time phrase, that's "ago".</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Time-stamp test:</strong> can you point at the calendar and say exactly when? → preteritum. Is the point "ever / still / it matters now"? → perfektum. <em>Når…?</em> questions take preteritum; <em>Har du noen gang…?</em> questions take perfektum.</p>
+    <p><strong>Own your bio sentence:</strong> you say it at every party — drill it as a chunk: <span class="no-text">Jeg har bodd i Norge i fem år. Jeg flyttet hit for fem år siden.</span> Both true, different anchoring. Saying the pair out loud cements <em>har bodd i</em> vs <em>for … siden</em> forever.</p>
+    <p><strong>Storytelling ladder:</strong> when narrating, walk down the ladder — <em>hadde gjort</em> (background) → <em>gjorde</em> (main events) → <em>har gjort</em> (where things stand now). Norwegian stories switch levels exactly like English ones, so trust your instinct once the forms are automatic.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Choose the right tense — preteritum, perfektum or pluperfect.</p>
+  <ol class="practice">
+    <li>«___ du ___ (se) den nye serien på NRK?» (experience question)
+      <details><summary>Answer</summary><span class="no-text">Har du sett den nye serien på NRK?</span> — experience, no time stamp → perfektum.</details></li>
+    <li>«Jeg ___ (se) den i forrige uke.»
+      <details><summary>Answer</summary><span class="no-text">Jeg så den i forrige uke.</span> — time-stamped (<em>i forrige uke</em>) → preteritum.</details></li>
+    <li>Translate: "I've worked here for three years." (still working there)
+      <details><summary>Answer</summary><span class="no-text">Jeg har jobbet her i tre år.</span> — still true → perfektum + <em>i</em>, never "for tre år".</details></li>
+    <li>Translate: "I moved to Norway five years ago."
+      <details><summary>Answer</summary><span class="no-text">Jeg flyttet til Norge for fem år siden.</span> — "ago" = <em>for … siden</em>, and a finished event → preteritum.</details></li>
+    <li>Spot the error: «I går har jeg kjøpt ny sykkel.»
+      <details><summary>Answer</summary>A time stamp like <em>i går</em> forces preteritum: <span class="no-text">I går kjøpte jeg ny sykkel.</span> (Unlike German, Norwegian doesn't allow perfect with "yesterday".)</details></li>
+    <li>Fill in with the pluperfect: «Da jeg kom hjem, ___ katten ___ (spise) middagen min.»
+      <details><summary>Answer</summary><span class="no-text">Da jeg kom hjem, hadde katten spist middagen min.</span> — the eating happened before the arriving → <em>hadde</em> + participle.</details></li>
+    <li>What's the difference? «Han bodde i Bergen i ti år» vs «Han har bodd i Bergen i ti år»
+      <details><summary>Answer</summary><span class="no-text">bodde</span>: the ten years are over — he no longer lives there. <span class="no-text">har bodd</span>: he still lives there today.</details></li>
+    <li>Decode the spoken form: <span class="sounds">«jæ hadd'ikke sett'n på ti år»</span>
+      <details><summary>Answer</summary><span class="no-text">Jeg hadde ikke sett ham på ti år.</span> — "I hadn't seen him in ten years." (Note <em>på</em> with negated periods.)</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-20.html">← Future forms</a>
+    <a href="lesson-22.html">Next: Passive voice →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

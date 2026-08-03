@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 40: Formal vs informal register | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-39.html">← Nominalization</a>
+    <a href="lesson-41.html">Next: Discourse markers →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b2">B2</span>
+  <h1>Lesson 40: Formal vs informal register</h1>
+  <p class="lesson-intro">Norwegian has no word for "please" and barely uses its formal "you" — yet Norwegians are perfectly polite. The politeness lives in <strong>modal verbs, hypotheticals and softeners</strong>. This lesson gives you the full tone scale, from texting a friend to writing to the kommune — plus the phrases that stop Norwegians from switching to English on you.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <h3>1. One message, three levels</h3>
+  <p>Same request — reschedule a meeting/appointment — at three levels of formality:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Level</th><th>Norwegian</th><th>English</th></tr>
+    <tr><td>Til en venn</td><td class="no-text">Du, kan vi ta det i morra i stedet? Passer dritdårlig i dag.</td><td>Hey, can we do it tomorrow instead? Today really doesn't work.</td></tr>
+    <tr><td>Til en kollega</td><td class="no-text">Hei! Hadde det passet å flytte møtet til i morgen? I dag ble litt fullt for min del.</td><td>Hi! Would it work to move the meeting to tomorrow? Today got a bit full on my end.</td></tr>
+    <tr><td>Til det offentlige</td><td class="no-text">Jeg ber om at timen flyttes til et senere tidspunkt. Jeg har dessverre ikke anledning til å møte 12. mars.</td><td>I request that the appointment be moved to a later date. I am unfortunately unable to attend on 12 March.</td></tr>
+  </table></div>
+  <p>Notice what changes: informal uses <span class="no-text">du</span>-address, slang and contractions; the middle level softens with hypothetical past (<span class="no-text">hadde det passet</span>); the formal level goes noun-heavy and passive (<span class="no-text">ber om at timen flyttes</span>) — exactly the machinery from Lesson 39.</p>
+
+  <h3>2. Politeness without "please"</h3>
+  <p>Norwegian has no everyday equivalent of "please". Politeness comes from <strong>modals in the past tense</strong> and <strong>hypothetical forms</strong> — the more indirect, the more polite:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>Politeness</th></tr>
+    <tr><td class="no-text">Send meg rapporten.</td><td>Send me the report.</td><td>Blunt (fine between colleagues in a hurry)</td></tr>
+    <tr><td class="no-text">Kan du sende meg rapporten?</td><td>Can you send me the report?</td><td>Neutral, standard</td></tr>
+    <tr><td class="no-text">Kunne du sendt meg rapporten?</td><td>Could you send me the report?</td><td>Softer</td></tr>
+    <tr><td class="no-text">Kunne du tenke deg å bli med?</td><td>Would you fancy joining?</td><td>Friendly invitation</td></tr>
+    <tr><td class="no-text">Hadde det vært mulig å få en kopi?</td><td>Would it be possible to get a copy?</td><td>Very polite</td></tr>
+    <tr><td class="no-text">Jeg skulle gjerne hatt en time neste uke.</td><td>I'd very much like an appointment next week.</td><td>Polite request as a wish</td></tr>
+  </table></div>
+  <p>In speech you'll often hear the invitation as <span class="no-text">«Kunne du tenkt deg å…?»</span> — the spoken variant of <span class="no-text">kunne du tenke deg å…</span>. And <span class="no-text">«Kan du være så snill å…»</span> exists, but it's for emphasis ("could you pleeease"), not routine politeness.</p>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>English speakers bolt <em>«vær så snill»</em> onto every request as a direct translation of "please": <em>«Kan jeg få kaffe, vær så snill?»</em> ❌ — this sounds like desperate begging, not politeness. Order with <span class="no-text">«Kan jeg få en kaffe?»</span> or <span class="no-text">«Jeg skal ha en kaffe, takk»</span> ✅ — the politeness is in <em>kan/kunne</em> and the <em>takk</em> at the end. Save <span class="no-text">vær så snill</span> for genuine pleading.</p>
+  </div>
+
+  <h3>3. De — the formal "you" that (almost) died</h3>
+  <p>Historically Norwegian had <span class="no-text">De/Dem/Deres</span> as polite "you" (like German <em>Sie</em>). Today it is <strong>essentially dead</strong> in speech — using it to a shop assistant would sound like a costume drama. But you'll still meet it in the wild:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Where you'll still see De</th><th>Example</th><th>English</th></tr>
+    <tr><td>Old-fashioned business/insurance letters</td><td class="no-text">Vi takker for Deres henvendelse.</td><td>We thank you for your inquiry.</td></tr>
+    <tr><td>Addressing the royal family</td><td class="no-text">Hva mener Deres Majestet?</td><td>What does Your Majesty think?</td></tr>
+    <tr><td>Very formal service (rare)</td><td class="no-text">Hva ønsker De å bestille?</td><td>What would you (formal) like to order?</td></tr>
+  </table></div>
+  <p>Everyone else — your boss, your doctor, the prime minister in an interview — is <span class="no-text">du</span>.</p>
+
+  <h3>4. Softeners and sign-offs</h3>
+  <p>Small words that pad requests: <span class="no-text">litt</span> (a little), <span class="no-text">gjerne</span> (gladly), <span class="no-text">kanskje</span> (maybe), <span class="no-text">vel</span> (I suppose), <span class="no-text">bare</span> (just): <span class="no-text">«Kunne du kanskje se litt på det?»</span> = maximally cushioned. Email sign-offs, from stiffest to closest:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Sign-off</th><th>Register</th></tr>
+    <tr><td class="no-text">Med vennlig hilsen</td><td>Formal standard — authorities, applications, first contact</td></tr>
+    <tr><td class="no-text">Vennlig hilsen</td><td>Neutral professional — everyday work email</td></tr>
+    <tr><td class="no-text">Mvh</td><td>Abbreviated neutral — quick messages; some find it curt</td></tr>
+    <tr><td class="no-text">Beste hilsen</td><td>Warm professional</td></tr>
+    <tr><td class="no-text">Hilsen</td><td>Friendly — colleagues you know, acquaintances</td></tr>
+    <tr><td class="no-text">Klem</td><td>Hug — close friends and family only</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">Kunne du tenke deg å…?</td><td>Would you fancy…?</td><td class="sounds">kunne du tenke dæ å (spoken: tenkt dæ)</td></tr>
+    <tr><td class="no-text">Hadde det vært mulig å…?</td><td>Would it be possible to…?</td><td class="sounds">hadde de værrt muli å</td></tr>
+    <tr><td class="no-text">Jeg skulle gjerne…</td><td>I would gladly / I'd like to…</td><td class="sounds">jæ sku jærne</td></tr>
+    <tr><td class="no-text">Passer det å…?</td><td>Does it suit / work to…?</td><td class="sounds">passer de å</td></tr>
+    <tr><td class="no-text">Jeg har dessverre ikke anledning.</td><td>I'm unfortunately unable (to attend).</td><td class="sounds">jæ har dessværre ikke anledning</td></tr>
+    <tr><td class="no-text">Kan jeg få…?</td><td>Can I have…? (ordering)</td><td class="sounds">kan jæ få</td></tr>
+    <tr><td class="no-text">…, takk.</td><td>…, thanks. (the real "please")</td><td class="sounds">takk</td></tr>
+    <tr><td class="no-text">Kan vi ta det på norsk?</td><td>Can we do this in Norwegian?</td><td class="sounds">kan vi ta de på nåsjk</td></tr>
+    <tr><td class="no-text">Jeg trenger å øve!</td><td>I need to practice!</td><td class="sounds">jæ trenger å øve</td></tr>
+    <tr><td class="no-text">Bare snakk litt saktere, så går det fint.</td><td>Just speak a bit slower and it'll be fine.</td><td class="sounds">bare snakk litt saktere så går de fint</td></tr>
+    <tr><td class="no-text">Med vennlig hilsen</td><td>Yours sincerely</td><td class="sounds">me vennli hilsen</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Keeping it in Norwegian at the bank</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Rådgiver:</span>
+      <span class="no">Hei! Hva kan jeg hjelpe deg med i dag?</span>
+      <span class="en">Hi! What can I help you with today?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Hei! Jeg lurte på om det hadde vært mulig å øke rammen på boliglånet.</span>
+      <span class="en">Hi! I was wondering if it would be possible to increase the limit on my mortgage.</span></p>
+    <p class="line"><span class="speaker">Rådgiver:</span>
+      <span class="no">Oh, I hear a slight accent — we can do this in English if that's easier?</span>
+      <span class="en">(Switches to English.)</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Takk, men kan vi ta det på norsk? Jeg trenger å øve. Bare si ifra hvis jeg roter det til, da!</span>
+      <span class="en">Thanks, but can we do it in Norwegian? I need the practice. Just tell me if I mess it up!</span></p>
+    <p class="line"><span class="speaker">Rådgiver:</span>
+      <span class="no">Selvfølgelig, det går kjempefint! Du snakker jo godt. Hvor mye hadde du sett for deg?</span>
+      <span class="en">Of course, that's totally fine! You speak well. How much did you have in mind?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Rundt to hundre tusen, kanskje? Vi skulle gjerne pusset opp kjøkkenet til sommeren.</span>
+      <span class="en">Around two hundred thousand, maybe? We'd like to renovate the kitchen by summer.</span></p>
+    <p class="line"><span class="speaker">Rådgiver:</span>
+      <span class="no">Det bør vel gå greit, men jeg må først gjøre en vurdering av inntekten deres. Kunne du sendt meg de to siste lønnsslippene dine?</span>
+      <span class="en">That should probably be fine, but first I need to do an assessment of your income. Could you send me your last two payslips?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Klart det. Jeg sender dem i kveld. Tusen takk for hjelpen — og for tålmodigheten!</span>
+      <span class="en">Sure. I'll send them tonight. Thanks a lot for the help — and for the patience!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: why they switch to English — and how to stop it</span>
+    <p>Norwegians usually switch to be <em>helpful</em>, not to correct you — often triggered by a single hesitation. Counter it fast, cheerfully, and <strong>in Norwegian</strong>: <span class="sounds">kan vi ta de på nåsjk? jæ trenger å øve!</span> or <span class="sounds">de går fint på nåsjk — bare snakk litt saktere</span>. Said with a smile, it works nearly every time, and most people take it as a compliment.</p>
+    <p>Listen for register in sound, too: formal speech is slower with full forms (<span class="sounds">ikke, mye, dere</span>), while informal speech compresses — <span class="no-text">ikke</span> → <span class="sounds">ke</span> («vet'ke jeg»), <span class="no-text">i morgen</span> → <span class="sounds">i mårra</span>. Hearing the compression tells you which register <em>you</em> should answer in.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>The past-tense politeness dial:</strong> to soften anything, move the modal one step back in time: <span class="no-text">kan → kunne</span>, <span class="no-text">vil → ville</span>, <span class="no-text">har → hadde</span>. «Hadde det vært mulig…» is just «er det mulig…» run through the politeness dial twice.</p>
+    <p><strong>Email skeleton for the kommune:</strong> <span class="no-text">Hei! + Jeg viser til… + Jeg ber om… / Jeg lurer på om… + På forhånd takk. + Med vennlig hilsen</span>. Four lines, always appropriate, never over-formal.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Make this polite for a colleague: «Send meg tallene.»
+      <details><summary>Answer</summary><span class="no-text">Kunne du sendt meg tallene?</span> / <span class="no-text">Kan du sende meg tallene når du får tid?</span></details></li>
+    <li>Order a coffee politely — without «vær så snill».
+      <details><summary>Answer</summary><span class="no-text">Kan jeg få en kaffe, takk?</span> / <span class="no-text">Jeg skal ha en kaffe, takk.</span></details></li>
+    <li>Turn up the politeness one notch: «Er det mulig å bytte time?»
+      <details><summary>Answer</summary><span class="no-text">Hadde det vært mulig å bytte time?</span> (Past-tense modal = softer.)</details></li>
+    <li>Write the same message to a friend and to the kommune: "I can't come on Monday."
+      <details><summary>Answer</summary>Friend: <span class="no-text">Rekker ikke mandag, dessverre! Kan vi ta det en annen dag?</span> — Kommune: <span class="no-text">Jeg har dessverre ikke anledning til å møte på mandag. Jeg ber om at timen flyttes.</span></details></li>
+    <li>Rank from most to least formal: <span class="no-text">Hilsen — Med vennlig hilsen — Klem — Vennlig hilsen</span>
+      <details><summary>Answer</summary><span class="no-text">Med vennlig hilsen → Vennlig hilsen → Hilsen → Klem</span></details></li>
+    <li>The barista switches to English. What do you say?
+      <details><summary>Answer</summary><span class="no-text">Takk, men kan vi ta det på norsk? Jeg trenger å øve!</span> (Or: <span class="no-text">Det går fint på norsk, bare snakk litt saktere.</span>)</details></li>
+    <li>True or false: You should address your boss as <span class="no-text">De</span> to be respectful.
+      <details><summary>Answer</summary>False — <span class="no-text">De</span> is effectively dead; everyone is <span class="no-text">du</span>, including your boss. You'd only meet <span class="no-text">De</span> in old-fashioned letters or when addressing royalty.</details></li>
+    <li>Invite a colleague to lunch, friendly-polite. (kunne … tenke deg)
+      <details><summary>Answer</summary><span class="no-text">Kunne du tenke deg å ta lunsj sammen i dag?</span> (Spoken: <span class="sounds">kunne du tenkt dæ å ta lunsj?</span>)</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-39.html">← Nominalization</a>
+    <a href="lesson-41.html">Next: Discourse markers →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

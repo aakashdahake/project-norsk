@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 17: Subordinate clauses &amp; word order change | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="../a2/lesson-16.html">← A2: Time expressions</a>
+    <a href="lesson-18.html">Next: som / at / om →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b1">B1</span>
+  <h1>Lesson 17: Subordinate clauses &amp; word order change</h1>
+  <p class="lesson-intro">Welcome to B1 — and to the grammar rule that separates "textbook Norwegian" from real fluency. In a <strong>subordinate clause</strong>, the word order changes: no inversion, and <em>ikke</em> jumps in front of the verb. Once you hear this pattern, whole sentences suddenly click into place.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>Everything you learned about V2 word order applies to <strong>main clauses</strong>. A <strong>subordinate clause</strong> — one that starts with a little word like <span class="no-text">fordi, at, hvis, når</span> — plays by different rules:</p>
+  <ol>
+    <li><strong>No inversion.</strong> The subject always comes right after the conjunction, then the verb. Always.</li>
+    <li><strong><em>Ikke</em> (and other sentence adverbs) move BEFORE the verb.</strong> This is the big one.</li>
+  </ol>
+
+  <div class="table-wrap"><table>
+    <tr><th>Main clause</th><th>Subordinate clause</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg kan <u>ikke</u> komme.</td><td class="no-text">…fordi jeg <u>ikke</u> kan komme.</td><td>I can't come. / …because I can't come.</td></tr>
+    <tr><td class="no-text">Hun kommer <u>alltid</u> for sent.</td><td class="no-text">…at hun <u>alltid</u> kommer for sent.</td><td>She's always late. / …that she's always late.</td></tr>
+    <tr><td class="no-text">Det regner <u>ofte</u> her.</td><td class="no-text">…selv om det <u>ofte</u> regner her.</td><td>It often rains here. / …even though it often rains here.</td></tr>
+    <tr><td class="no-text">Han var <u>ikke</u> hjemme.</td><td class="no-text">…siden han <u>ikke</u> var hjemme.</td><td>He wasn't home. / …since he wasn't home.</td></tr>
+  </table></div>
+
+  <h3>The subordinating conjunctions — your trigger list</h3>
+  <p>When you hear one of these words, switch your brain to "subordinate mode": subject next, <em>ikke</em> before the verb.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Conjunction</th><th>Meaning</th><th>Example</th><th>English</th></tr>
+    <tr><td class="no-text">at</td><td>that</td><td class="no-text">Jeg vet at du ikke liker fisk.</td><td>I know that you don't like fish.</td></tr>
+    <tr><td class="no-text">om</td><td>whether / if</td><td class="no-text">Hun spør om vi ikke vil bli med.</td><td>She's asking whether we don't want to join.</td></tr>
+    <tr><td class="no-text">fordi</td><td>because</td><td class="no-text">Jeg blir hjemme fordi jeg ikke føler meg bra.</td><td>I'm staying home because I don't feel well.</td></tr>
+    <tr><td class="no-text">hvis</td><td>if (condition)</td><td class="no-text">Hvis du ikke skynder deg, mister du bussen.</td><td>If you don't hurry, you'll miss the bus.</td></tr>
+    <tr><td class="no-text">når</td><td>when (present/future/repeated)</td><td class="no-text">Når jeg ikke sover nok, blir jeg sur.</td><td>When I don't sleep enough, I get grumpy.</td></tr>
+    <tr><td class="no-text">da</td><td>when (single past event)</td><td class="no-text">Da vi bodde i Bergen, regnet det hele tiden.</td><td>When we lived in Bergen, it rained all the time.</td></tr>
+    <tr><td class="no-text">selv om</td><td>even though</td><td class="no-text">Selv om det er kaldt, sykler han til jobb.</td><td>Even though it's cold, he bikes to work.</td></tr>
+    <tr><td class="no-text">mens</td><td>while</td><td class="no-text">Mens jeg laget middag, dekket hun bordet.</td><td>While I made dinner, she set the table.</td></tr>
+    <tr><td class="no-text">før</td><td>before</td><td class="no-text">Før du går, må du rydde rommet ditt.</td><td>Before you leave, you have to tidy your room.</td></tr>
+    <tr><td class="no-text">etter at</td><td>after</td><td class="no-text">Etter at vi hadde spist, gikk vi en tur.</td><td>After we had eaten, we went for a walk.</td></tr>
+    <tr><td class="no-text">siden</td><td>since (reason/time)</td><td class="no-text">Siden du ikke svarte, dro jeg uten deg.</td><td>Since you didn't answer, I left without you.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>English speakers keep main-clause word order after <em>fordi</em>: <em>«Jeg kommer ikke fordi jeg kan ikke»</em> ❌. Norwegian demands <span class="no-text">«Jeg kommer ikke fordi jeg ikke kan»</span> ✅. The rule of thumb: <strong>after a subordinating conjunction, <em>ikke</em> sneaks in front of the verb</strong>. Same with <em>hvis</em>: not <em>«Hvis du vil ikke…»</em> ❌ but <span class="no-text">«Hvis du ikke vil…»</span> ✅.</p>
+  </div>
+
+  <h3>Subordinate clause first = position 1 → inversion in the main clause</h3>
+  <p>Here's where both rules meet. If the whole subordinate clause comes first, it counts as <strong>one big "position 1" block</strong> — so the main clause verb must come immediately after the comma, before the subject. Two word-order rules in one sentence:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Position 1 (whole clause)</th><th>Verb</th><th>Subject</th><th>Rest</th><th>English</th></tr>
+    <tr><td class="no-text">Hvis det regner,</td><td class="no-text">blir</td><td class="no-text">jeg</td><td class="no-text">hjemme.</td><td>If it rains, I'm staying home.</td></tr>
+    <tr><td class="no-text">Når du kommer hjem,</td><td class="no-text">kan</td><td class="no-text">vi</td><td class="no-text">spise.</td><td>When you get home, we can eat.</td></tr>
+    <tr><td class="no-text">Fordi bussen var forsinket,</td><td class="no-text">kom</td><td class="no-text">han</td><td class="no-text">for sent.</td><td>Because the bus was delayed, he arrived late.</td></tr>
+    <tr><td class="no-text">Selv om jeg ikke forstår alt,</td><td class="no-text">prøver</td><td class="no-text">jeg</td><td class="no-text">å følge med.</td><td>Even though I don't understand everything, I try to follow along.</td></tr>
+  </table></div>
+
+  <h3>når vs da — both mean "when"</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Use</th><th>Word</th><th>Example</th><th>English</th></tr>
+    <tr><td>Present / future</td><td class="no-text">når</td><td class="no-text">Når jeg kommer hjem, ringer jeg deg.</td><td>When I get home, I'll call you.</td></tr>
+    <tr><td>Repeated (any tense)</td><td class="no-text">når</td><td class="no-text">Når vi var på hytta, spilte vi alltid kort.</td><td>When(ever) we were at the cabin, we always played cards.</td></tr>
+    <tr><td>Single event in the past</td><td class="no-text">da</td><td class="no-text">Da jeg kom hjem, var huset tomt.</td><td>When I came home (that time), the house was empty.</td></tr>
+  </table></div>
+  <p>Norwegians learn the jingle <span class="no-text">«den gang <strong>da</strong>, hver gang <strong>når</strong>»</span> — "that one time: <em>da</em>; every time: <em>når</em>." See also the <a href="../reference/word-order.html">word order reference</a> for the full main vs subordinate scheme.</p>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">fordi</td><td>because</td><td class="sounds">forrdi / fårdi</td></tr>
+    <tr><td class="no-text">hvis</td><td>if</td><td class="sounds">viss</td></tr>
+    <tr><td class="no-text">selv om</td><td>even though</td><td class="sounds">sell åm</td></tr>
+    <tr><td class="no-text">etter at</td><td>after (+ clause)</td><td class="sounds">etter att</td></tr>
+    <tr><td class="no-text">Jeg vet at…</td><td>I know that…</td><td class="sounds">jæ vet att</td></tr>
+    <tr><td class="no-text">…fordi jeg ikke kan komme</td><td>…because I can't come</td><td class="sounds">…fårdi jæ 'ke kan komme</td></tr>
+    <tr><td class="no-text">Hvis det regner, blir jeg hjemme.</td><td>If it rains, I'm staying home.</td><td class="sounds">viss de rævner, blir jæ jemme</td></tr>
+    <tr><td class="no-text">Da jeg var liten…</td><td>When I was little…</td><td class="sounds">da jæ va liten</td></tr>
+    <tr><td class="no-text">mens vi venter</td><td>while we wait</td><td class="sounds">mens vi venter</td></tr>
+    <tr><td class="no-text">Siden du spør…</td><td>Since you're asking…</td><td class="sounds">siden du spørr</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Cancelling on a friend</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Hei! Kommer du på quizen i kveld, eller?</span>
+      <span class="en">Hi! Are you coming to the quiz tonight, or what?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Nei, dessverre. Jeg må stå over fordi jeg ikke er helt i form.</span>
+      <span class="en">No, unfortunately. I have to skip it because I'm not quite feeling well.</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Å nei, så kjipt da! Er det forkjølelsen som går?</span>
+      <span class="en">Oh no, that sucks! Is it that cold that's going around?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Tror det, ja. Hvis jeg ikke blir bedre i morgen, drar jeg til legen.</span>
+      <span class="en">I think so, yeah. If I don't get better tomorrow, I'll go to the doctor.</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Fornuftig, altså. Da jeg hadde den, lå jeg i senga i tre dager.</span>
+      <span class="en">Sensible, really. When I had it, I was in bed for three days.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Huff. Si ifra hvordan quizen går, da!</span>
+      <span class="en">Ugh. Let me know how the quiz goes, then!</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Skal gjøre! Selv om vi ikke vinner, blir det jo hyggelig uansett.</span>
+      <span class="en">Will do! Even if we don't win, it'll be nice anyway.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Helt sikkert. God bedring til laget mitt, liksom.</span>
+      <span class="en">For sure. "Get well soon" to my team, sort of.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: hearing the subordinate clause coming</span>
+    <p>The conjunctions themselves get squeezed in fast speech: <span class="no-text">hvis</span> → <span class="sounds">viss</span>, <span class="no-text">fordi</span> → <span class="sounds">fårdi</span> (or just <span class="sounds">får'i</span>), <span class="no-text">selv om</span> → <span class="sounds">sellåm</span>, and <span class="no-text">at</span> shrinks to a tiny <span class="sounds">att</span> glued to the previous word. But they're gold for listening: the moment you catch one, you <em>know</em> the next word is the subject and that any <span class="no-text">ikke</span> comes <strong>before</strong> the verb — often as a clipped <span class="sounds">'ke</span>: <span class="no-text">…fordi jeg ikke kan</span> sounds like <span class="sounds">fårdi jæ'ke kan</span>.</p>
+    <p>Also train your ear for the comma-flip: after a fronted clause, the verb pops out first — <span class="sounds">viss de rævner, <strong>blir</strong> jæ jemme</span>. If you expect the verb there, fast speech stops feeling scrambled.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>The "fordi test":</strong> take any sentence with <em>ikke</em> and practice moving it into a <em>fordi</em>-clause out loud: <em>Jeg kan ikke komme → Jeg sa at jeg ikke kan komme.</em> Ten a day for a week and the swap becomes automatic.</p>
+    <p><strong>når/da shortcut:</strong> talking about one specific occasion in the past? <span class="no-text">da</span>. Everything else (future, habits, "whenever")? <span class="no-text">når</span>. <em>Den gang da, hver gang når.</em></p>
+    <p><strong>Comma = springboard:</strong> whenever you start a sentence with <em>hvis/når/da/fordi/selv om</em>, plan to say the main verb immediately after the comma. Rehearse the pairs as chunks: <span class="no-text">Hvis…, blir jeg… / Når…, kan vi…</span></p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Combine, transform or translate — then check your answer.</p>
+  <ol class="practice">
+    <li>Join with <span class="no-text">fordi</span>: «Jeg blir hjemme.» + «Jeg er ikke frisk.»
+      <details><summary>Answer</summary><span class="no-text">Jeg blir hjemme fordi jeg ikke er frisk.</span> (<em>ikke</em> before the verb in the fordi-clause.)</details></li>
+    <li>Join with <span class="no-text">at</span>: «Hun sier…» + «Hun kan ikke komme i dag.»
+      <details><summary>Answer</summary><span class="no-text">Hun sier at hun ikke kan komme i dag.</span></details></li>
+    <li>Start with the <span class="no-text">hvis</span>-clause: «Vi går en tur hvis det ikke regner.»
+      <details><summary>Answer</summary><span class="no-text">Hvis det ikke regner, går vi en tur.</span> (Whole clause = position 1 → verb <em>går</em> right after the comma.)</details></li>
+    <li>Choose <span class="no-text">når</span> or <span class="no-text">da</span>: «___ jeg var på ferie i fjor, mistet jeg passet mitt.»
+      <details><summary>Answer</summary><span class="no-text">Da</span> — one specific event in the past. (<span class="no-text">Da jeg var på ferie i fjor, mistet jeg passet mitt.</span>)</details></li>
+    <li>Choose <span class="no-text">når</span> or <span class="no-text">da</span>: «___ jeg er stresset, glemmer jeg alltid ting.»
+      <details><summary>Answer</summary><span class="no-text">Når</span> — repeated/habitual. (<span class="no-text">Når jeg er stresset, glemmer jeg alltid ting.</span>)</details></li>
+    <li>Spot the error: «Han sa at han vil ikke flytte.»
+      <details><summary>Answer</summary>In an <em>at</em>-clause, <em>ikke</em> goes before the verb: <span class="no-text">Han sa at han ikke vil flytte.</span></details></li>
+    <li>Spot the error: «Selv om det er kaldt, jeg sykler til jobb.»
+      <details><summary>Answer</summary>The fronted clause fills position 1, so the verb must come next: <span class="no-text">Selv om det er kaldt, sykler jeg til jobb.</span></details></li>
+    <li>Translate: "I'm asking because I don't understand the rule." (regelen)
+      <details><summary>Answer</summary><span class="no-text">Jeg spør fordi jeg ikke forstår regelen.</span></details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../reference/word-order.html">📖 Word order reference</a>
+    <a href="../a2/lesson-16.html">← A2: Time expressions</a>
+    <a href="lesson-18.html">Next: som / at / om →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

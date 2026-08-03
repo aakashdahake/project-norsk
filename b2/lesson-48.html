@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 48: Dialect survival kit | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-47.html">← Lesson 47: Fast conversation</a>
+    <a href="lesson-49.html">Next: Humor, irony &amp; understatement →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b2">B2</span>
+  <h1>Lesson 48: Dialect survival kit</h1>
+  <p class="lesson-intro">Norway has no spoken standard — everyone speaks their dialect everywhere: on TV, in parliament, in your meeting. You don't need to <em>speak</em> any dialect; you need to <strong>recognize the four main groups within seconds</strong> so your brain can recalibrate and keep up.</p>
+</header>
+
+<section>
+  <h2>Grammar focus: the four groups and their fingerprints</h2>
+  <p>Almost every dialect you'll meet belongs to one of four families: <strong>Østlandsk</strong> (East, incl. Oslo), <strong>Vestlandsk</strong> (West: Bergen, Stavanger), <strong>Trøndersk</strong> (Trondheim and around), and <strong>Nordnorsk</strong> (everything north of Trøndelag). Three tiny words fingerprint them: how they say <strong>I</strong>, <strong>not</strong>, and <strong>what/who/where</strong>.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Marker</th><th>Øst (Oslo)</th><th>Vest (Bergen/Stavanger)</th><th>Trøndersk</th><th>Nordnorsk</th></tr>
+    <tr><td><strong>"I"</strong> (jeg)</td><td class="no-text">jeg <span class="sounds">(jæ/jæi)</span></td><td class="no-text">eg</td><td class="no-text">æ</td><td class="no-text">æ / eg</td></tr>
+    <tr><td><strong>"not"</strong> (ikke)</td><td class="no-text">ikke</td><td class="no-text">ikkje</td><td class="no-text">itj</td><td class="no-text">ikkje</td></tr>
+    <tr><td><strong>what / who / where</strong></td><td class="no-text">hva / hvem / hvor <span class="sounds">(va/vem/vor)</span></td><td class="no-text">ka / kem / kor</td><td class="no-text">ka / kæm / kor</td><td class="no-text">ka / kem / kor</td></tr>
+    <tr><td><strong>Infinitive</strong></td><td>-e: <span class="no-text">å kaste, å være</span></td><td>-a in Stavanger &amp; rural West: <span class="no-text">å kasta, å vera</span> (Bergen: -e)</td><td><strong>apocope</strong> — ending cut off: <span class="no-text">å kast, å vær</span></td><td>-e, with apocope in parts</td></tr>
+    <tr><td><strong>Other giveaways</strong></td><td>"thick" L, <span class="sounds">-a</span> past tense (<span class="sounds">kasta</span>)</td><td><strong>uvular R</strong> (French-style); Bergen drops the feminine gender (<span class="no-text">solen, boken</span>); <span class="no-text">me</span> = we in Stavanger/rural West</td><td>palatal n/l (<span class="sounds">mainn</span> for <em>mann</em>); tag word <span class="no-text">sjø!</span>; <span class="sounds">-i</span> endings</td><td>questions often <em>without</em> inversion: <span class="no-text">Ka du gjør?</span>; famously direct, creative swearing</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The K-line: the single fastest test</span>
+    <p>Hear a question word starting with <strong>k</strong> — <span class="no-text">ka, kem, kor, koffor/kvifor</span> (why), <span class="no-text">kordan/kossen</span> (how) — and you are <strong>not</strong> listening to an East Norwegian. That one sound instantly narrows it to West, Trøndelag or North. Then <em>not</em> decides: <span class="no-text">ikkje</span> → West or North; <span class="no-text">itj</span> → Trøndelag. Finally the R: uvular (throaty) R → Southwest coast.</p>
+  </div>
+
+  <h3>Eight everyday sentences in all four flavors</h3>
+  <p>Respellings show typical pronunciation; Bokmål and English first. Say each row out loud — hearing your own mouth do it is what makes the real thing recognizable.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Bokmål (English)</th><th>Øst</th><th>Vest</th><th>Trøndersk</th><th>Nordnorsk</th></tr>
+    <tr><td class="no-text">Jeg vet ikke. <em>(I don't know.)</em></td><td class="sounds">jæ vet'ke</td><td class="sounds">eg veit ikkje</td><td class="sounds">æ veit itj</td><td class="sounds">æ vet ikkje</td></tr>
+    <tr><td class="no-text">Hva sa du? <em>(What did you say?)</em></td><td class="sounds">va sa'ru?</td><td class="sounds">ka sa du?</td><td class="sounds">ka sa du?</td><td class="sounds">ka du sa?</td></tr>
+    <tr><td class="no-text">Hvem er det? <em>(Who is that?)</em></td><td class="sounds">vem æ're?</td><td class="sounds">kem e det?</td><td class="sounds">kæm e de?</td><td class="sounds">kem e det?</td></tr>
+    <tr><td class="no-text">Hvor kommer du fra? <em>(Where are you from?)</em></td><td class="sounds">vor kommer'u fra?</td><td class="sounds">kor kommer du fra?</td><td class="sounds">kor kjæm du fra?</td><td class="sounds">kor du kommer fra?</td></tr>
+    <tr><td class="no-text">Jeg er ikke sulten. <em>(I'm not hungry.)</em></td><td class="sounds">jæ æ'kke sulten</td><td class="sounds">eg e ikkje sulten</td><td class="sounds">æ e itj sopin/sulten</td><td class="sounds">æ e ikkje sulten</td></tr>
+    <tr><td class="no-text">Hva gjør du? <em>(What are you doing?)</em></td><td class="sounds">va jør'u?</td><td class="sounds">ka gjør du?</td><td class="sounds">ka gjør du?</td><td class="sounds">ka du gjør?</td></tr>
+    <tr><td class="no-text">Jeg har ikke tid. <em>(I don't have time.)</em></td><td class="sounds">jæ ha'kke tid</td><td class="sounds">eg har ikkje tid</td><td class="sounds">æ har itj tid</td><td class="sounds">æ har ikkje tid</td></tr>
+    <tr><td class="no-text">Skal vi dra hjem? <em>(Shall we go home?)</em></td><td class="sounds">ska vi dra hjem?</td><td class="sounds">ska me dra heim?</td><td class="sounds">ska vi dra heim?</td><td class="sounds">ska vi dra heim?</td></tr>
+  </table></div>
+  <p>Notice the recurring pattern: <span class="no-text">hjem → heim</span>, <span class="no-text">vet → veit</span> outside the East — the diphthongs (<em>ei, au, øy</em>) that Bokmål often flattens survive in most dialects. And Northern questions like <span class="sounds">ka du sa?</span> skip inversion entirely.</p>
+
+  <h3>The uvular R map</h3>
+  <p>The <strong>skarre-r</strong> (uvular, back-of-throat R, like French/German) rules the <strong>southwest coast</strong>: roughly from Bergen down the coast through Haugesund and Stavanger, around Sørlandet (Kristiansand, Arendal). Everywhere else — East, Trøndelag, the North — uses a rolled or tapped R. So a throaty R alone places a speaker on the Bergen–Kristiansand arc before they finish their first sentence.</p>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <p>Dialect forms you must <em>recognize</em> (never need to produce). Left column = what you'll hear.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian (dialect)</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">e</td><td>am/is/are (= er; West, Trøndelag, North)</td><td class="sounds">e</td></tr>
+    <tr><td class="no-text">heim</td><td>home (= hjem)</td><td class="sounds">hæim</td></tr>
+    <tr><td class="no-text">veit</td><td>know(s) (= vet)</td><td class="sounds">væit</td></tr>
+    <tr><td class="no-text">me</td><td>we (= vi; Stavanger &amp; rural West)</td><td class="sounds">me</td></tr>
+    <tr><td class="no-text">koffor / kvifor</td><td>why (= hvorfor; West/North/Trøndelag)</td><td class="sounds">koffår / kviffår</td></tr>
+    <tr><td class="no-text">kordan / kossen</td><td>how (= hvordan)</td><td class="sounds">kordan / kåssen</td></tr>
+    <tr><td class="no-text">korsen tid / kortid</td><td>when (= når; West/North)</td><td class="sounds">kårti</td></tr>
+    <tr><td class="no-text">mykje / mytji</td><td>much/a lot (= mye)</td><td class="sounds">mysje / myttji</td></tr>
+    <tr><td class="no-text">gjekk</td><td>went (= gikk; West)</td><td class="sounds">jekk</td></tr>
+    <tr><td class="no-text">sjø!</td><td>you see / you know (Trøndelag tag, from «skjønner du»)</td><td class="sounds">sjø</td></tr>
+    <tr><td class="no-text">artig</td><td>fun, amusing (Trøndelag/North favourite)</td><td class="sounds">arti</td></tr>
+    <tr><td class="no-text">løye</td><td>funny, odd (Stavanger area: «det va løye»)</td><td class="sounds">løye</td></tr>
+    <tr><td class="no-text">førr</td><td>for/because (North: «førr en dag!»)</td><td class="sounds">førr</td></tr>
+    <tr><td class="no-text">itjnå</td><td>nothing (Trøndelag, = ikke noe: «det vart itjnå»)</td><td class="sounds">itj-nå</td></tr>
+    <tr><td class="no-text">håkke / kæm sin</td><td>whose (= hvem sin)</td><td class="sounds">håkke / kæm sin</td></tr>
+    <tr><td class="no-text">snakkes!</td><td>talk soon / see you (everywhere)</td><td class="sounds">snakkes</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: three colleagues, three dialects</h2>
+  <p>A lunch conversation in an Oslo office: Maria is from Trondheim, Øystein from Bergen, Lise from Oslo. Every line is realistic for its speaker — practise identifying the markers.</p>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Maria (Trondheim):</span>
+      <span class="no">Æ veit itj ka æ ska gjør i helga. Har dokker noen planer?</span>
+      <span class="en">I don't know what I'll do this weekend. Do you guys have any plans? (æ + itj + ka = Trøndersk; «dokker» = dere)</span></p>
+    <p class="line"><span class="speaker">Øystein (Bergen):</span>
+      <span class="no">Eg skal heim til Bergen. Det er ikkje billig med fly, men eg gleder meg.</span>
+      <span class="en">I'm going home to Bergen. Flying isn't cheap, but I'm looking forward to it. (eg + ikkje + heim = Vestlandsk)</span></p>
+    <p class="line"><span class="speaker">Lise (Oslo):</span>
+      <span class="no">Så koselig! Jeg skal ikke noe sted. Kanskje en tur i marka.</span>
+      <span class="en">How nice! I'm not going anywhere. Maybe a walk in the forest. (jeg + ikke = Øst)</span></p>
+    <p class="line"><span class="speaker">Maria:</span>
+      <span class="no">Kor lenge blir du der, Øystein? Kjæm du tilbake te mandag?</span>
+      <span class="en">How long are you staying, Øystein? Are you back by Monday? (kor + kjæm)</span></p>
+    <p class="line"><span class="speaker">Øystein:</span>
+      <span class="no">Ja, eg kjem søndag kveld. Kem tar møtet på måndag, forresten?</span>
+      <span class="en">Yes, I'm back Sunday evening. Who's taking the Monday meeting, by the way? (kem = who)</span></p>
+    <p class="line"><span class="speaker">Lise:</span>
+      <span class="no">Det gjør jeg. Men jeg vet ikke helt hva agendaen er ennå.</span>
+      <span class="en">I am. But I don't quite know what the agenda is yet.</span></p>
+    <p class="line"><span class="speaker">Maria:</span>
+      <span class="no">Det ordne sæ, sjø! Det gjør det jo alltid.</span>
+      <span class="en">It'll sort itself out, you'll see! It always does. (apocope: «ordne» for «ordner», + the Trøndersk tag «sjø»)</span></p>
+    <p class="line"><span class="speaker">Øystein:</span>
+      <span class="no">Heilt enig. Skal me bestille kaffi før møtet, eller?</span>
+      <span class="en">Totally agree. Shall we order coffee before the meeting, or…? (heilt, me, kaffi = West)</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: the three-second recalibration</span>
+    <p>You cannot "learn all the dialects" — but you don't have to. The trick natives use unconsciously: <strong>identify the dialect from the first few seconds, then let your brain switch dictionaries.</strong></p>
+    <p>Procedure: in the speaker's first sentence or two, catch just their <strong>I-word</strong>, their <strong>not-word</strong>, or one <strong>k-question word</strong>. That's enough: <span class="sounds">æ … itj</span> → Trøndersk, expect apocope and <span class="sounds">kæm/ka</span>. <span class="sounds">eg … ikkje</span> + throaty R → West, expect diphthongs (<span class="sounds">heim, ein</span>). <span class="sounds">æ … ikkje</span> + rolled R → North, expect non-inverted questions. Once you've labelled the speaker, the "strange" forms become predictable and comprehension jumps — the recalibration is real and it happens fast.</p>
+    <p><strong>Anchor voices</strong> — attach each group to voices you can find in seconds: <em>SKAM</em> = Oslo East (jeg/ikke, <span class="sounds">'ke sant</span>). Erna Solberg and Kygo = Bergen (eg/ikkje, hard uvular R). Petter Northug, the band DDE and anyone from Rosenborg-området = Trøndersk (æ/itj, <span class="sounds">sjø</span>). The NRK series <em>Himmelblå</em> (Helgeland) and half of Norway's stand-up comedians = Nordnorsk (æ/ikkje, <span class="sounds">ka du gjør?</span>). One evening of listening to each anchor for ten minutes builds the whole recognition kit.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Don't panic-translate the pronouns.</strong> <span class="no-text">æ, eg, e, me, dokker</span> are the same tiny glue words you already ignore in fast Oslo speech (Lesson 47). Content words differ far less between dialects than the glue does — <span class="no-text">hus, jobb, møte, kaffe</span> are recognizable everywhere.</p>
+    <p><strong>It's fine to ask.</strong> Norwegians know their dialects are hard: <span class="no-text">«Beklager, jeg sliter litt med dialekter — kan du si det på en annen måte?»</span> is completely normal and no one is offended. They will usually slow down rather than switch dialect — they can't really switch.</p>
+    <p><strong>Full tables for all regions:</strong> <a href="../reference/dialects.html">📖 the Dialects reference page</a>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Identify the dialect group: <span class="sounds">«Æ veit itj kor han e.»</span>
+      <details><summary>Answer</summary>Trøndersk — <em>æ</em> + <em>itj</em> is the giveaway combination. (Bokmål: <span class="no-text">Jeg vet ikke hvor han er.</span> — "I don't know where he is.")</details></li>
+    <li>Identify the dialect group: <span class="sounds">«Eg har ikkje sett han sidan me var på hytta.»</span>
+      <details><summary>Answer</summary>Vestlandsk — <em>eg</em> + <em>ikkje</em> + <em>me</em> (= vi) + <em>sidan</em> (= siden). "I haven't seen him since we were at the cabin."</details></li>
+    <li>Identify the dialect group: <span class="sounds">«Ka du heter? Kor du kommer fra?»</span>
+      <details><summary>Answer</summary>Nordnorsk — k-question words <strong>plus no inversion</strong> (<em>ka du heter</em> instead of <em>ka heter du</em>). "What's your name? Where are you from?"</details></li>
+    <li>A speaker says <span class="sounds">«jæ ha'kke peiling»</span> with a rolled r and thick L. Where are they from, and what did they say?
+      <details><summary>Answer</summary>East (Oslo area) — <em>jeg/ikke</em> forms with heavy reduction. <span class="no-text">Jeg har ikke peiling</span> = "I have no clue."</details></li>
+    <li>Translate to Bokmål: <span class="sounds">«Kem e det som kjem no?»</span>
+      <details><summary>Answer</summary><span class="no-text">Hvem er det som kommer nå?</span> — "Who is coming now?" (West or North; with a uvular R you'd guess Bergen.)</details></li>
+    <li>Why does an uvular ("French") R immediately narrow the options?
+      <details><summary>Answer</summary>Skarre-r only lives on the southwest coast, the Bergen–Stavanger–Kristiansand arc. East, Trøndelag and North all roll or tap the R.</details></li>
+    <li>What is apocope, which region does it, and what does <span class="sounds">«æ ska bare spis»</span> mean?
+      <details><summary>Answer</summary>Apocope = chopping off the final unstressed vowel, characteristic of Trøndersk: <span class="no-text">å spise → å spis</span>. The sentence is <span class="no-text">Jeg skal bare spise</span> — "I'm just going to eat."</details></li>
+    <li>You turn on a debate program mid-sentence and hear: <span class="sounds">«…det bli ikkje billig, sjø, men æ trur det e verdt det.»</span> Which single word is the strongest regional clue, and what's your recalibration?
+      <details><summary>Answer</summary><span class="no-text">sjø</span> — the Trøndersk tag from «skjønner du» (though this speaker mixes <em>ikkje</em>, which some Trøndelag/border speakers do). Recalibration: expect <em>æ, itj/ikkje, ka/kæm/kor</em>, apocope, palatal <span class="sounds">mainn</span>-sounds. Meaning: "…it won't be cheap, you see, but I think it's worth it."</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../reference/dialects.html">📖 Dialects reference</a>
+    <a href="lesson-49.html">Next: Humor, irony &amp; understatement →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

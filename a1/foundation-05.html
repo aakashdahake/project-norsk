@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundation 5: Building simple sentences | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="foundation-04.html">← Foundation 4: Numbers</a>
+    <a href="foundation-06.html">Next: Present tense &amp; core verbs →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a1">A1</span>
+  <h1>Foundation 5: Building simple sentences</h1>
+  <p class="lesson-intro">You already recognise thousands of Norwegian words. What's missing is the <strong>skeleton</strong> — the small set of patterns that every sentence hangs on. This page gives you that skeleton: subject–verb–object, where <em>ikke</em> goes, and how to glue short sentences into longer ones with <em>og, men, fordi</em>.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>The default Norwegian sentence is built exactly like the English one: <strong>subject → verb → object</strong>. If you can say it in English in that order, you can usually say it in Norwegian in that order too.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg drikker kaffe.</td><td>I drink coffee.</td></tr>
+    <tr><td class="no-text">Hun leser en bok.</td><td>She is reading a book.</td></tr>
+    <tr><td class="no-text">Vi bor i Oslo.</td><td>We live in Oslo.</td></tr>
+    <tr><td class="no-text">Han jobber på et sykehus.</td><td>He works at a hospital.</td></tr>
+    <tr><td class="no-text">Barna spiser middag klokka fem.</td><td>The children eat dinner at five o'clock.</td></tr>
+    <tr><td class="no-text">Jeg forstår spørsmålet.</td><td>I understand the question.</td></tr>
+  </table></div>
+
+  <p>Notice two things that make Norwegian <em>easier</em> than English here. First, there is no continuous form: <span class="no-text">jeg leser</span> covers both "I read" and "I am reading". Second, the verb never changes for the person — <span class="no-text">jeg leser, du leser, han leser, vi leser, dere leser, de leser</span>. One form for everybody.</p>
+
+  <h3>The verb likes position two (the V2 rule, gently)</h3>
+  <p>So far the subject came first. But you will constantly hear sentences that start with a <em>time</em> or <em>place</em> word instead — <em>i dag, nå, i Norge, om sommeren</em>. When that happens, Norwegian keeps the verb in <strong>second position</strong> and pushes the subject to third. English does not do this, which is why it feels strange at first.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg jobber i dag.</td><td>I'm working today.</td></tr>
+    <tr><td class="no-text">I dag jobber jeg.</td><td>Today I'm working.</td></tr>
+    <tr><td class="no-text">Vi spiser middag klokka fem.</td><td>We eat dinner at five.</td></tr>
+    <tr><td class="no-text">Klokka fem spiser vi middag.</td><td>At five we eat dinner.</td></tr>
+    <tr><td class="no-text">Hun kommer nå.</td><td>She's coming now.</td></tr>
+    <tr><td class="no-text">Nå kommer hun.</td><td>Now she's coming.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The mistake almost every English speaker makes</span>
+    <p>You will want to say <em>«I dag jeg jobber»</em> ❌, because English says "Today I work". Norwegian needs <span class="no-text">«I dag jobber jeg»</span> ✅. Rule of thumb for now: <strong>only one thing can stand in front of the verb.</strong> If a time or place word takes that spot, the subject moves behind the verb.</p>
+    <p>This is a big rule and it gets the full treatment later in <a href="../a2/lesson-01.html">Lesson 1: Word order — the V2 rule</a>. For A1 you only need to recognise it and copy the pattern.</p>
+  </div>
+
+  <h3>Where <em>ikke</em> goes</h3>
+  <p><span class="no-text">Ikke</span> means "not". In a simple main clause it sits <strong>right after the verb</strong> — not before it. There is no Norwegian equivalent of "do/does": you never say <em>«jeg gjør ikke like»</em>.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg liker ikke kaffe.</td><td>I don't like coffee.</td></tr>
+    <tr><td class="no-text">Han snakker ikke engelsk.</td><td>He doesn't speak English.</td></tr>
+    <tr><td class="no-text">Vi bor ikke i Bergen.</td><td>We don't live in Bergen.</td></tr>
+    <tr><td class="no-text">Jeg forstår ikke.</td><td>I don't understand.</td></tr>
+    <tr><td class="no-text">Det er ikke dyrt.</td><td>It isn't expensive.</td></tr>
+    <tr><td class="no-text">I dag jobber jeg ikke.</td><td>Today I'm not working.</td></tr>
+    <tr><td class="no-text">Hun har ikke tid.</td><td>She doesn't have time.</td></tr>
+  </table></div>
+
+  <p>If there are two verbs, <span class="no-text">ikke</span> goes after the <em>first</em> one: <span class="no-text">Jeg kan ikke komme.</span> (I can't come.) — <span class="no-text">Vi skal ikke reise.</span> (We're not going to travel.)</p>
+
+  <h3>Joining sentences: og, men, fordi</h3>
+  <p>These three little words let you double the length of everything you can say. <span class="no-text">Og</span> and <span class="no-text">men</span> simply glue two full sentences together and change nothing. <span class="no-text">Fordi</span> ("because") is technically different — it starts a subordinate clause — but at A1 you can just remember one thing: after <em>fordi</em>, <strong>ikke comes before the verb</strong>.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg bor i Oslo og jobber i Bærum.</td><td>I live in Oslo and work in Bærum.</td></tr>
+    <tr><td class="no-text">Hun snakker norsk, men mannen hennes snakker engelsk.</td><td>She speaks Norwegian, but her husband speaks English.</td></tr>
+    <tr><td class="no-text">Jeg drikker te fordi jeg ikke liker kaffe.</td><td>I drink tea because I don't like coffee.</td></tr>
+    <tr><td class="no-text">Vi tar bussen fordi det regner.</td><td>We're taking the bus because it's raining.</td></tr>
+    <tr><td class="no-text">Han er sliten, men han er glad.</td><td>He's tired, but he's happy.</td></tr>
+    <tr><td class="no-text">Jeg kan ikke komme fordi jeg må jobbe.</td><td>I can't come because I have to work.</td></tr>
+  </table></div>
+
+  <h3>Building longer sentences from small pieces</h3>
+  <p>Long Norwegian sentences are not harder sentences — they are short sentences with extra blocks bolted on. Build outwards in this order: <strong>who → does what → what/whom → where → when</strong>.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg spiser.</td><td>I'm eating.</td></tr>
+    <tr><td class="no-text">Jeg spiser frokost.</td><td>I'm eating breakfast.</td></tr>
+    <tr><td class="no-text">Jeg spiser frokost på jobben.</td><td>I eat breakfast at work.</td></tr>
+    <tr><td class="no-text">Jeg spiser frokost på jobben hver dag.</td><td>I eat breakfast at work every day.</td></tr>
+    <tr><td class="no-text">Jeg spiser ikke frokost på jobben hver dag.</td><td>I don't eat breakfast at work every day.</td></tr>
+    <tr><td class="no-text">Hver dag spiser jeg frokost på jobben fordi jeg står tidlig opp.</td><td>Every day I eat breakfast at work because I get up early.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">og</td><td>and</td><td class="sounds">å</td></tr>
+    <tr><td class="no-text">men</td><td>but</td><td class="sounds">men</td></tr>
+    <tr><td class="no-text">fordi</td><td>because</td><td class="sounds">forr-di</td></tr>
+    <tr><td class="no-text">eller</td><td>or</td><td class="sounds">eller</td></tr>
+    <tr><td class="no-text">så</td><td>so / then</td><td class="sounds">så</td></tr>
+    <tr><td class="no-text">ikke</td><td>not</td><td class="sounds">'ke / ikke</td></tr>
+    <tr><td class="no-text">jeg</td><td>I</td><td class="sounds">jæ</td></tr>
+    <tr><td class="no-text">det er</td><td>it is / that is</td><td class="sounds">de e</td></tr>
+    <tr><td class="no-text">Det er ikke sant.</td><td>That's not true.</td><td class="sounds">de 'ke sant</td></tr>
+    <tr><td class="no-text">Jeg vet ikke.</td><td>I don't know.</td><td class="sounds">jæ vet'ke</td></tr>
+    <tr><td class="no-text">Jeg forstår ikke.</td><td>I don't understand.</td><td class="sounds">jæ forr-står 'ke</td></tr>
+    <tr><td class="no-text">Hva sa du?</td><td>What did you say?</td><td class="sounds">va sa du</td></tr>
+    <tr><td class="no-text">i dag</td><td>today</td><td class="sounds">i dag</td></tr>
+    <tr><td class="no-text">hver dag</td><td>every day</td><td class="sounds">vær dag</td></tr>
+    <tr><td class="no-text">på jobben</td><td>at work</td><td class="sounds">på jobben</td></tr>
+    <tr><td class="no-text">hjemme</td><td>at home</td><td class="sounds">jemme</td></tr>
+    <tr><td class="no-text">Jeg liker det ikke.</td><td>I don't like it.</td><td class="sounds">jæ liker de 'ke</td></tr>
+    <tr><td class="no-text">Det går bra.</td><td>It's fine / it's going well.</td><td class="sounds">de går bra</td></tr>
+    <tr><td class="no-text">Kan du gjenta?</td><td>Can you repeat that?</td><td class="sounds">kan du jen-ta</td></tr>
+    <tr><td class="no-text">litt</td><td>a little</td><td class="sounds">litt</td></tr>
+    <tr><td class="no-text">alltid</td><td>always</td><td class="sounds">all-ti</td></tr>
+    <tr><td class="no-text">aldri</td><td>never</td><td class="sounds">al-dri</td></tr>
+    <tr><td class="no-text">også</td><td>also</td><td class="sounds">åsså</td></tr>
+    <tr><td class="no-text">bare</td><td>only / just</td><td class="sounds">ba-re</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Coffee at the office kitchen</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Vil du ha kaffe?</span>
+      <span class="en">Do you want some coffee?</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Nei takk, jeg liker ikke kaffe. Men jeg tar gjerne en te.</span>
+      <span class="en">No thanks, I don't like coffee. But I'd happily have a tea.</span></p>
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Te har vi også. Jobber du hjemme i morgen?</span>
+      <span class="en">We have tea too. Are you working from home tomorrow?</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Nei, i morgen er jeg her, fordi vi har møte klokka ni.</span>
+      <span class="en">No, tomorrow I'm here, because we have a meeting at nine.</span></p>
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Å ja, det stemmer. Jeg husker aldri møter.</span>
+      <span class="en">Oh yes, that's right. I never remember meetings.</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Jeg skriver alt i kalenderen, ellers glemmer jeg det.</span>
+      <span class="en">I write everything in the calendar, otherwise I forget it.</span></p>
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Smart. Da ses vi i morgen, da.</span>
+      <span class="en">Smart. See you tomorrow, then.</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Ja, vi ses!</span>
+      <span class="en">Yes, see you!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: <em>ikke</em> almost disappears</span>
+    <p>In writing, <span class="no-text">ikke</span> is a clear two-syllable word. In fast Oslo speech it collapses onto the verb in front of it and loses its first vowel entirely:</p>
+    <p><span class="no-text">Jeg vet ikke</span> → <span class="sounds">jæ vet'ke</span> · <span class="no-text">Jeg kan ikke</span> → <span class="sounds">jæ kan'ke</span> · <span class="no-text">Det er ikke</span> → <span class="sounds">de 'ke</span> · <span class="no-text">Jeg har ikke</span> → <span class="sounds">jæ har'ke</span></p>
+    <p>This is a major reason spoken Norwegian sounds "too fast": the whole negation is one unstressed click at the end of a verb. Train your ear to hear <strong>-ke</strong> glued to a verb, and a large amount of everyday speech opens up. Note too that <span class="no-text">og</span> is simply <span class="sounds">å</span> — the <em>g</em> is silent — and <span class="no-text">jeg</span> is <span class="sounds">jæ</span>.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Build in layers, out loud.</strong> Start with two words (<em>Jeg jobber</em>), then add one block at a time: <em>Jeg jobber i Oslo → Jeg jobber i Oslo på mandager → På mandager jobber jeg i Oslo.</em> Speaking a five-word sentence correctly beats stumbling through a fifteen-word one.</p>
+    <p><strong>The «ikke» reflex.</strong> Say the verb, then immediately say <em>ikke</em>. Drill ten pairs: <em>Jeg liker → Jeg liker ikke. Jeg har → Jeg har ikke. Hun kommer → Hun kommer ikke.</em> Never insert a helper word — there is no Norwegian "do".</p>
+    <p><strong>Steal whole sentences.</strong> When you hear a colleague say something useful, write it down verbatim and swap out one word. That is how adults get fluent fastest — pattern, not vocabulary lists.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Translate: "I live in Norway."
+      <details><summary>Answer</summary><span class="no-text">Jeg bor i Norge.</span></details></li>
+    <li>Make it negative: <span class="no-text">Jeg spiser fisk.</span>
+      <details><summary>Answer</summary><span class="no-text">Jeg spiser ikke fisk.</span> — <em>ikke</em> straight after the verb, no helper word.</details></li>
+    <li>Translate: "She doesn't speak English."
+      <details><summary>Answer</summary><span class="no-text">Hun snakker ikke engelsk.</span></details></li>
+    <li>Start the sentence with <em>I dag</em>: <span class="no-text">Jeg jobber hjemme.</span>
+      <details><summary>Answer</summary><span class="no-text">I dag jobber jeg hjemme.</span> — the verb stays second, so the subject moves after it.</details></li>
+    <li>Join with <em>men</em>: <span class="no-text">Jeg liker te.</span> + <span class="no-text">Jeg liker ikke kaffe.</span>
+      <details><summary>Answer</summary><span class="no-text">Jeg liker te, men jeg liker ikke kaffe.</span></details></li>
+    <li>Join with <em>fordi</em>: <span class="no-text">Jeg tar bussen.</span> + <span class="no-text">Bilen er på verksted.</span>
+      <details><summary>Answer</summary><span class="no-text">Jeg tar bussen fordi bilen er på verksted.</span> (I'm taking the bus because the car is at the garage.)</details></li>
+    <li>Spot the error: <em>«Jeg gjør ikke like fisk.»</em>
+      <details><summary>Answer</summary>There is no "do" in Norwegian negation: <span class="no-text">Jeg liker ikke fisk.</span></details></li>
+    <li>Spot the error: <em>«I morgen jeg skal jobbe.»</em>
+      <details><summary>Answer</summary>Only one element may stand before the verb: <span class="no-text">I morgen skal jeg jobbe.</span> Full explanation in <a href="../a2/lesson-01.html">Lesson 1</a>.</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="foundation-04.html">← Foundation 4: Numbers</a>
+    <a href="foundation-06.html">Next: Present tense &amp; core verbs →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

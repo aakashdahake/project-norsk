@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# JetBrains
+.idea/
+*.iml
+
+# Editors
+.vscode/
+*.swp

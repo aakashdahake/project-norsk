@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 14: Health &amp; at the doctor | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-13.html">← Lesson 13: Shopping &amp; food</a>
+    <a href="lesson-15.html">Next: Work &amp; office →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a2">A2</span>
+  <h1>Lesson 14: Health &amp; at the doctor</h1>
+  <p class="lesson-intro">Being sick in a second language is stressful — and the fastlege gives you fifteen minutes. This lesson covers the vocabulary and the fixed sentence patterns (<span class="no-text">vondt i…</span>, <span class="no-text">Jeg har hatt… i tre dager</span>) so you can describe symptoms clearly, plus the practical system words every resident needs: <span class="no-text">egenmelding</span>, <span class="no-text">sykemelding</span>, <span class="no-text">resept</span>.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <h3>Pain: «vondt i» + definite noun</h3>
+  <p>Norwegian doesn't say "my head hurts" — it says "I have pain <em>in the head</em>": <span class="no-text">Jeg har vondt i hodet.</span> Always <span class="no-text">vondt i</span> + the body part in its <strong>definite</strong> form (hode<strong>t</strong>, hals<strong>en</strong>, mage<strong>n</strong>), and no possessive:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg har vondt i hodet.</td><td>I have a headache.</td></tr>
+    <tr><td class="no-text">Jeg har vondt i halsen.</td><td>I have a sore throat.</td></tr>
+    <tr><td class="no-text">Hun har vondt i magen.</td><td>She has a stomach ache.</td></tr>
+    <tr><td class="no-text">Jeg har vondt i ryggen.</td><td>My back hurts.</td></tr>
+    <tr><td class="no-text">Gjør det vondt her?</td><td>Does it hurt here? (doctor's question)</td></tr>
+  </table></div>
+
+  <h3>Duration: «har hatt … i» + time</h3>
+  <p>For "I've had X <em>for</em> three days", use the present perfect <span class="no-text">har hatt</span> plus <span class="no-text">i</span> (not <em>for</em>!) + the duration. This is the single most useful pattern at the doctor's office:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg har hatt vondt i halsen i tre dager.</td><td>I've had a sore throat for three days.</td></tr>
+    <tr><td class="no-text">Jeg har hatt feber siden i går.</td><td>I've had a fever since yesterday.</td></tr>
+    <tr><td class="no-text">Jeg har vært forkjølet i en uke.</td><td>I've had a cold for a week.</td></tr>
+    <tr><td class="no-text">Hvor lenge har du hatt det sånn?</td><td>How long have you had it like this?</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <h3>Body parts</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">et hode (hodet)</td><td>a head (the head)</td><td class="sounds">et hode (ho-de)</td></tr>
+    <tr><td class="no-text">en hals (halsen)</td><td>a throat/neck</td><td class="sounds">en hals</td></tr>
+    <tr><td class="no-text">en mage (magen)</td><td>a stomach</td><td class="sounds">en ma-ge</td></tr>
+    <tr><td class="no-text">en rygg (ryggen)</td><td>a back</td><td class="sounds">en rygg</td></tr>
+    <tr><td class="no-text">en arm / et bein</td><td>an arm / a leg (also: a bone!)</td><td class="sounds">en arm / et bæin</td></tr>
+    <tr><td class="no-text">en hånd / en fot</td><td>a hand / a foot</td><td class="sounds">en hånn / en fot</td></tr>
+    <tr><td class="no-text">et øre / et øye</td><td>an ear / an eye</td><td class="sounds">et øre / et øye</td></tr>
+    <tr><td class="no-text">en tann (tenner)</td><td>a tooth (teeth)</td><td class="sounds">en tann (tenner)</td></tr>
+    <tr><td class="no-text">et kne / en skulder</td><td>a knee / a shoulder</td><td class="sounds">et kne / en skuller</td></tr>
+    <tr><td class="no-text">huden / hjertet</td><td>the skin / the heart</td><td class="sounds">hu-en / jær-te</td></tr>
+  </table></div>
+
+  <h3>Symptoms &amp; the system</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">Jeg har vondt i hodet.</td><td>I have a headache.</td><td class="sounds">jæ har vont i ho-de</td></tr>
+    <tr><td class="no-text">feber</td><td>fever</td><td class="sounds">fe-ber</td></tr>
+    <tr><td class="no-text">Jeg er forkjølet.</td><td>I have a cold.</td><td class="sounds">jæ er førkjøla</td></tr>
+    <tr><td class="no-text">Jeg er kvalm.</td><td>I feel nauseous.</td><td class="sounds">jæ er kvalm</td></tr>
+    <tr><td class="no-text">Jeg er svimmel.</td><td>I feel dizzy.</td><td class="sounds">jæ er svimmel</td></tr>
+    <tr><td class="no-text">Jeg hoster og nyser.</td><td>I'm coughing and sneezing.</td><td class="sounds">jæ hoster å nyser</td></tr>
+    <tr><td class="no-text">Jeg føler meg dårlig.</td><td>I feel unwell.</td><td class="sounds">jæ føler mæ dårli</td></tr>
+    <tr><td class="no-text">en fastlege</td><td>a GP (your assigned regular doctor)</td><td class="sounds">en fastle-ge</td></tr>
+    <tr><td class="no-text">å bestille time</td><td>to book an appointment</td><td class="sounds">å bestille ti-me</td></tr>
+    <tr><td class="no-text">Jeg vil gjerne bestille time.</td><td>I'd like to book an appointment.</td><td class="sounds">jæ vil jærne bestille ti-me</td></tr>
+    <tr><td class="no-text">et legekontor</td><td>a doctor's office</td><td class="sounds">et le-ge-kontor</td></tr>
+    <tr><td class="no-text">et apotek</td><td>a pharmacy</td><td class="sounds">et apotek</td></tr>
+    <tr><td class="no-text">en resept</td><td>a prescription</td><td class="sounds">en resept</td></tr>
+    <tr><td class="no-text">reseptfritt</td><td>over the counter (no prescription needed)</td><td class="sounds">reseptfritt</td></tr>
+    <tr><td class="no-text">en sykemelding</td><td>a sick note from the doctor</td><td class="sounds">en sykemelling</td></tr>
+    <tr><td class="no-text">en egenmelding</td><td>self-certified sick leave</td><td class="sounds">en e-genmelling</td></tr>
+    <tr><td class="no-text">God bedring!</td><td>Get well soon!</td><td class="sounds">go bedring!</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: At the fastlege</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Legen:</span>
+      <span class="no">Hei, kom inn. Hva kan jeg hjelpe deg med i dag?</span>
+      <span class="en">Hi, come in. What can I help you with today?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Jo, jeg har hatt vondt i halsen i fire dager nå. Og jeg føler meg helt utafor.</span>
+      <span class="en">Well, I've had a sore throat for four days now. And I feel completely off.</span></p>
+    <p class="line"><span class="speaker">Legen:</span>
+      <span class="no">Har du hatt feber?</span>
+      <span class="en">Have you had a fever?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, litt. Trettiåtte og en halv i går kveld.</span>
+      <span class="en">Yes, a bit. Thirty-eight point five last night.</span></p>
+    <p class="line"><span class="speaker">Legen:</span>
+      <span class="no">Ok. La meg ta en titt på halsen din. … Ja, det ser rødt ut, altså. Gjør det vondt når du svelger?</span>
+      <span class="en">Okay. Let me take a look at your throat. … Yes, it does look red. Does it hurt when you swallow?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, spesielt om morgenen.</span>
+      <span class="en">Yes, especially in the morning.</span></p>
+    <p class="line"><span class="speaker">Legen:</span>
+      <span class="no">Dette er nok et virus, så antibiotika hjelper ikke. Ta paracet mot smertene, og drikk mye.</span>
+      <span class="en">This is probably a virus, so antibiotics won't help. Take paracetamol for the pain, and drink plenty.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Greit. Trenger jeg sykemelding, eller?</span>
+      <span class="en">Okay. Do I need a sick note, or...?</span></p>
+    <p class="line"><span class="speaker">Legen:</span>
+      <span class="no">Du kan bruke egenmelding først, jo. Blir du ikke bedre til fredag, ringer du oss igjen.</span>
+      <span class="en">You can use self-certification first, you know. If you're not better by Friday, call us again.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Det gjør jeg. Takk skal du ha!</span>
+      <span class="en">I'll do that. Thank you!</span></p>
+    <p class="line"><span class="speaker">Legen:</span>
+      <span class="no">Bare hyggelig. God bedring!</span>
+      <span class="en">You're welcome. Get well soon!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: silent d's everywhere</span>
+    <p>Health vocabulary is full of silent letters. The <strong>d</strong> disappears after l and n and at the end of many words: <span class="no-text">vondt</span> → <span class="sounds">vont</span>, <span class="no-text">hodet</span> → <span class="sounds">ho-de</span> (silent t too!), <span class="no-text">hånd</span> → <span class="sounds">hånn</span>, <span class="no-text">skulder</span> → <span class="sounds">skuller</span>, and crucially <span class="no-text">-melding</span> → <span class="sounds">-melling</span>. So <em>sykemelding</em> in real speech is <span class="sounds">sykemelling</span> — if you're listening for the d, you'll miss the word.</p>
+    <p>Also: almost everyone says <span class="sounds">førkjøla</span> rather than the written <span class="no-text">forkjølet</span> — colloquial Oslo speech turns many <em>-et</em> adjective endings into <span class="sounds">-a</span>. And <span class="no-text">utafor</span> ("off / out of sorts") is the spoken form of <em>utenfor</em> used figuratively: <span class="sounds">jæ føler mæ helt utafor</span>.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Living in Norway: egenmelding vs. sykemelding</span>
+    <p><strong>Egenmelding</strong> = you simply tell your employer you're sick, no doctor involved. Standard rules give you 3 consecutive days per illness (up to 4 times a year; IA-bedrifter often allow 8 days). You must have worked there at least two months.</p>
+    <p><strong>Sykemelding</strong> = the doctor certifies you unfit for work, needed for longer absences. It can be graded (<span class="no-text">50 % sykemeldt</span> = working half-time). Full pay from day one is normal — but don't skip the process: employers care about the paperwork, not about proving you're "really" sick.</p>
+    <p><strong>Practical notes:</strong> book fastlege appointments online via <em>Helsenorge</em>; the receptionist will ask <span class="no-text">Hva gjelder det?</span> ("What is it regarding?") — a one-line answer is fine. For evenings/weekends there's <span class="no-text">legevakta</span> (urgent care, call 116117). Pharmacies (<span class="no-text">apotek</span>) are strict: even ibuprofen in larger packs needs a resept.</p>
+  </div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ Duration takes «i», not «for» — and mind «bein»</span>
+    <p>English "for three days" pulls you toward ❌ <span class="no-text">«Jeg har hatt vondt i magen for tre dager»</span> — wrong. Duration is <span class="no-text">i</span>: ✅ <span class="no-text">«…i tre dager»</span>. Use <span class="no-text">for … siden</span> only for "ago": <span class="no-text">Det begynte for tre dager siden</span> ("It started three days ago"). Bonus trap: <span class="no-text">et bein</span> means both "a leg" and "a bone" — <span class="no-text">Jeg har brukket beinet</span> usually means "I broke my leg", context decides.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Say that you have a headache and have had it since yesterday.
+      <details><summary>Answer</summary><span class="no-text">Jeg har vondt i hodet. Jeg har hatt det siden i går.</span></details></li>
+    <li>Translate: "I've had a sore throat for five days."
+      <details><summary>Answer</summary><span class="no-text">Jeg har hatt vondt i halsen i fem dager.</span> (Duration = <span class="no-text">i</span>, never <em>for</em>.)</details></li>
+    <li>Call the doctor's office and ask to book an appointment; explain you feel dizzy and nauseous.
+      <details><summary>Answer</summary><span class="no-text">Hei, jeg vil gjerne bestille time. Jeg er svimmel og kvalm.</span></details></li>
+    <li>The doctor asks: «Hvor lenge har du hatt det sånn?» What are they asking, and how do you answer "about a week"?
+      <details><summary>Answer</summary>They're asking how long you've had it like this. Answer: <span class="no-text">I omtrent en uke.</span> / <span class="no-text">I ei uke, cirka.</span></details></li>
+    <li>Spot the error: «Jeg har vondt i min mage.»
+      <details><summary>Answer</summary>No possessive — use <span class="no-text">vondt i</span> + definite noun: <span class="no-text">Jeg har vondt i magen.</span></details></li>
+    <li>You've been sick for two days and it's a mild cold. Do you need a sykemelding to stay home?
+      <details><summary>Answer</summary>No — use <span class="no-text">egenmelding</span> (self-certification, normally up to 3 consecutive days). A <span class="no-text">sykemelding</span> from the doctor is for longer absences.</details></li>
+    <li>Decode the fast speech: <span class="sounds">«jæ har vont i hue, altså»</span> (hue = colloquial for hodet)
+      <details><summary>Answer</summary><span class="no-text">Jeg har vondt i hodet, altså.</span> — "I've got a headache, honestly." (<em>hue</em> is very common spoken Oslo for <em>hodet</em>.)</details></li>
+    <li>Wish a sick colleague a quick recovery.
+      <details><summary>Answer</summary><span class="no-text">God bedring!</span></details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-13.html">← Lesson 13: Shopping &amp; food</a>
+    <a href="lesson-15.html">Next: Work &amp; office →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 22: Passive voice | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-21.html">← Lesson 21: Perfect vs preterite</a>
+    <a href="lesson-23.html">Next: Relative clauses →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b1">B1</span>
+  <h1>Lesson 22: Passive voice</h1>
+  <p class="lesson-intro">Norwegian has <strong>two passives</strong> — the <em>-s</em> passive for rules and routines, and the <em>bli</em> passive for events. But here's the spoken-language secret: Norwegians often skip the passive entirely and say <span class="no-text">du</span> or <span class="no-text">man</span> instead. And some verbs that <em>look</em> passive (<span class="no-text">Vi ses!</span>) aren't passive at all.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>The <strong>-s passive</strong> (verb + <em>-s</em>: <span class="no-text">åpnes, selges, kreves</span>) is used for <strong>rules, instructions, routines and general statements</strong> — signs, recipes, regulations. It lives mostly in the present tense and after modal verbs. The <strong>bli passive</strong> (<span class="no-text">bli</span> + past participle) describes <strong>specific events</strong> — something that happened to someone — and works in every tense. In conversation, <em>bli</em> is the workhorse; <em>-s</em> is what you read on doors and in manuals.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>Which passive &amp; why</th></tr>
+    <tr><td class="no-text">Døra åpnes kl. 8.</td><td>The door is opened (opens) at 8.</td><td><em>-s</em>: routine / rule</td></tr>
+    <tr><td class="no-text">Billetter kan kjøpes på nettet.</td><td>Tickets can be bought online.</td><td><em>-s</em>: after a modal verb</td></tr>
+    <tr><td class="no-text">Det snakkes norsk her.</td><td>Norwegian is spoken here.</td><td><em>-s</em>: general statement</td></tr>
+    <tr><td class="no-text">Han ble stoppet av politiet.</td><td>He was stopped by the police.</td><td><em>bli</em>: one specific event</td></tr>
+    <tr><td class="no-text">Huset ble bygget i 1952.</td><td>The house was built in 1952.</td><td><em>bli</em>: past event</td></tr>
+    <tr><td class="no-text">Jeg blir ofte spurt om det.</td><td>I'm often asked about that.</td><td><em>bli</em>: happens to a person</td></tr>
+  </table></div>
+
+  <h3>What Norwegians actually say: man / en / du</h3>
+  <p>In speech, Norwegians love replacing the passive with a generic subject — most of all <strong>generic <span class="no-text">du</span></strong>, which doesn't mean <em>you personally</em>. This is a huge listening cue: when someone says <span class="no-text">du</span> in the middle of an explanation, they usually mean "one / people in general".</p>
+  <div class="table-wrap"><table>
+    <tr><th>Written / formal</th><th>Spoken alternative</th><th>English</th></tr>
+    <tr><td class="no-text">Det må betales bompenger her.</td><td class="no-text">Du må betale bompenger her.</td><td>You have to pay road tolls here.</td></tr>
+    <tr><td class="no-text">Man må vise legitimasjon.</td><td class="no-text">Du må vise legitimasjon.</td><td>You have to show ID.</td></tr>
+    <tr><td class="no-text">Det kan ikke gjøres noe med det.</td><td class="no-text">Du kan ikke gjøre noe med det.</td><td>Nothing can be done about it.</td></tr>
+    <tr><td class="no-text">Her snakkes det mye dialekt.</td><td class="no-text">Her snakker folk mye dialekt.</td><td>People speak a lot of dialect here.</td></tr>
+  </table></div>
+
+  <h3>-s verbs that are NOT passive</h3>
+  <p>A small group of everyday verbs always end in <em>-s</em> without any passive meaning. Some are <strong>reciprocal</strong> ("each other"), some are just fixed. <span class="no-text">Vi ses!</span> is one of them — literally "we see each other", really just "see you!".</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Det finnes ikke bedre kaffe.</td><td>There is no better coffee. (finnes = exist)</td></tr>
+    <tr><td class="no-text">Jeg synes det er dyrt.</td><td>I think it's expensive. (synes = think, find)</td></tr>
+    <tr><td class="no-text">Jeg trives i Norge.</td><td>I'm happy / I like it in Norway. (trives = thrive, enjoy being somewhere)</td></tr>
+    <tr><td class="no-text">Vi møtes klokka sju.</td><td>We'll meet (each other) at seven. (reciprocal)</td></tr>
+    <tr><td class="no-text">Vi ses i morgen!</td><td>See you tomorrow! (ses/sees = see each other)</td></tr>
+    <tr><td class="no-text">Det trengs mer tid.</td><td>More time is needed. (trengs = be needed)</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Using the <em>-s</em> passive for a single past event: <em>«Sykkelen min stjaltes i går»</em> ❌ sounds like a 19th-century novel. One specific thing happened → use <em>bli</em>: <span class="no-text">«Sykkelen min ble stjålet i går»</span> ✅. And the reverse trap: <span class="no-text">Jeg synes</span> is <strong>not</strong> "I am seen" — it's the everyday verb for "I think / in my opinion". Mixing up <span class="no-text">synes</span> (opinion) and <span class="no-text">tror</span> (belief about facts) is a separate classic; mixing <span class="no-text">synes</span> up with the passive is even worse.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">man / en</td><td>one, people in general</td><td class="sounds">mann / en</td></tr>
+    <tr><td class="no-text">Det finnes …</td><td>there is / there are (exists)</td><td class="sounds">de fins / de finnes</td></tr>
+    <tr><td class="no-text">Jeg synes at …</td><td>I think that … (opinion)</td><td class="sounds">jæ syns at</td></tr>
+    <tr><td class="no-text">Jeg trives her.</td><td>I like it here.</td><td class="sounds">jæ trives her</td></tr>
+    <tr><td class="no-text">Vi møtes der.</td><td>We'll meet there.</td><td class="sounds">vi møtes dær</td></tr>
+    <tr><td class="no-text">Vi ses!</td><td>See you!</td><td class="sounds">vi sees!</td></tr>
+    <tr><td class="no-text">Det trengs.</td><td>It's needed. / That's necessary.</td><td class="sounds">de trengs</td></tr>
+    <tr><td class="no-text">bli stoppet</td><td>to be stopped</td><td class="sounds">bli stoppa</td></tr>
+    <tr><td class="no-text">Det går ikke an.</td><td>That's not possible / not okay.</td><td class="sounds">de går 'ke an</td></tr>
+    <tr><td class="no-text">Maten serveres klokka seks.</td><td>Dinner is served at six.</td><td class="sounds">maten særveres klåkka seks</td></tr>
+    <tr><td class="no-text">Det sies at …</td><td>It is said that … / They say …</td><td class="sounds">de sies at</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: The stolen bike</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Sykkelen min ble stjålet i natt, altså.</span>
+      <span class="en">My bike was stolen last night, you know.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Nei, så kjipt! Hvor sto den, da?</span>
+      <span class="en">Oh no, that sucks! Where was it parked, then?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Utenfor jobben. Og den var jo låst!</span>
+      <span class="en">Outside work. And it was locked, mind you!</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Det stjeles mange sykler der, dessverre. Man må nesten ha den inne.</span>
+      <span class="en">A lot of bikes get stolen there, unfortunately. You almost have to keep it inside.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, du må visst det. Tror du politiet gjør noe?</span>
+      <span class="en">Yeah, apparently you do. Do you think the police will do anything?</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Ærlig talt? Det gjøres vel ikke så mye med sånne saker.</span>
+      <span class="en">Honestly? Not much gets done about cases like that, I suppose.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Nei, det trengs vel bevis og alt mulig.</span>
+      <span class="en">No, I guess you need evidence and all that.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Kjøp deg en billig en, da vel. Det finnes mange brukte på Finn.</span>
+      <span class="en">Just buy a cheap one, then. There are lots of used ones on Finn.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">God idé. Takk for trøsten! Vi ses på fredag?</span>
+      <span class="en">Good idea. Thanks for the sympathy! See you Friday?</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Vi ses!</span>
+      <span class="en">See you!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: the passive you actually hear</span>
+    <p>In everyday Oslo speech, past participles ending in <em>-et</em> usually come out as <strong>-a</strong>: <span class="no-text">ble stoppet</span> → <span class="sounds">ble stoppa</span>, <span class="no-text">ble kastet</span> → <span class="sounds">ble kasta</span>. So the bli-passive you hear is <span class="sounds">"han ble stoppa a politie"</span> — note <span class="no-text">av</span> shrinking to <span class="sounds">a</span> as well.</p>
+    <p>Second cue: <strong>generic du</strong>. When a Norwegian explains how something works — <span class="sounds">"du må'kke betale for barna"</span> — they are not talking about <em>you</em>. Translate it in your head as "one/people", and half of the "why are they suddenly addressing me?" confusion disappears. Also: <span class="no-text">Det finnes</span> is very often clipped to <span class="sounds">de fins</span>.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Speaking rule of thumb:</strong> when in doubt, use <em>bli</em> + participle or just generic <span class="no-text">du</span>. Save the <em>-s</em> passive for the present tense and after modals (<span class="no-text">kan kjøpes, må leveres</span>) — that's where natives use it too.</p>
+    <p><strong>Listening hook:</strong> a verb ending in <em>-es/-s</em> in the present usually signals a <em>rule or routine</em> ("this is how things are done here"), while <span class="no-text">ble + participle</span> signals a <em>story about an event</em>. Hearing <span class="sounds">"ble"</span> early tells you a narrative is coming.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Choose, rewrite or translate, then check your answer.</p>
+  <ol class="practice">
+    <li>Choose the right form: «Butikken (åpnes / ble åpnet) hver dag klokka ni.»
+      <details><summary>Answer</summary><span class="no-text">åpnes</span> — a routine, so the -s passive fits.</details></li>
+    <li>Choose the right form: «Butikken (åpnes / ble åpnet) av ordføreren i fjor.»
+      <details><summary>Answer</summary><span class="no-text">ble åpnet</span> — one specific past event → bli-passive.</details></li>
+    <li>Make it sound spoken: «Man må vise legitimasjon i døra.»
+      <details><summary>Answer</summary><span class="no-text">Du må vise legitimasjon i døra.</span> Generic <em>du</em> is the everyday choice.</details></li>
+    <li>Translate: "He was stopped by the police on the way home."
+      <details><summary>Answer</summary><span class="no-text">Han ble stoppet av politiet på vei hjem.</span></details></li>
+    <li>Passive or not? «Vi trives veldig godt i Trondheim.»
+      <details><summary>Answer</summary>Not passive. <span class="no-text">trives</span> is an ordinary -s verb meaning "to be happy / like it somewhere": "We really like it in Trondheim."</details></li>
+    <li>Translate: "Tickets can be bought online."
+      <details><summary>Answer</summary><span class="no-text">Billetter kan kjøpes på nettet.</span> (-s passive after the modal <em>kan</em>.)</details></li>
+    <li>Spot the error: «Sykkelen min stjaltes i går.»
+      <details><summary>Answer</summary>The -s passive doesn't work for a single past event: <span class="no-text">Sykkelen min ble stjålet i går.</span></details></li>
+    <li>What does <span class="no-text">«Vi ses!»</span> mean literally, and what does it really mean?
+      <details><summary>Answer</summary>Literally "we see each other" (reciprocal -s verb, not passive) — in practice just "See you!"</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-21.html">← Lesson 21: Perfect vs preterite</a>
+    <a href="lesson-23.html">Next: Relative clauses →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

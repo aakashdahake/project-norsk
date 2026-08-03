@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashcards | Project Norsk</title>
+<link rel="stylesheet" href="style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="reference/spoken-norwegian.html">🎧 Listening cheat-sheet</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+
+<main>
+
+  <p id="loading" class="lesson-intro">Loading cards…</p>
+
+  <!-- Deck picker -->
+  <div id="picker-view" hidden>
+    <header>
+      <span class="badge badge-ref">Practice</span>
+      <h1>Flashcards</h1>
+      <p class="lesson-intro">Every word and phrase the course teaches, scheduled so you see it again just before you'd forget it. Nothing to set up — the cards are the same vocabulary as the lessons, and your progress stays in this browser.</p>
+    </header>
+
+    <h2>How do you want to be tested?</h2>
+    <div id="options" class="mode-row"></div>
+
+    <h2>Pick a deck</h2>
+    <div id="picker"></div>
+  </div>
+
+  <!-- Study session -->
+  <div id="study-view" hidden>
+    <div class="fc-bar">
+      <button id="quit" class="btn fc-quit" type="button">← Decks</button>
+      <span id="fc-progress" class="fc-progress"></span>
+    </div>
+    <div id="stage"></div>
+  </div>
+
+</main>
+
+<script src="audio.js?v=4baa76d7"></script>
+<script src="flashcards.js?v=d31cc8c9"></script>
+</body>
+</html>

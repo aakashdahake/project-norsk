@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 25: Comparatives &amp; superlatives | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-24.html">← Lesson 24: Conjunctions &amp; linking words</a>
+    <a href="lesson-26.html">Next: Phrasal verbs 1 →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b1">B1</span>
+  <h1>Lesson 25: Comparatives &amp; superlatives</h1>
+  <p class="lesson-intro">Comparing things is bread-and-butter conversation: <em>bigger than, as good as, the best</em>. Norwegian's regular pattern is friendly (<span class="no-text">-ere / -est</span>), the irregulars are the same suspects as in English (<span class="no-text">god–bedre–best</span>) — and the sentence you should tattoo on your brain is <span class="no-text">Jo mer jeg hører, desto mer forstår jeg</span>.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>Regular adjectives add <strong>-ere</strong> (comparative) and <strong>-est</strong> (superlative). Adjectives ending in <em>-el/-er/-en</em> squeeze out an <em>e</em> first (<span class="no-text">enkel → enklere</span>). Long adjectives, adjectives in <strong>-sk</strong>, and participles used as adjectives take <strong>mer / mest</strong> instead — just like English "more / most".</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Adjective</th><th>Comparative</th><th>Superlative</th><th>English</th></tr>
+    <tr><td class="no-text">fin</td><td class="no-text">finere</td><td class="no-text">finest</td><td>nice – nicer – nicest</td></tr>
+    <tr><td class="no-text">kald</td><td class="no-text">kaldere</td><td class="no-text">kaldest</td><td>cold – colder – coldest</td></tr>
+    <tr><td class="no-text">billig</td><td class="no-text">billigere</td><td class="no-text">billigst</td><td>cheap – cheaper – cheapest</td></tr>
+    <tr><td class="no-text">enkel</td><td class="no-text">enklere</td><td class="no-text">enklest</td><td>simple – simpler – simplest</td></tr>
+    <tr><td class="no-text">spennende</td><td class="no-text">mer spennende</td><td class="no-text">mest spennende</td><td>exciting – more – most exciting</td></tr>
+    <tr><td class="no-text">praktisk</td><td class="no-text">mer praktisk</td><td class="no-text">mest praktisk</td><td>practical (-sk → mer/mest)</td></tr>
+    <tr><td class="no-text">kjent</td><td class="no-text">mer kjent</td><td class="no-text">mest kjent</td><td>well-known (participle → mer/mest)</td></tr>
+  </table></div>
+
+  <h3>The irregulars — learn them cold</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Base</th><th>Comparative</th><th>Superlative</th><th>English</th></tr>
+    <tr><td class="no-text">god</td><td class="no-text">bedre</td><td class="no-text">best</td><td>good – better – best</td></tr>
+    <tr><td class="no-text">liten</td><td class="no-text">mindre</td><td class="no-text">minst</td><td>small – smaller – smallest</td></tr>
+    <tr><td class="no-text">mange</td><td class="no-text">flere</td><td class="no-text">flest</td><td>many – more – most (countable)</td></tr>
+    <tr><td class="no-text">mye</td><td class="no-text">mer</td><td class="no-text">mest</td><td>much – more – most (uncountable)</td></tr>
+    <tr><td class="no-text">gammel</td><td class="no-text">eldre</td><td class="no-text">eldst</td><td>old – older – oldest</td></tr>
+    <tr><td class="no-text">ung</td><td class="no-text">yngre</td><td class="no-text">yngst</td><td>young – younger – youngest</td></tr>
+    <tr><td class="no-text">stor</td><td class="no-text">større</td><td class="no-text">størst</td><td>big – bigger – biggest</td></tr>
+    <tr><td class="no-text">lang</td><td class="no-text">lengre</td><td class="no-text">lengst</td><td>long – longer – longest</td></tr>
+  </table></div>
+
+  <h3>enn vs som</h3>
+  <p>Unequal comparison takes <span class="no-text">enn</span> ("than"); equal comparison takes <span class="no-text">like … som</span> ("as … as").</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Oslo er større enn Bergen.</td><td>Oslo is bigger than Bergen.</td></tr>
+    <tr><td class="no-text">Han er like gammel som meg.</td><td>He is as old as me.</td></tr>
+    <tr><td class="no-text">Leia er ikke like dyr som før.</td><td>The rent isn't as expensive as before.</td></tr>
+    <tr><td class="no-text">Norsk er vanskeligere enn jeg trodde.</td><td>Norwegian is harder than I thought.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Two traps. First, the double comparative: <em>«mer bedre»</em> ❌, <em>«mer større»</em> ❌ — it's just <span class="no-text">bedre</span>, <span class="no-text">større</span>. Second, using <em>som</em> after a comparative because English "as" sneaks in: <em>«større som meg»</em> ❌ → <span class="no-text">«større enn meg»</span> ✅. Rule of thumb: comparative (-ere/mer) pairs with <span class="no-text">enn</span>; <span class="no-text">like</span> pairs with <span class="no-text">som</span>.</p>
+  </div>
+
+  <h3>Jo … desto/jo … — "the more, the more"</h3>
+  <p>This elegant pattern is perfect for you: <span class="no-text">Jo mer jeg hører, desto mer forstår jeg</span> — "The more I listen, the more I understand." Both halves start with a comparative; the second half takes <span class="no-text">desto</span> or a repeated <span class="no-text">jo</span>, followed by inversion. Short version for everyday life: <span class="no-text">Jo før, jo bedre</span> — "the sooner, the better."</p>
+
+  <h3>Superlatives as intensifiers (preview)</h3>
+  <p>Spoken Norwegian rarely says "veldig fin" when it can glue on an intensifier instead: <span class="no-text">kjempefin</span> (really nice), <span class="no-text">kjempegod</span>, <span class="no-text">superbra</span>, and among younger speakers <span class="no-text">sykt bra</span> ("insanely good"), <span class="no-text">dritkult</span> ("damn cool"). These "absolute superlatives" carry more feeling than any -est form — full lesson on intensifiers later.</p>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">bedre og bedre</td><td>better and better</td><td class="sounds">bedre å bedre</td></tr>
+    <tr><td class="no-text">Jo før, jo bedre.</td><td>The sooner, the better.</td><td class="sounds">jo før, jo bedre</td></tr>
+    <tr><td class="no-text">de fleste</td><td>most people / most of them</td><td class="sounds">di fleste</td></tr>
+    <tr><td class="no-text">stort sett</td><td>mostly, by and large</td><td class="sounds">stosjt sett (rt → "sh")</td></tr>
+    <tr><td class="no-text">større enn</td><td>bigger than</td><td class="sounds">større enn (enn = unstressed "en")</td></tr>
+    <tr><td class="no-text">like stor som</td><td>as big as</td><td class="sounds">like stor såm</td></tr>
+    <tr><td class="no-text">eldst i familien</td><td>oldest in the family</td><td class="sounds">elst i familien</td></tr>
+    <tr><td class="no-text">mer eller mindre</td><td>more or less</td><td class="sounds">mer eller mindre</td></tr>
+    <tr><td class="no-text">kjempefint</td><td>really great</td><td class="sounds">sjempefint</td></tr>
+    <tr><td class="no-text">sykt bra</td><td>insanely good (youth slang)</td><td class="sounds">sykt bra</td></tr>
+    <tr><td class="no-text">Det var det beste jeg har smakt!</td><td>That's the best thing I've ever tasted!</td><td class="sounds">de va de beste jæ har smakt!</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Progress report</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Hvordan går det med norsken, egentlig?</span>
+      <span class="en">How's the Norwegian going, actually?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Bedre og bedre, faktisk. Jo mer jeg hører på podkast, desto mer skjønner jeg.</span>
+      <span class="en">Better and better, actually. The more I listen to podcasts, the more I understand.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Så bra! Du er jo mye flinkere enn du tror.</span>
+      <span class="en">That's great! You're much better than you think, you know.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Takk! Men folk snakker fortere enn podkastene, da.</span>
+      <span class="en">Thanks! But people talk faster than the podcasts, though.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Ja, de fleste snakker altfor fort. Jeg er vel blant de verste, jeg.</span>
+      <span class="en">Yes, most people talk far too fast. I'm probably among the worst, me.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Nei da, du er en av de letteste å forstå, altså.</span>
+      <span class="en">Not at all — you're one of the easiest to understand, honestly.</span></p>
+    <p class="line"><span class="speaker">Nora:</span>
+      <span class="no">Det var det hyggeligste jeg har hørt i dag! Skal vi ta en kaffe?</span>
+      <span class="en">That's the nicest thing I've heard today! Shall we grab a coffee?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja takk. Jo sterkere, jo bedre!</span>
+      <span class="en">Yes please. The stronger, the better!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: hearing comparisons at full speed</span>
+    <p>Three things melt in fast speech. <strong>1)</strong> <span class="no-text">enn</span> is unstressed and sounds exactly like <span class="sounds">en</span> — so <span class="sounds">"større en mæ"</span> is <em>større enn meg</em>, not "bigger a me". The comparative <em>-ere</em> right before it is your clue. <strong>2)</strong> Consonant clusters simplify: <span class="no-text">eldst</span> → <span class="sounds">elst</span>, <span class="no-text">tryggest</span> keeps its shape but final <em>-t</em> often weakens. <strong>3)</strong> <span class="no-text">de fleste</span> is said <span class="sounds">di fleste</span> — the word <em>de</em> is pronounced "di" as a pronoun/article.</p>
+    <p>Bonus: <span class="no-text">kjempe-</span> is officially <span class="sounds">çempe</span>, but many younger Oslo speakers merge kj- into sj-, so you'll hear <span class="sounds">sjempefint</span>. Don't let that make you doubt the word — it's the same <em>kjempefint</em>.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Make «jo … desto» your motto:</strong> memorise <span class="no-text">Jo mer jeg hører, desto mer forstår jeg</span> as one chunk and say it whenever anyone asks about your Norwegian. It's grammatically show-offy, 100% true for you, and drills comparative + inversion in one go.</p>
+    <p><strong>Pairs drill:</strong> the irregulars come in natural pairs — <span class="no-text">flere/mer</span> (countable/uncountable), <span class="no-text">eldre/yngre</span>, <span class="no-text">større/mindre</span>, <span class="no-text">lengre/kortere</span>. Practise them as opposites: <em>Oslo er større enn Bergen, men Bergen er koseligere.</em></p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Give the forms, fill in or translate, then check your answer.</p>
+  <ol class="practice">
+    <li>Give comparative and superlative: <span class="no-text">billig</span>
+      <details><summary>Answer</summary><span class="no-text">billigere – billigst</span></details></li>
+    <li>Give comparative and superlative: <span class="no-text">spennende</span>
+      <details><summary>Answer</summary><span class="no-text">mer spennende – mest spennende</span> (long adjective → mer/mest)</details></li>
+    <li>Fill in enn or som: «Norge er dyrere ___ Sverige.» / «Han er like høy ___ meg.»
+      <details><summary>Answer</summary><span class="no-text">enn</span> (after a comparative) / <span class="no-text">som</span> (after like).</details></li>
+    <li>Translate: "The more I listen, the more I understand."
+      <details><summary>Answer</summary><span class="no-text">Jo mer jeg hører, desto mer forstår jeg.</span> (Also fine: <span class="no-text">… jo mer forstår jeg.</span>)</details></li>
+    <li>Give comparative and superlative: <span class="no-text">liten</span> and <span class="no-text">mange</span>
+      <details><summary>Answer</summary><span class="no-text">liten – mindre – minst</span>; <span class="no-text">mange – flere – flest</span></details></li>
+    <li>Spot the error: «Denne boka er mer bedre enn den forrige.»
+      <details><summary>Answer</summary>Double comparative — just <span class="no-text">bedre</span>: «Denne boka er bedre enn den forrige.»</details></li>
+    <li>Translate: "She is the oldest in the family."
+      <details><summary>Answer</summary><span class="no-text">Hun er eldst i familien.</span> / <span class="no-text">Hun er den eldste i familien.</span></details></li>
+    <li>What does <span class="sounds">"de va sykt bra, asså"</span> mean, written out in standard Bokmål?
+      <details><summary>Answer</summary><span class="no-text">Det var sykt bra, altså.</span> — "That was insanely good, seriously." (sykt = slang intensifier)</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-24.html">← Lesson 24: Conjunctions &amp; linking words</a>
+    <a href="lesson-26.html">Next: Phrasal verbs 1 →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spoken Norwegian cheat-sheet | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="pronunciation.html">🔊 Pronunciation guide</a>
+    <a href="dialects.html">🗺️ Dialect crash course</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-ref">REF</span>
+  <h1>Spoken Norwegian cheat-sheet: why you can't catch what they say</h1>
+  <p class="lesson-intro">You read Norwegian fine. Then someone says <span class="sounds">«jæ har'ke peiling ass»</span> and it might as well be Finnish. This page maps written Bokmål onto what Urban East Norwegian speakers <em>actually say</em> — the reductions, contractions and filler words that textbooks skip. This is the single most important page of the course.</p>
+</header>
+
+<section>
+  <h2>The core insight</h2>
+  <p>Spoken Norwegian is not "sloppy" written Norwegian — it is a stable, rule-governed system that <em>every</em> native speaker uses, in every register short of a news broadcast. The reductions below are not slang and not lazy; a Norwegian professor uses them in a lecture. Once you know the (small) set of rules, the fog lifts, because the same twenty reductions account for most of what you're missing.</p>
+</section>
+
+<section>
+  <h2>Pronoun reductions</h2>
+  <p>The pronouns are the most frequent words in the language, so they get squeezed hardest. Standard Urban East (Oslo) forms first; the dialect forms are on the <a href="dialects.html">dialects page</a>.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Written</th><th>Everyday spoken (Oslo)</th><th>Example sentence</th><th>🔊 Respelling</th><th>English</th></tr>
+    <tr><td class="no-text">jeg</td><td class="sounds">jæi / jæ</td><td class="no-text">Jeg kommer snart.</td><td class="sounds">jæ kommer snart</td><td>I'm coming soon.</td></tr>
+    <tr><td class="no-text">deg</td><td class="sounds">dæi / dæ</td><td class="no-text">Jeg så deg i går.</td><td class="sounds">jæ så dæ i går</td><td>I saw you yesterday.</td></tr>
+    <tr><td class="no-text">meg</td><td class="sounds">mæi / mæ</td><td class="no-text">Vent på meg!</td><td class="sounds">vent på mæi</td><td>Wait for me!</td></tr>
+    <tr><td class="no-text">det</td><td class="sounds">de</td><td class="no-text">Det vet jeg ikke.</td><td class="sounds">de vet jæ ikke</td><td>I don't know that.</td></tr>
+    <tr><td class="no-text">hva</td><td class="sounds">va</td><td class="no-text">Hva sa du?</td><td class="sounds">va sa du?</td><td>What did you say?</td></tr>
+    <tr><td class="no-text">hun</td><td class="sounds">hu</td><td class="no-text">Hun er ikke hjemme.</td><td class="sounds">hu er'ke jemme</td><td>She's not home.</td></tr>
+    <tr><td class="no-text">dere</td><td class="sounds">dere (unstressed: dre)</td><td class="no-text">Skal dere ut?</td><td class="sounds">ska dere ut?</td><td>Are you (pl.) going out?</td></tr>
+  </table></div>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 About æ / dæ / mæ on their own</span>
+    <p>In Oslo you'll hear <span class="sounds">jæi, dæi, mæi</span> (the standard) or clipped <span class="sounds">jæ, dæ, mæ</span> in fast speech. Bare <span class="sounds">æ</span> for "I" is <strong>dialect</strong> (Trøndelag, Northern Norway) — extremely common on TV and among colleagues from up north, so learn to recognize it, but it's not Oslo-speak.</p>
+  </div>
+</section>
+
+<section>
+  <h2>The big five reductions</h2>
+  <p>If you internalize only one table on this page, make it this one. These five patterns appear in practically every spoken sentence.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Written</th><th>Everyday spoken</th><th>Example sentence</th><th>🔊 Respelling</th><th>English</th></tr>
+    <tr><td class="no-text">det er</td><td class="sounds">de e / dære</td><td class="no-text">Det er ikke så farlig.</td><td class="sounds">de e'ke så fali / dære'ke så fali</td><td>It's not a big deal.</td></tr>
+    <tr><td class="no-text">ikke</td><td class="sounds">'ke (glued to the verb)</td><td class="no-text">Jeg har ikke tid.</td><td class="sounds">jæ har'ke tid</td><td>I don't have time.</td></tr>
+    <tr><td class="no-text">skal</td><td class="sounds">ska</td><td class="no-text">Vi skal hjem nå.</td><td class="sounds">vi ska jem nå</td><td>We're going home now.</td></tr>
+    <tr><td class="no-text">og / å</td><td class="sounds">å (both!)</td><td class="no-text">Jeg liker å lese og skrive.</td><td class="sounds">jæ liker å lese å skrive</td><td>I like reading and writing.</td></tr>
+    <tr><td class="no-text">i morgen</td><td class="sounds">i månn / i måra</td><td class="no-text">Vi ses i morgen!</td><td class="sounds">vi ses i månn!</td><td>See you tomorrow!</td></tr>
+  </table></div>
+
+  <h3>The 'ke pattern in full</h3>
+  <p><span class="no-text">ikke</span> loses its first syllable and fuses with the word before it. This is the number-one reason you miss <em>negation</em> — and missing negation means understanding the opposite of what was said.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Written</th><th>Everyday spoken</th><th>Example sentence</th><th>🔊 Respelling</th><th>English</th></tr>
+    <tr><td class="no-text">har ikke</td><td class="sounds">har'ke</td><td class="no-text">Jeg har ikke sett den.</td><td class="sounds">jæ har'ke sett den</td><td>I haven't seen it.</td></tr>
+    <tr><td class="no-text">er ikke</td><td class="sounds">er'ke / e'ke</td><td class="no-text">Det er ikke sant!</td><td class="sounds">de e'ke sant!</td><td>No way! (lit. it's not true)</td></tr>
+    <tr><td class="no-text">vet ikke</td><td class="sounds">vet'ke / ve'kke</td><td class="no-text">Jeg vet ikke helt.</td><td class="sounds">jæ ve'kke helt</td><td>I don't really know.</td></tr>
+    <tr><td class="no-text">kan ikke</td><td class="sounds">kan'ke</td><td class="no-text">Jeg kan ikke komme.</td><td class="sounds">jæ kan'ke komme</td><td>I can't come.</td></tr>
+    <tr><td class="no-text">vil ikke</td><td class="sounds">vil'ke</td><td class="no-text">Hun vil ikke være med.</td><td class="sounds">hu vil'ke være me</td><td>She doesn't want to join.</td></tr>
+    <tr><td class="no-text">gidder ikke</td><td class="sounds">gidder'ke</td><td class="no-text">Jeg gidder ikke lage middag.</td><td class="sounds">jæ gidder'ke lage middag</td><td>I can't be bothered to make dinner.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Fused questions: kommer'u, har'u, va sa'ru?</h2>
+  <p>In questions, unstressed <span class="no-text">du</span> loses its d and glues onto the verb as <span class="sounds">-u</span> (after an r it can sound like <span class="sounds">-ru</span>). This is why simple questions are so hard to catch: two words have become one.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Written</th><th>Everyday spoken</th><th>Example sentence</th><th>🔊 Respelling</th><th>English</th></tr>
+    <tr><td class="no-text">Kommer du?</td><td class="sounds">kommer'u?</td><td class="no-text">Kommer du på festen?</td><td class="sounds">kommer'u på festen?</td><td>Are you coming to the party?</td></tr>
+    <tr><td class="no-text">Har du…?</td><td class="sounds">har'u…?</td><td class="no-text">Har du sett nøklene mine?</td><td class="sounds">har'u sett nøklene mine?</td><td>Have you seen my keys?</td></tr>
+    <tr><td class="no-text">Hva sa du?</td><td class="sounds">va sa'ru? / va sa u?</td><td class="no-text">Hva sa du nå?</td><td class="sounds">va sa'ru nå?</td><td>What did you just say?</td></tr>
+    <tr><td class="no-text">Skal du…?</td><td class="sounds">ska'ru…?</td><td class="no-text">Skal du være med?</td><td class="sounds">ska'ru være me?</td><td>Are you joining?</td></tr>
+    <tr><td class="no-text">Vil du…?</td><td class="sounds">vil'u…?</td><td class="no-text">Vil du ha kaffe?</td><td class="sounds">vil'u ha kaffe?</td><td>Do you want coffee?</td></tr>
+    <tr><td class="no-text">Vet du…?</td><td class="sounds">vet'u…? / vettu?</td><td class="no-text">Vet du hva klokka er?</td><td class="sounds">vettu va klokka er?</td><td>Do you know what time it is?</td></tr>
+    <tr><td class="no-text">Hva for noe?</td><td class="sounds">va for no?</td><td class="no-text">Hva for noe? Sa hun det?</td><td class="sounds">va for no? sa hu de?</td><td>What? Did she say that?</td></tr>
+  </table></div>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 "vettu" as a filler</span>
+    <p>Fused <span class="sounds">vettu</span> (= <span class="no-text">vet du</span>) also floats freely at the end of statements, meaning roughly "you know": <span class="sounds">«De var kjempedyrt, vettu»</span> — "It was super expensive, you know." Not a real question; don't try to answer it.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Dropped and swallowed endings</h2>
+  <p>Unstressed final syllables shrink or vanish. The word skeleton (stressed syllable + vowel length) survives; the tail does not.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Written</th><th>Everyday spoken</th><th>Example sentence</th><th>🔊 Respelling</th><th>English</th></tr>
+    <tr><td class="no-text">med</td><td class="sounds">me</td><td class="no-text">Blir du med?</td><td class="sounds">blir'u me?</td><td>Are you coming along?</td></tr>
+    <tr><td class="no-text">mye</td><td class="sounds">mye / my'</td><td class="no-text">Det var mye folk der.</td><td class="sounds">de var mye folk der</td><td>There were a lot of people there.</td></tr>
+    <tr><td class="no-text">noe</td><td class="sounds">no</td><td class="no-text">Har du hørt noe?</td><td class="sounds">har'u hørt no?</td><td>Have you heard anything?</td></tr>
+    <tr><td class="no-text">noen</td><td class="sounds">no'n</td><td class="no-text">Er det noen her?</td><td class="sounds">er de no'n her?</td><td>Is anyone here?</td></tr>
+    <tr><td class="no-text">bare</td><td class="sounds">bare / ba're</td><td class="no-text">Jeg skal bare innom butikken.</td><td class="sounds">jæ ska bare innom butikken</td><td>I'm just popping into the shop.</td></tr>
+    <tr><td class="no-text">også</td><td class="sounds">åsså / òg</td><td class="no-text">Jeg kommer også.</td><td class="sounds">jæ kommer åsså</td><td>I'm coming too.</td></tr>
+    <tr><td class="no-text">-et (past tense)</td><td class="sounds">-a</td><td class="no-text">Vi snakket om det. / Jeg kastet den.</td><td class="sounds">vi snakka om de / jæ kasta den</td><td>We talked about it. / I threw it away.</td></tr>
+    <tr><td class="no-text">-en/-e endings before vowels</td><td class="sounds">merge</td><td class="no-text">Er det bilen hans? </td><td class="sounds">er de bil'n hans?</td><td>Is that his car?</td></tr>
+  </table></div>
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The -a past tense is everywhere</span>
+    <p>Colloquial Oslo speech regularly replaces written <span class="no-text">-et</span> past tense with <span class="sounds">-a</span>: <span class="sounds">snakka, jobba, kasta, prata, huska</span>. It's fully standard in speech (and legal in written Bokmål too). If a verb ends in a stressed-sounding <span class="sounds">-a</span>, try reading it as a past tense of a regular verb before assuming it's a word you don't know.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Filler words and pragmatic particles</h2>
+  <p>These little words carry no dictionary meaning but signal the speaker's attitude. They're a huge share of what you hear, and until you can dismiss them as "flavour", they clog your parsing. Learn what each one <em>signals</em>, then let them wash past.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Particle</th><th>What it signals</th><th>Example</th><th>🔊 Respelling</th><th>English feel</th></tr>
+    <tr><td class="no-text">jo</td><td>"as we both know" — appeals to shared knowledge; also contradicts a negative</td><td class="no-text">Det er jo helg i morgen.</td><td class="sounds">de er jo helg i månn</td><td>It IS the weekend tomorrow, after all.</td></tr>
+    <tr><td class="no-text">da</td><td>softener at the end of questions/statements; mild impatience or reassurance</td><td class="no-text">Kom da! / Det går bra, da.</td><td class="sounds">kom da! / de går bra, da</td><td>Come on! / It'll be fine, you know.</td></tr>
+    <tr><td class="no-text">vel</td><td>"I assume / surely?" — asking for confirmation, hedging</td><td class="no-text">Du kommer vel i kveld?</td><td class="sounds">du kommer vel i kveld?</td><td>You're coming tonight, right?</td></tr>
+    <tr><td class="no-text">nok</td><td>"probably / I'm afraid" — softened certainty</td><td class="no-text">Det blir nok regn i morgen.</td><td class="sounds">de blir nok regn i månn</td><td>It'll probably rain tomorrow.</td></tr>
+    <tr><td class="no-text">altså</td><td>"so / I mean / seriously" — emphasis or restart</td><td class="no-text">Det var utrolig godt, altså.</td><td class="sounds">de var utroli gott, altså</td><td>It was seriously good.</td></tr>
+    <tr><td class="no-text">liksom</td><td>"like" — hedge/quotative, exactly like English teen "like"</td><td class="no-text">Han bare sto der, liksom.</td><td class="sounds">han bare sto der, liksom</td><td>He just stood there, like.</td></tr>
+    <tr><td class="no-text">ass</td><td>(from <em>altså</em>) casual emphasis, Oslo youth → general colloquial</td><td class="no-text">Det var dritkult, ass.</td><td class="sounds">de var dritkult, ass</td><td>That was really cool, man.</td></tr>
+    <tr><td class="no-text">sant</td><td>"right?" — tag seeking agreement (very common in Bergen, used everywhere)</td><td class="no-text">Vi tar bussen, sant?</td><td class="sounds">vi tar bussen, sant?</td><td>We're taking the bus, right?</td></tr>
+    <tr><td class="no-text">jaha / javel / nettopp</td><td>listening noises: "I see / right / exactly"</td><td class="no-text">Jaha, sånn ja.</td><td class="sounds">jaha, sånn ja</td><td>Ah, I see, like that.</td></tr>
+  </table></div>
+  <div class="box box-tips">
+    <span class="box-title">💡 The jo trick</span>
+    <p><span class="no-text">jo</span> after the verb means the speaker thinks you already agree — so it usually marks information you can half-ignore. But <span class="no-text">Jo!</span> as a standalone answer means "Yes (contradicting your no)": <span class="no-text">«Du kommer ikke?» «Jo!»</span> = "You're not coming?" "Yes I am!" English has no word for this; Norwegian conversations pivot on it.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Fast-speech phrases you hear every day</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Written</th><th>🔊 What you actually hear</th><th>English</th></tr>
+    <tr><td class="no-text">Skal vi se…</td><td class="sounds">ska vi se…</td><td>Let's see… (thinking aloud)</td></tr>
+    <tr><td class="no-text">Det går bra.</td><td class="sounds">de går bra</td><td>It's fine / no worries.</td></tr>
+    <tr><td class="no-text">Jeg vet ikke.</td><td class="sounds">jæ ve'kke / vet'ke</td><td>I don't know.</td></tr>
+    <tr><td class="no-text">Det er ikke så farlig.</td><td class="sounds">de e'ke så fali</td><td>Doesn't matter / no big deal.</td></tr>
+    <tr><td class="no-text">Hva skjer?</td><td class="sounds">va sjer?</td><td>What's up? / What's happening?</td></tr>
+    <tr><td class="no-text">Vær så god.</td><td class="sounds">væshågoo</td><td>Here you go / you're welcome.</td></tr>
+    <tr><td class="no-text">Takk skal du ha.</td><td class="sounds">takk ska'ru ha</td><td>Thanks a lot.</td></tr>
+    <tr><td class="no-text">Det kommer an på.</td><td class="sounds">de kommer an på</td><td>It depends.</td></tr>
+    <tr><td class="no-text">Jeg har ikke peiling.</td><td class="sounds">jæ har'ke peiling</td><td>I have no idea.</td></tr>
+    <tr><td class="no-text">Er det greit for deg?</td><td class="sounds">er de greit for dæi?</td><td>Is that OK with you?</td></tr>
+    <tr><td class="no-text">Kan du gjenta det?</td><td class="sounds">kan'u jenta de?</td><td>Can you repeat that?</td></tr>
+    <tr><td class="no-text">Vi får se.</td><td class="sounds">vi få'sje / vi får se</td><td>We'll see.</td></tr>
+    <tr><td class="no-text">Har du lyst til å bli med?</td><td class="sounds">har'u lyst te å bli me?</td><td>Do you feel like coming along?</td></tr>
+    <tr><td class="no-text">Det var det.</td><td class="sounds">de var de</td><td>That's it / that's done.</td></tr>
+    <tr><td class="no-text">Sånn ja!</td><td class="sounds">sånn ja!</td><td>There we go! / That's it!</td></tr>
+  </table></div>
+  <p>Note <span class="no-text">til</span> → <span class="sounds">te</span> in fast speech (<span class="sounds">lyst te å…</span>), and how <span class="no-text">Vi får se</span> shows the <a href="pronunciation.html">rs → "sh" rule</a> jumping across the word boundary.</p>
+</section>
+
+<section>
+  <div class="box box-tips">
+    <span class="box-title">💡 Listening strategy: how to actually use this page</span>
+    <p><strong>1. Listen for stressed content words.</strong> Norwegians stress nouns, main verbs and negation-carrying syllables; pronouns and particles are mumbled on purpose. Reconstruct the sentence from the stressed islands — that's what natives do.</p>
+    <p><strong>2. The verb comes second.</strong> Whatever the first chunk was (subject or time phrase), the next stressed item is almost always the verb. Expect it and it appears. See the <a href="word-order.html">word order page</a>.</p>
+    <p><strong>3. Hunt for 'ke.</strong> Missing negation flips the meaning. Any little <span class="sounds">'ke / kke</span> clinging to a verb = <span class="no-text">ikke</span>.</p>
+    <p><strong>4. Don't translate fillers.</strong> <span class="no-text">jo, da, vel, altså, liksom, ass</span> carry mood, not content. Register the mood, drop the word, keep parsing.</p>
+    <p><strong>5. Re-listen with the respellings.</strong> Take any NRK clip with subtitles, read a line, predict the reduced version using this page, then listen. The gap between your prediction and reality shrinks fast — usually within weeks of daily 10-minute sessions.</p>
+  </div>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="pronunciation.html">🔊 Pronunciation guide</a>
+    <a href="dialects.html">🗺️ Dialect crash course</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

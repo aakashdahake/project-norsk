@@ -1,0 +1,13 @@
+.git
+.gitignore
+.idea
+*.iml
+.DS_Store
+Dockerfile
+.dockerignore
+docker-compose.yml
+render.yaml
+README.md
+CONTRIBUTING.md
+docs
+tools

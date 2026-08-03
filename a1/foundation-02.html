@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundation 2: Greetings &amp; introducing yourself | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="foundation-01.html">← Foundation 1: The alphabet</a>
+    <a href="foundation-03.html">Next: Å være &amp; å ha →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a1">A1</span>
+  <h1>Foundation 2: Greetings &amp; introducing yourself</h1>
+  <p class="lesson-intro">Norway has almost no formal register — which is good news and a trap. You need maybe six greetings for every situation, but you also need to know which "questions" are not questions at all.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>Introducing yourself uses a handful of fixed verb frames. Learn the frame, then swap the last word. Note that Norwegian verbs never change for person — <em>jeg heter, du heter, han heter</em> are all <span class="no-text">heter</span> (more in Foundation 3).</p>
+
+  <h3>The five sentence frames</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg heter Sam.</td><td>My name is Sam. (literally "I am called Sam")</td></tr>
+    <tr><td class="no-text">Jeg kommer fra England.</td><td>I'm from England. (literally "I come from")</td></tr>
+    <tr><td class="no-text">Jeg bor i Oslo.</td><td>I live in Oslo.</td></tr>
+    <tr><td class="no-text">Jeg jobber som lærer.</td><td>I work as a teacher.</td></tr>
+    <tr><td class="no-text">Jeg snakker litt norsk.</td><td>I speak a little Norwegian.</td></tr>
+    <tr><td class="no-text">Jeg er 34 år (gammel).</td><td>I'm 34 years old. — note: <em>er</em>, not "have", and <em>gammel</em> is optional.</td></tr>
+    <tr><td class="no-text">Jeg har bodd her i fem år.</td><td>I've lived here for five years.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ Three traps in the frames above</span>
+    <p><strong>1.</strong> No article after <em>som</em>: <span class="no-text">Jeg jobber som sykepleier</span> ✅, not «som en sykepleier» ❌. Same with nationality: <span class="no-text">Jeg er britisk / Jeg er lærer</span> ✅ — no "a".</p>
+    <p><strong>2.</strong> <span class="no-text">bo</span> means "to live/reside", <span class="no-text">leve</span> means "to be alive". <em>Jeg bor i Norge</em> ✅. «Jeg lever i Norge» means something closer to "I survive in Norway".</p>
+    <p><strong>3.</strong> <span class="no-text">Mitt navn er…</span> is grammatical but sounds like a translated business email. Norwegians say <span class="no-text">Jeg heter…</span>.</p>
+  </div>
+
+  <h3>Asking the same questions back</h3>
+  <p>Question words come first, then the verb, then the subject — the verb stays in position two, exactly as in statements.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Hva heter du?</td><td>What's your name?</td></tr>
+    <tr><td class="no-text">Hvor kommer du fra?</td><td>Where are you from?</td></tr>
+    <tr><td class="no-text">Hvor bor du?</td><td>Where do you live?</td></tr>
+    <tr><td class="no-text">Hva jobber du med?</td><td>What do you do (for work)? — the most natural version, more common than «Hva jobber du som?»</td></tr>
+    <tr><td class="no-text">Hvor lenge har du bodd her?</td><td>How long have you lived here?</td></tr>
+    <tr><td class="no-text">Snakker du engelsk?</td><td>Do you speak English? — no question word, so the verb comes first.</td></tr>
+    <tr><td class="no-text">Og du?</td><td>And you? — the one-word way to hand the question back.</td></tr>
+  </table></div>
+
+  <h3>Formal vs. casual: a very short section</h3>
+  <p>Norwegian abandoned its polite pronoun (<span class="no-text">De</span>) decades ago. Everyone is <span class="no-text">du</span> — your boss, your doctor, the Prime Minister, a stranger on the tram. Politeness lives in <em>which greeting</em> you choose and in softening words, not in grammar.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Hei / Hei hei</td><td>Hi — the default, works absolutely everywhere, any time of day, any age.</td></tr>
+    <tr><td class="no-text">Hallo</td><td>Hello — slightly more distant; also what you say answering the phone or when you can't see the person.</td></tr>
+    <tr><td class="no-text">God morgen</td><td>Good morning — until roughly 10–11. Common at work; less common between friends.</td></tr>
+    <tr><td class="no-text">God dag</td><td>Good day — noticeably formal. Doctors' offices, officialdom, older people. Safe but never casual.</td></tr>
+    <tr><td class="no-text">God kveld</td><td>Good evening — formal-ish; restaurants, events.</td></tr>
+    <tr><td class="no-text">Ha det (bra)</td><td>Bye — the standard goodbye. <em>Ha det</em> alone is the everyday form.</td></tr>
+    <tr><td class="no-text">Vi ses / Vi snakkes</td><td>See you / talk to you soon — casual, warm, very common.</td></tr>
+    <tr><td class="no-text">Ha en fin dag</td><td>Have a nice day — friendly, slightly service-industry.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">hei</td><td>hi</td><td class="sounds">hæi</td></tr>
+    <tr><td class="no-text">hallo</td><td>hello</td><td class="sounds">hal-lo</td></tr>
+    <tr><td class="no-text">god morgen</td><td>good morning</td><td class="sounds">go morn / gomorn</td></tr>
+    <tr><td class="no-text">god dag</td><td>good day</td><td class="sounds">go dag</td></tr>
+    <tr><td class="no-text">god kveld</td><td>good evening</td><td class="sounds">go kvell</td></tr>
+    <tr><td class="no-text">ha det</td><td>bye</td><td class="sounds">ha de / hade</td></tr>
+    <tr><td class="no-text">ha det bra</td><td>goodbye (lit. "have it good")</td><td class="sounds">hade bra</td></tr>
+    <tr><td class="no-text">vi ses</td><td>see you</td><td class="sounds">vi sees</td></tr>
+    <tr><td class="no-text">vi snakkes</td><td>talk to you later</td><td class="sounds">vi snakkes</td></tr>
+    <tr><td class="no-text">Hyggelig å møte deg.</td><td>Nice to meet you.</td><td class="sounds">hygge-li å møte dæi</td></tr>
+    <tr><td class="no-text">Hyggelig! / I like måte.</td><td>Nice (to meet you too)! / Likewise.</td><td class="sounds">hygge-li / i like måte</td></tr>
+    <tr><td class="no-text">Jeg heter…</td><td>My name is…</td><td class="sounds">jæ he-ter</td></tr>
+    <tr><td class="no-text">Jeg kommer fra…</td><td>I'm from…</td><td class="sounds">jæ kommer fra</td></tr>
+    <tr><td class="no-text">Jeg bor i…</td><td>I live in…</td><td class="sounds">jæ bor i</td></tr>
+    <tr><td class="no-text">Jeg jobber som…</td><td>I work as…</td><td class="sounds">jæ jobber som</td></tr>
+    <tr><td class="no-text">Hva heter du?</td><td>What's your name?</td><td class="sounds">va he-ter du?</td></tr>
+    <tr><td class="no-text">Hvor kommer du fra?</td><td>Where are you from?</td><td class="sounds">vor kommer du fra?</td></tr>
+    <tr><td class="no-text">Hva jobber du med?</td><td>What do you do for work?</td><td class="sounds">va jobber du me?</td></tr>
+    <tr><td class="no-text">Hvordan går det?</td><td>How's it going?</td><td class="sounds">vordan går'e? / vorn går'e?</td></tr>
+    <tr><td class="no-text">Det går bra, takk.</td><td>I'm fine, thanks.</td><td class="sounds">de går bra, takk</td></tr>
+    <tr><td class="no-text">Bare bra!</td><td>Just fine!</td><td class="sounds">bare bra</td></tr>
+    <tr><td class="no-text">Det går fint.</td><td>All good.</td><td class="sounds">de går fint</td></tr>
+    <tr><td class="no-text">Takk, og du?</td><td>Thanks, and you?</td><td class="sounds">takk, å du?</td></tr>
+    <tr><td class="no-text">Unnskyld</td><td>excuse me / sorry</td><td class="sounds">unn-shyll</td></tr>
+    <tr><td class="no-text">Vær så snill</td><td>please</td><td class="sounds">væshå-snill</td></tr>
+    <tr><td class="no-text">Vær så god</td><td>here you go / you're welcome</td><td class="sounds">væshå-go</td></tr>
+    <tr><td class="no-text">Ingen årsak.</td><td>No problem / don't mention it.</td><td class="sounds">ingen år-sak</td></tr>
+    <tr><td class="no-text">Beklager.</td><td>Sorry (apology, heavier than unnskyld).</td><td class="sounds">be-kla-ger</td></tr>
+    <tr><td class="no-text">Jeg forstår ikke.</td><td>I don't understand.</td><td class="sounds">jæ forstår'ke</td></tr>
+    <tr><td class="no-text">Kan du snakke litt saktere?</td><td>Could you speak a bit more slowly?</td><td class="sounds">kan du snakke litt sak-tere?</td></tr>
+    <tr><td class="no-text">Kan du gjenta det?</td><td>Could you repeat that?</td><td class="sounds">kan du jen-ta de?</td></tr>
+    <tr><td class="no-text">Hva sa du?</td><td>What did you say?</td><td class="sounds">va sa du?</td></tr>
+    <tr><td class="no-text">Jeg lærer fortsatt.</td><td>I'm still learning.</td><td class="sounds">jæ lærer fort-satt</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Meeting a new colleague</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Hei! Hvordan går det?</span>
+      <span class="en">Hi! How's it going?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Bare bra, takk. Og du?</span>
+      <span class="en">Just fine, thanks. And you?</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Det går fint. Jeg heter Ingrid, forresten. Jeg er ny her.</span>
+      <span class="en">All good. I'm Ingrid, by the way. I'm new here.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Hyggelig å møte deg. Jeg heter Sam. Hvor kommer du fra?</span>
+      <span class="en">Nice to meet you. I'm Sam. Where are you from?</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Fra Tromsø, men jeg bor i Oslo nå. Og du — er du norsk?</span>
+      <span class="en">From Tromsø, but I live in Oslo now. And you — are you Norwegian?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Nei, jeg kommer fra England, men jeg har bodd her i fem år.</span>
+      <span class="en">No, I'm from England, but I've lived here for five years.</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Så bra! Du snakker jo norsk. Hva jobber du med?</span>
+      <span class="en">That's great! You speak Norwegian, after all. What do you do?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Jeg jobber som utvikler. Unnskyld — kan du snakke litt saktere? Jeg lærer fortsatt.</span>
+      <span class="en">I work as a developer. Sorry — could you speak a bit more slowly? I'm still learning.</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Selvfølgelig! Vi snakkes senere. Ha det!</span>
+      <span class="en">Of course! Talk to you later. Bye!</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ha det bra. Vi ses!</span>
+      <span class="en">Goodbye. See you!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: «Hvordan går det?» is not a question</span>
+    <p>This is the single most useful cultural-linguistic fact on this page. <span class="no-text">Hvordan går det?</span> is a <strong>greeting</strong>, not an enquiry. It means roughly "hi" with extra syllables. The expected response is short, positive and immediately handed back: <span class="no-text">Bare bra, takk. Og du?</span> Nobody wants your actual status report, and a genuine answer ("well, my back has been bad since…") reads as oversharing.</p>
+    <p>It also barely survives contact with real speech. You will hear it as <span class="sounds">vordan går'e?</span>, <span class="sounds">vorn går'e?</span>, or compressed to almost nothing: <span class="sounds">vagåre?</span>. Learn to recognise that noise as a greeting, and just answer <span class="no-text">Bare bra!</span> — you will be right nearly every time.</p>
+    <p>Other greeting phrases that fuse in speech: <span class="no-text">ha det</span> → <span class="sounds">hade</span> (one word). <span class="no-text">god morgen</span> → <span class="sounds">gomorn</span>. <span class="no-text">vær så god</span> → <span class="sounds">væshågo</span>. <span class="no-text">vær så snill</span> → <span class="sounds">væshåsnill</span>. And in shops the whole exchange can collapse to <span class="sounds">hade-bra-takk-hade</span> spoken as a single stream.</p>
+    <p>Note also <span class="no-text">deg</span> and <span class="no-text">meg</span>: spelled with -g, pronounced <span class="sounds">dæi</span> and <span class="sounds">mæi</span>. So <em>Hyggelig å møte deg</em> = <span class="sounds">hygge-li å møte dæi</span>.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Have one prepared paragraph.</strong> Four sentences — name, origin, where you live, what you do — said fluently, buys you enormous goodwill and buys your ears ten seconds to tune in. Rehearse it until it's automatic: <em>Hei, jeg heter Sam. Jeg kommer fra England, men jeg bor i Oslo. Jeg jobber som utvikler.</em></p>
+    <p><strong>Say «Jeg lærer norsk» early.</strong> Norwegians switch to English at the first sign of struggle — not to be rude, but to be efficient. Announcing that you're learning is the accepted way to ask them to stay in Norwegian. <em>Kan vi snakke norsk? Jeg vil gjerne øve.</em> ("Can we speak Norwegian? I'd like to practise.")</p>
+    <p><strong>Collect the small words.</strong> <span class="no-text">jo, da, altså, forresten, faktisk, liksom</span> carry almost no dictionary meaning but appear in every second sentence. In the dialogue above, <em>Du snakker jo norsk</em> — the <em>jo</em> adds "as it turns out / after all". Hearing them as filler rather than content words speeds up your parsing.</p>
+    <p><strong>Takk does a lot of work.</strong> <span class="no-text">Takk</span> (thanks), <span class="no-text">tusen takk</span> (thanks a lot), <span class="no-text">takk for maten</span> (after a meal — genuinely obligatory), <span class="no-text">takk for sist</span> (said when meeting someone again after a shared occasion — a very Norwegian phrase with no English equivalent), <span class="no-text">takk for i dag</span> (end of a workday or class).</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>A neighbour passes you at 08:30 and says something like <span class="sounds">gomorn, vordan går'e?</span>. What do you say?
+      <details><summary>Answer</summary><span class="no-text">God morgen! Bare bra, takk. Og du?</span> — "Good morning! Just fine, thanks. And you?" Keep it short; it's a greeting, not a question.</details></li>
+    <li>Translate: "My name is Anna. I'm from Poland, but I live in Trondheim."
+      <details><summary>Answer</summary><span class="no-text">Jeg heter Anna. Jeg kommer fra Polen, men jeg bor i Trondheim.</span></details></li>
+    <li>Spot the error: «Jeg jobber som en ingeniør.»
+      <details><summary>Answer</summary>No article after <em>som</em>: <span class="no-text">Jeg jobber som ingeniør.</span> = "I work as an engineer." Same rule for professions after <em>er</em>: <span class="no-text">Jeg er ingeniør.</span></details></li>
+    <li>Which is more formal, <span class="no-text">god dag</span> or <span class="no-text">hei</span> — and when would you actually use the formal one?
+      <details><summary>Answer</summary><span class="no-text">God dag</span> is the formal one: a doctor's reception, a government office, greeting someone considerably older. <span class="no-text">Hei</span> is correct in essentially every other situation, including with your boss.</details></li>
+    <li>Ask a stranger, politely, to repeat what they said and speak more slowly.
+      <details><summary>Answer</summary><span class="no-text">Unnskyld, kan du gjenta det? Kan du snakke litt saktere, er du snill?</span> = "Sorry, could you repeat that? Could you speak a bit more slowly, please?"</details></li>
+    <li>What's the difference between <span class="no-text">Jeg bor i Norge</span> and <span class="no-text">Jeg lever i Norge</span>?
+      <details><summary>Answer</summary><span class="no-text">bo</span> = to reside — this is the one you want. <span class="no-text">leve</span> = to be alive / to live a certain kind of life. <em>Jeg lever i Norge</em> sounds like you are barely surviving there.</details></li>
+    <li>You're leaving a colleague's desk on a Friday. Give two natural goodbyes.
+      <details><summary>Answer</summary>Any two of: <span class="no-text">Ha det!</span> / <span class="no-text">Vi ses!</span> / <span class="no-text">Vi snakkes!</span> / <span class="no-text">Ha en fin helg!</span> ("Have a nice weekend!") / <span class="no-text">God helg!</span></details></li>
+    <li>Write your own four-sentence introduction, then say it out loud twice.
+      <details><summary>Answer</summary>Model: <span class="no-text">Hei, jeg heter [navn]. Jeg kommer fra [land], men jeg bor i [by]. Jeg jobber som [yrke]. Jeg har bodd i Norge i [antall] år.</span> = "Hi, my name is [name]. I'm from [country], but I live in [city]. I work as a [profession]. I've lived in Norway for [number] years."</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="foundation-01.html">← Foundation 1: The alphabet</a>
+    <a href="foundation-03.html">Next: Å være &amp; å ha →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

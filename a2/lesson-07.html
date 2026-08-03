@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 7: Adjective agreement | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-06.html">← Lesson 6: Plurals &amp; double definiteness</a>
+    <a href="lesson-08.html">Next: Pronouns &amp; possessives →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a2">A2</span>
+  <h1>Lesson 7: Adjective agreement</h1>
+  <p class="lesson-intro">Norwegian adjectives change form to match the noun: <span class="no-text">stor, stort, store</span>. It's one small system with three endings — and once you hear the pattern, those endings become clues that help you parse fast speech instead of noise you ignore.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>An adjective agrees with its noun in <strong>gender</strong> and <strong>number</strong>. The base form goes with <em>en</em>-words (and <em>ei</em>-words), you add <strong>-t</strong> with <em>et</em>-words, and <strong>-e</strong> in the plural <em>and</em> in all definite forms.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Form</th><th>Norwegian</th><th>English</th></tr>
+    <tr><td>en-word (base)</td><td class="no-text">en stor bil</td><td>a big car</td></tr>
+    <tr><td>et-word (+t)</td><td class="no-text">et stort hus</td><td>a big house</td></tr>
+    <tr><td>plural (+e)</td><td class="no-text">store biler</td><td>big cars</td></tr>
+    <tr><td>definite (+e)</td><td class="no-text">den store bilen</td><td>the big car</td></tr>
+    <tr><td>definite et-word</td><td class="no-text">det store huset</td><td>the big house</td></tr>
+    <tr><td>definite plural</td><td class="no-text">de store bilene</td><td>the big cars</td></tr>
+  </table></div>
+
+  <h3>The definite construction: den/det/de + adjective + noun-en</h3>
+  <p>When a definite noun has an adjective in front of it, Norwegian marks definiteness <strong>twice</strong>: a word in front (<span class="no-text">den, det, de</span>) <em>and</em> the ending on the noun. The adjective always takes <strong>-e</strong>. This is "double definiteness" applied to adjectives — you met the noun side in Lesson 6.</p>
+
+  <h3>Adjectives after «være» agree too</h3>
+  <p>English speakers often remember agreement inside the noun phrase but forget it after the verb. In Norwegian, predicative adjectives agree exactly the same way:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Bilen er stor.</td><td>The car is big.</td></tr>
+    <tr><td class="no-text">Huset er stort.</td><td>The house is big.</td></tr>
+    <tr><td class="no-text">Barna er store.</td><td>The children are big.</td></tr>
+    <tr><td class="no-text">Været var fint, men vannet var kaldt.</td><td>The weather was nice, but the water was cold.</td></tr>
+    <tr><td class="no-text">Det er dyrt i Norge.</td><td>It's expensive in Norway.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Dropping the <strong>-t</strong> after <em>er</em>: <em>«Huset er stor»</em> ❌, <em>«Det er kald i dag»</em> ❌. Because <em>det</em> is neuter, anything you say about it is neuter too: <span class="no-text">«Huset er stort»</span> ✅, <span class="no-text">«Det er kaldt i dag»</span> ✅. Weather and general statements almost always start with <em>det</em>, so they almost always need <strong>-t</strong>.</p>
+  </div>
+
+  <h3>The irregulars you can't avoid</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">en liten bil / ei lita jente / et lite hus</td><td>a small car / a small girl / a small house</td></tr>
+    <tr><td class="no-text">små biler — den lille bilen — de små bilene</td><td>small cars — the small car — the small cars</td></tr>
+    <tr><td class="no-text">min egen bil / mitt eget hus / mine egne barn</td><td>my own car / my own house / my own children</td></tr>
+    <tr><td class="no-text">en blå jakke / et blått skjerf / blå(e) sokker</td><td>a blue jacket / a blue scarf / blue socks</td></tr>
+    <tr><td class="no-text">et hyggelig sted, et billig hotell</td><td>a nice place, a cheap hotel (no -t: adjectives in <em>-ig</em> never take -t)</td></tr>
+    <tr><td class="no-text">et bra tilbud, et gratis kurs</td><td>a good offer, a free course (<em>bra</em> and <em>gratis</em> never change)</td></tr>
+  </table></div>
+  <p>Note that <span class="no-text">liten</span> is the wildest one: plural is <span class="no-text">små</span>, and the definite form is <span class="no-text">lille</span> — <span class="no-text">den lille jenta, det lille huset</span>.</p>
+
+  <h3>Nationality adjectives</h3>
+  <p>Adjectives of nationality ending in <strong>-sk</strong> take no <strong>-t</strong> in the neuter: <span class="no-text">et norsk pass, et engelsk ord, et amerikansk firma</span>. They still take <strong>-e</strong> in the plural and definite: <span class="no-text">norske venner, den norske maten</span>.</p>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">stor / stort / store</td><td>big</td><td class="sounds">stoor / stoort / stoore</td></tr>
+    <tr><td class="no-text">liten / lita / lite / små</td><td>small</td><td class="sounds">liten / lita / lite / smo</td></tr>
+    <tr><td class="no-text">dyr / dyrt / dyre</td><td>expensive</td><td class="sounds">dyyr / dyyrt / dyyre</td></tr>
+    <tr><td class="no-text">billig</td><td>cheap</td><td class="sounds">billi (final g silent)</td></tr>
+    <tr><td class="no-text">deilig</td><td>lovely, delicious</td><td class="sounds">dæili</td></tr>
+    <tr><td class="no-text">kald / kaldt</td><td>cold</td><td class="sounds">kall / kalt</td></tr>
+    <tr><td class="no-text">varm / varmt</td><td>warm</td><td class="sounds">varm / varmt</td></tr>
+    <tr><td class="no-text">Det er kaldt ute.</td><td>It's cold outside.</td><td class="sounds">de e kalt uute</td></tr>
+    <tr><td class="no-text">Så fint det var her!</td><td>How nice it is here!</td><td class="sounds">så fiint de va hæær</td></tr>
+    <tr><td class="no-text">den lille kafeen på hjørnet</td><td>the little café on the corner</td><td class="sounds">den lille kafeen på jørne</td></tr>
+    <tr><td class="no-text">Det var ikke så dyrt.</td><td>It wasn't that expensive.</td><td class="sounds">de va 'ke så dyyrt</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: The new flat</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Har du sett den nye leiligheten til Karin?</span>
+      <span class="en">Have you seen Karin's new flat?</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Ja! Den er jo kjempefin. Litt liten, kanskje.</span>
+      <span class="en">Yes! It's really nice. A bit small, maybe.</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Liten? Stua er da ganske stor, synes jeg.</span>
+      <span class="en">Small? The living room is quite big, I think.</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Jo, men kjøkkenet er lite, altså. Og badet er bittelite.</span>
+      <span class="en">Sure, but the kitchen is small. And the bathroom is tiny.</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Hun har i hvert fall store vinduer og en fin utsikt.</span>
+      <span class="en">At least she has big windows and a nice view.</span></p>
+    <p class="line"><span class="speaker">Tom:</span>
+      <span class="no">Ja, utsikten er helt fantastisk. Men det var sikkert dyrt.</span>
+      <span class="en">Yes, the view is absolutely fantastic. But it was probably expensive.</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Alt er dyrt i Oslo, vel. Sånn er det bare.</span>
+      <span class="en">Everything is expensive in Oslo, you know. That's just how it is.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: the endings ARE the information</span>
+    <p>In fast speech, small words get swallowed, but adjective endings survive — and they tell you what's coming. Hear <span class="sounds">stoort</span> with a clear <strong>-t</strong> and your brain should expect an <em>et</em>-word (or <em>det</em>). Hear <span class="sounds">stoore</span> and expect a plural or a definite noun.</p>
+    <p>Watch out: <span class="no-text">kald</span> is pronounced <span class="sounds">kall</span> (silent d), but <span class="no-text">kaldt</span> is <span class="sounds">kalt</span> — the <strong>-t</strong> brings the sound back. Likewise the <strong>-ig</strong> adjectives drop the g: <span class="no-text">billig, deilig, hyggelig</span> → <span class="sounds">billi, dæili, hyggeli</span>. If you've been listening for a "g" in those words, that's why you've been missing them.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>One rule covers two jobs:</strong> "-e for plural AND definite" — if there's a <em>den/det/de</em> or an <em>-ene/-en/-et</em> ending nearby, the adjective ends in -e. You never say <em>«den stor bilen»</em> or <em>«den stort huset»</em>.</p>
+    <p><strong>The «det er …t» reflex:</strong> drill weather sentences until the -t is automatic: <em>Det er kaldt. Det er varmt. Det er fint. Det er dyrt.</em> Ten seconds a day, out loud. This is the agreement mistake Norwegians notice most in foreigners.</p>
+    <p><strong>liten-hook:</strong> remember the family <em>liten–lita–lite–små–lille</em> as a mini-chant. <em>Små</em> only in plural, <em>lille</em> only in definite singular.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Fill in the correct form of the adjective, or translate.</p>
+  <ol class="practice">
+    <li>et ______ (stor) problem
+      <details><summary>Answer</summary><span class="no-text">et stort problem</span> — <em>problem</em> is an et-word, so the adjective takes -t.</details></li>
+    <li>Kaffen er ______ (varm), men rommet er ______ (kald).
+      <details><summary>Answer</summary><span class="no-text">Kaffen er varm, men rommet er kaldt.</span> — <em>kaffe</em> is an en-word, <em>rom</em> is an et-word.</details></li>
+    <li>Translate: "the big house" and "the small children".
+      <details><summary>Answer</summary><span class="no-text">det store huset</span> / <span class="no-text">de små barna</span> — definite needs den/det/de + -e on the adjective + definite ending on the noun.</details></li>
+    <li>en ______ (liten) kopp, et ______ (liten) bord, mange ______ (liten) butikker
+      <details><summary>Answer</summary><span class="no-text">en liten kopp, et lite bord, mange små butikker</span></details></li>
+    <li>Translate: "It's expensive to live in Norway." (å bo)
+      <details><summary>Answer</summary><span class="no-text">Det er dyrt å bo i Norge.</span> — <em>det</em> forces the neuter -t.</details></li>
+    <li>Spot the error: «Hun har kjøpt et billigt norskt bord.»
+      <details><summary>Answer</summary><span class="no-text">Hun har kjøpt et billig norsk bord.</span> — adjectives in <em>-ig</em> and nationality adjectives in <em>-sk</em> never take -t.</details></li>
+    <li>Translate: "the little girl and her own dog". (jente, hund)
+      <details><summary>Answer</summary><span class="no-text">den lille jenta og hennes egen hund</span> (or <span class="no-text">… sin egen hund</span> inside a sentence). <em>Lille</em> is the definite form of <em>liten</em>.</details></li>
+    <li>Make plural and definite: «en blå bil» → "the blue cars"
+      <details><summary>Answer</summary><span class="no-text">de blå bilene</span> (also written <span class="no-text">de blåe bilene</span>) — <em>blå</em> can stay unchanged in the plural.</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-06.html">← Lesson 6: Plurals &amp; double definiteness</a>
+    <a href="lesson-08.html">Next: Pronouns &amp; possessives →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

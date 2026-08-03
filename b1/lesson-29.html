@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 29: Det-constructions | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-28.html">← Lesson 28: Reflexive verbs</a>
+    <a href="lesson-30.html">Next: Short answers →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b1">B1</span>
+  <h1>Lesson 29: Det-constructions</h1>
+  <p class="lesson-intro">Listen to any Norwegian conversation and count how many sentences start with <span class="no-text">det</span> — it's close to half. <em>Det</em> is Norwegian's all-purpose sentence starter: weather, existence, appearances, and things that "just happen". Learn these frames and suddenly the openings of sentences stop being a blur.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+
+  <h3>1. Det as a formal subject</h3>
+  <p>Like English "it" in "it's raining", <span class="no-text">det</span> often means nothing at all — it just fills the subject slot because Norwegian sentences <em>must</em> have a subject. Weather verbs and a set of fixed frames all run on this empty <em>det</em>.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Det regner igjen.</td><td>It's raining again.</td></tr>
+    <tr><td class="no-text">Det snødde hele natta.</td><td>It snowed all night.</td></tr>
+    <tr><td class="no-text">Det blåser skikkelig i dag.</td><td>It's really windy today.</td></tr>
+    <tr><td class="no-text">Det tar tid å lære norsk.</td><td>It takes time to learn Norwegian.</td></tr>
+    <tr><td class="no-text">Det gjelder å øve litt hver dag.</td><td>The key is to practice a little every day.</td></tr>
+    <tr><td class="no-text">Det kommer an på været.</td><td>It depends on the weather.</td></tr>
+    <tr><td class="no-text">Det har seg slik at jeg trenger fri på fredag.</td><td>The thing is, I need Friday off. (Formal/explanatory opener.)</td></tr>
+  </table></div>
+
+  <p><span class="no-text">Det kommer an på</span> deserves a gold star: it is <em>the</em> way to say "it depends", and Norwegians use the bare reply <span class="no-text">«Det kommer an på…»</span> or simply <span class="no-text">«Det spørs»</span> ("that remains to be seen / depends") constantly.</p>
+
+  <h3>2. Existence: det er / det finnes … som …</h3>
+  <p>Where English says "there is / there are", Norwegian says <span class="no-text">det er</span> (or <span class="no-text">det finnes</span> for "exists in the world"). The pattern very often continues with <span class="no-text"><strong>som</strong></span> — "there are many <em>who</em>…". This <em>det er … som …</em> frame is one of the most frequent structures in all spoken Norwegian.</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Det er mange som sliter med lyttinga.</td><td>There are many (people) who struggle with listening.</td></tr>
+    <tr><td class="no-text">Det er noen som ringer på døra.</td><td>There's someone ringing the doorbell.</td></tr>
+    <tr><td class="no-text">Det var ingen som visste svaret.</td><td>There was no one who knew the answer.</td></tr>
+    <tr><td class="no-text">Det finnes ikke bedre kanelboller enn disse.</td><td>There are no better cinnamon buns than these.</td></tr>
+    <tr><td class="no-text">Finnes det en app for det?</td><td>Is there an app for that?</td></tr>
+    <tr><td class="no-text">Det er noe som skurrer her.</td><td>Something's off here. (lit. "there is something that grates")</td></tr>
+  </table></div>
+
+  <h3>3. Appearances: det ser ut som / det virker som</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Det ser ut som (om) det blir fint vær.</td><td>It looks like the weather will be nice.</td></tr>
+    <tr><td class="no-text">Det ser sånn ut.</td><td>Looks that way. (Common short reply.)</td></tr>
+    <tr><td class="no-text">Det virker som (om) hun er fornøyd.</td><td>It seems like she's pleased.</td></tr>
+    <tr><td class="no-text">Det virker sånn.</td><td>Seems like it.</td></tr>
+  </table></div>
+
+  <h3>4. The presentation construction</h3>
+  <p>When something <strong>new and indefinite</strong> enters the scene, Norwegian loves to open with <em>det</em> and push the real subject after the verb: <span class="no-text">Det kom en mann inn døra</span> rather than <span class="no-text">En mann kom inn døra</span>. It's the storyteller's frame — "along came a man…". The noun must be indefinite (<em>en mann</em>, never <em>mannen</em>).</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Det kom en mann inn døra.</td><td>A man came in the door.</td></tr>
+    <tr><td class="no-text">Det sitter en katt på taket.</td><td>There's a cat sitting on the roof.</td></tr>
+    <tr><td class="no-text">Det står en dame utenfor og venter.</td><td>There's a lady standing outside waiting.</td></tr>
+    <tr><td class="no-text">Det skjedde noe rart på jobben i dag.</td><td>Something strange happened at work today.</td></tr>
+    <tr><td class="no-text">Det bor over 700 000 mennesker i Oslo.</td><td>More than 700,000 people live in Oslo.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ "There is" is «det er» — never «der er»</span>
+    <p>English pulls you toward <em>der</em> ("there"): <em>«Der er mange som…»</em> ❌. In standard Bokmål the existence word is <span class="no-text">det</span>: <span class="no-text">«Det er mange som…»</span> ✅. (<span class="no-text">Der er han!</span> is fine only for literally pointing: "There he is!") And in the presentation construction, keep the noun indefinite: <em>«Det kom mannen inn døra»</em> ❌ → <span class="no-text">«Det kom en mann inn døra»</span> ✅.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">Det kommer an på.</td><td>It depends.</td><td class="sounds">de kommer AN på</td></tr>
+    <tr><td class="no-text">Det spørs.</td><td>That depends / we'll see.</td><td class="sounds">de spøsj</td></tr>
+    <tr><td class="no-text">Det tar tid.</td><td>It takes time.</td><td class="sounds">de tar tid</td></tr>
+    <tr><td class="no-text">Det gjelder å være tidlig ute.</td><td>The trick is to be out early / book early.</td><td class="sounds">de jeller å være tidli ute</td></tr>
+    <tr><td class="no-text">Det er mange som…</td><td>There are a lot of people who…</td><td class="sounds">dære mange som…</td></tr>
+    <tr><td class="no-text">Det finnes sikkert en løsning.</td><td>There's surely a solution.</td><td class="sounds">de finnes sikkert en løsning</td></tr>
+    <tr><td class="no-text">Det ser sånn ut.</td><td>Looks that way.</td><td class="sounds">de ser sånn ut</td></tr>
+    <tr><td class="no-text">Det virker som om han er sliten.</td><td>It seems like he's tired.</td><td class="sounds">de virker som om han er sjliten</td></tr>
+    <tr><td class="no-text">Det høres bra ut!</td><td>That sounds good!</td><td class="sounds">de høres bra ut</td></tr>
+    <tr><td class="no-text">Det har seg slik at…</td><td>The thing is… / It so happens that…</td><td class="sounds">de har sæ sjlik at…</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Planning a hike</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Karim:</span>
+      <span class="no">Blir det tur på søndag, eller?</span>
+      <span class="en">Is the hike happening on Sunday, or?</span></p>
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Det kommer an på været. Det ser ut som det blir regn på lørdag.</span>
+      <span class="en">It depends on the weather. It looks like there'll be rain on Saturday.</span></p>
+    <p class="line"><span class="speaker">Karim:</span>
+      <span class="no">Ja, men det virker som det klarner opp til søndag.</span>
+      <span class="en">Yes, but it seems like it's clearing up by Sunday.</span></p>
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Da satser vi på det. Det er mange som skal til Vettakollen, så det gjelder å starte tidlig.</span>
+      <span class="en">Then let's go for it. There are a lot of people heading to Vettakollen, so the trick is to start early.</span></p>
+    <p class="line"><span class="speaker">Karim:</span>
+      <span class="no">Hvor lang tid tar det opp?</span>
+      <span class="en">How long does it take to get up?</span></p>
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Det tar vel en times tid. Og det finnes en kiosk ved vannet — det er noen som selger kaffe der på søndager.</span>
+      <span class="en">It takes about an hour, I think. And there's a kiosk by the lake — there are some people who sell coffee there on Sundays.</span></p>
+    <p class="line"><span class="speaker">Karim:</span>
+      <span class="no">Det høres bra ut. Forresten, det har seg slik at broren min er på besøk — kan han bli med?</span>
+      <span class="en">That sounds good. By the way, the thing is my brother is visiting — can he come along?</span></p>
+    <p class="line"><span class="speaker">Silje:</span>
+      <span class="no">Klart det! Det er alltid plass til én til.</span>
+      <span class="en">Of course! There's always room for one more.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: «det er» sounds like "de e" — or just "dære"</span>
+    <p>This is one of the biggest listening keys in the whole course. <span class="no-text">Det</span> is always pronounced <span class="sounds">de</span> (silent t), and <span class="no-text">er</span> weakens to <span class="sounds">e</span> — so <span class="no-text">«det er»</span> becomes <span class="sounds">de e</span>, which in flowing speech fuses into one syllable: <span class="sounds">dære</span> (or just a long <span class="sounds">dæ:</span>). <span class="no-text">«Det er mange som ikke vet det»</span> → <span class="sounds">dære mange som ikke vet de</span>.</p>
+    <p>So when a sentence seems to start with a mumbled <span class="sounds">dæ/de/dære</span>, don't wait for a "real" subject — you already have it. Snap into frame-mode: <em>det er…, det var…, det blir…, det kommer…, det finnes…</em> — and listen for the <span class="no-text">som</span> that often follows: <span class="sounds">dære mange som…</span> = "there are many who…".</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Answer with the frame you heard.</strong> Det-frames make small talk effortless: <span class="no-text">«Blir det fest?» — «Det spørs.»</span> / <span class="no-text">«Regner det?» — «Ja, det ser sånn ut.»</span> / <span class="no-text">«Skal du søke?» — «Det kommer an på lønna.»</span> Echoing <em>det</em> back is the most natural reply style in Norwegian.</p>
+    <p><strong>Storytelling upgrade:</strong> next time you tell an anecdote, open with the presentation construction: <span class="no-text">«Det kom en fyr bort til meg på T-banen…»</span> ("This guy came up to me on the metro…"). It instantly signals "new character entering the story" — exactly how Norwegians narrate.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Translate: "It depends on the price."
+      <details><summary>Answer</summary><span class="no-text">Det kommer an på prisen.</span></details></li>
+    <li>Fill in <em>det er</em> or <em>det finnes</em>: «___ noen som banker på døra.» / «___ ingen enkel løsning på problemet.»
+      <details><summary>Answer</summary><span class="no-text">Det er noen som banker på døra.</span> (concrete, here and now) / <span class="no-text">Det finnes ingen enkel løsning…</span> (exists in general — <em>det er</em> would also be acceptable, but <em>finnes</em> is more natural for general existence).</details></li>
+    <li>Rewrite as a presentation construction: «En gammel dame sto utenfor døra.»
+      <details><summary>Answer</summary><span class="no-text">Det sto en gammel dame utenfor døra.</span> (Verb after <em>det</em>, indefinite subject after the verb.)</details></li>
+    <li>Spot the error: «Det sitter katten på taket.»
+      <details><summary>Answer</summary>The presentation construction requires an indefinite noun: <span class="no-text">Det sitter en katt på taket.</span> (Or drop the construction: <span class="no-text">Katten sitter på taket.</span>)</details></li>
+    <li>Translate: "It seems like there are many who agree." (enig)
+      <details><summary>Answer</summary><span class="no-text">Det virker som (om) det er mange som er enige.</span> — two det-frames stacked, completely normal in Norwegian.</details></li>
+    <li>Translate: "The thing is, it takes time." (formal opener)
+      <details><summary>Answer</summary><span class="no-text">Det har seg slik at det tar tid.</span></details></li>
+    <li>Decode the spoken sentence: <span class="sounds">«dære mange som ikke veit de»</span>
+      <details><summary>Answer</summary><span class="no-text">Det er mange som ikke vet det.</span> = There are many who don't know that. (<span class="sounds">dære</span> = det er; <span class="sounds">veit</span> = common spoken form of <em>vet</em>.)</details></li>
+    <li>Your friend asks: «Blir du med på festen?» Answer "We'll see / it depends" in two words.
+      <details><summary>Answer</summary><span class="no-text">«Det spørs.»</span> — pronounced <span class="sounds">de spøsj</span>.</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-28.html">← Lesson 28: Reflexive verbs</a>
+    <a href="../reference/spoken-norwegian.html">📖 Spoken Norwegian reference</a>
+    <a href="lesson-30.html">Next: Short answers →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

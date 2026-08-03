@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundation 4: Numbers, prices, dates &amp; phone numbers | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="foundation-03.html">← Foundation 3: Å være &amp; å ha</a>
+    <a href="foundation-05.html">Next: Building simple sentences →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a1">A1</span>
+  <h1>Foundation 4: Numbers, prices, dates &amp; phone numbers</h1>
+  <p class="lesson-intro">You can read <em>456 kroner</em> instantly. Hearing it at checkout speed is another matter entirely. This page covers the numbers themselves and — more importantly — the <strong>chunking patterns</strong> Norwegians use when saying prices, dates and phone numbers out loud.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+
+  <h3>0–20</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">null, én/ett, to, tre, fire</td><td>0, 1, 2, 3, 4 — <em>én</em> before masculine/feminine nouns, <em>ett</em> before neuter</td></tr>
+    <tr><td class="no-text">fem, seks, sju, åtte, ni, ti</td><td>5, 6, 7, 8, 9, 10 — <em>sju</em> is standard today; <em>syv</em> is the older variant, still used by many</td></tr>
+    <tr><td class="no-text">elleve, tolv, tretten, fjorten</td><td>11, 12, 13, 14</td></tr>
+    <tr><td class="no-text">femten, seksten, sytten</td><td>15, 16, 17 — <em>seksten</em> is said <span class="sounds">sæisten</span>, <em>sytten</em> is <span class="sounds">søtten</span></td></tr>
+    <tr><td class="no-text">atten, nitten, tjue</td><td>18, 19, 20 — <em>tjue</em> is standard; <em>tyve</em> is the older variant</td></tr>
+  </table></div>
+
+  <h3>Tens, and how 21+ works</h3>
+  <p>Modern Norwegian counts <strong>big unit first</strong>, exactly like English: <span class="no-text">tjueen</span> = twenty-one. This was made official in 1951, and everyone under about 70 uses it.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">ti, tjue, tretti, førti, femti</td><td>10, 20, 30, 40, 50</td></tr>
+    <tr><td class="no-text">seksti, sytti, åtti, nitti</td><td>60, 70, 80, 90 — <em>sytti</em> = <span class="sounds">søtti</span></td></tr>
+    <tr><td class="no-text">tjueen, tjueto, tjuetre</td><td>21, 22, 23 — written as one word, no "and"</td></tr>
+    <tr><td class="no-text">trettifem, førtiåtte, sekstini</td><td>35, 48, 69</td></tr>
+    <tr><td class="no-text">nittini</td><td>99</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The old counting system — you WILL hear it</span>
+    <p>Before 1951, Norwegian counted units first and joined them with <em>og</em> ("and"), like German: <span class="no-text">enogtyve</span> = "one-and-twenty" = 21. Many Norwegians over 70 still count this way, and so do some tradespeople, auctioneers and — crucially — plenty of people reading out prices and phone numbers.</p>
+    <div class="table-wrap"><table>
+      <tr><th>Norwegian</th><th>English</th></tr>
+      <tr><td class="no-text">enogtyve — modern: tjueen</td><td>21</td></tr>
+      <tr><td class="no-text">femogtredve — modern: trettifem</td><td>35</td></tr>
+      <tr><td class="no-text">toogfemti — modern: femtito</td><td>52</td></tr>
+      <tr><td class="no-text">niognitti — modern: nittini</td><td>99</td></tr>
+    </table></div>
+    <p>The listening danger is the reversal: hearing <span class="sounds">to-og-femti</span> and writing 25 instead of 52. The rule to internalise: <strong>if you hear <em>og</em> inside a number, the units came first — flip it.</strong> You never need to produce this form yourself, but you must decode it.</p>
+  </div>
+
+  <h3>Hundreds, thousands and beyond</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">hundre, to hundre, tre hundre</td><td>100, 200, 300 — no "en" before <em>hundre</em>: it's just <em>hundre</em>, not «en hundre»</td></tr>
+    <tr><td class="no-text">hundre og femti</td><td>150 — <em>og</em> links the hundreds to the rest</td></tr>
+    <tr><td class="no-text">to hundre og trettifem</td><td>235</td></tr>
+    <tr><td class="no-text">tusen, to tusen, ti tusen</td><td>1 000, 2 000, 10 000</td></tr>
+    <tr><td class="no-text">tusen fem hundre / femten hundre</td><td>1 500 — both are used; the second is common for prices and years</td></tr>
+    <tr><td class="no-text">en million, en milliard</td><td>1 000 000; 1 000 000 000 (a billion) — note the false friend</td></tr>
+    <tr><td class="no-text">et halvt, en tredjedel, en kvart</td><td>a half, a third, a quarter</td></tr>
+  </table></div>
+
+  <h3>Ordinals — you need these for dates</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">første, andre, tredje, fjerde</td><td>1st, 2nd, 3rd, 4th — the four irregular ones</td></tr>
+    <tr><td class="no-text">femte, sjette, sjuende, åttende</td><td>5th, 6th, 7th, 8th</td></tr>
+    <tr><td class="no-text">niende, tiende, ellevte, tolvte</td><td>9th, 10th, 11th, 12th</td></tr>
+    <tr><td class="no-text">trettende, fjortende, femtende</td><td>13th, 14th, 15th</td></tr>
+    <tr><td class="no-text">sekstende, syttende, attende, nittende</td><td>16th, 17th, 18th, 19th</td></tr>
+    <tr><td class="no-text">tjuende, tjueførste, tjueandre</td><td>20th, 21st, 22nd</td></tr>
+    <tr><td class="no-text">trettiende, trettiførste</td><td>30th, 31st</td></tr>
+  </table></div>
+  <p>From 5th onwards the pattern is regular: add <strong>-ende</strong> (or <strong>-de/-te</strong> on shorter stems). Written with a full stop: <span class="no-text">1. mai, 17. mai, 24. desember</span> — the dot <em>is</em> the ordinal marker, so it's read as "første", "syttende", "tjuefjerde".</p>
+
+  <h3>Dates</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">17. mai = syttende mai</td><td>17 May (Constitution Day) — day before month, always</td></tr>
+    <tr><td class="no-text">1. januar = første januar</td><td>1 January</td></tr>
+    <tr><td class="no-text">24. desember = tjuefjerde desember</td><td>24 December</td></tr>
+    <tr><td class="no-text">Jeg er født 3. mars 1990.</td><td>I was born on 3 March 1990. — no preposition before the date</td></tr>
+    <tr><td class="no-text">Vi møtes den 12.</td><td>We're meeting on the 12th.</td></tr>
+    <tr><td class="no-text">02.08.2026 = andre august</td><td>2 August 2026 — Norway writes day.month.year, never month/day</td></tr>
+    <tr><td class="no-text">mandag, tirsdag, onsdag, torsdag</td><td>Monday, Tuesday, Wednesday, Thursday — lowercase, always</td></tr>
+    <tr><td class="no-text">fredag, lørdag, søndag</td><td>Friday, Saturday, Sunday</td></tr>
+  </table></div>
+
+  <h3>Years</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">1990 = nitten nitti</td><td>said as two pairs, like English "nineteen ninety"</td></tr>
+    <tr><td class="no-text">1814 = atten fjorten</td><td>1814 (the constitution year every Norwegian knows)</td></tr>
+    <tr><td class="no-text">2000 = to tusen</td><td>the year 2000</td></tr>
+    <tr><td class="no-text">2026 = to tusen og tjueseks</td><td>2026 — post-2000 years keep <em>to tusen og…</em>, not «tjue tjueseks»</td></tr>
+    <tr><td class="no-text">i 2026 / i fjor / i år</td><td>in 2026 / last year / this year</td></tr>
+    <tr><td class="no-text">på 90-tallet</td><td>in the 90s — <span class="sounds">på nitti-tallet</span></td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">én / ett</td><td>one</td><td class="sounds">en / ett</td></tr>
+    <tr><td class="no-text">to</td><td>two</td><td class="sounds">too</td></tr>
+    <tr><td class="no-text">sju (syv)</td><td>seven</td><td class="sounds">shu (syv)</td></tr>
+    <tr><td class="no-text">seksten</td><td>sixteen</td><td class="sounds">sæisten (no "k"!)</td></tr>
+    <tr><td class="no-text">sytten</td><td>seventeen</td><td class="sounds">søtten</td></tr>
+    <tr><td class="no-text">tjue</td><td>twenty</td><td class="sounds">çue</td></tr>
+    <tr><td class="no-text">tjueen</td><td>twenty-one</td><td class="sounds">çue-en</td></tr>
+    <tr><td class="no-text">tretti</td><td>thirty</td><td class="sounds">tretti</td></tr>
+    <tr><td class="no-text">førti</td><td>forty</td><td class="sounds">førti</td></tr>
+    <tr><td class="no-text">sytti</td><td>seventy</td><td class="sounds">søtti</td></tr>
+    <tr><td class="no-text">hundre</td><td>hundred</td><td class="sounds">hundre</td></tr>
+    <tr><td class="no-text">tusen</td><td>thousand</td><td class="sounds">tusen</td></tr>
+    <tr><td class="no-text">hundre og femti kroner</td><td>150 kroner</td><td class="sounds">hundreåfemti kroner</td></tr>
+    <tr><td class="no-text">to hundre og nittini</td><td>299</td><td class="sounds">tohundreånittini</td></tr>
+    <tr><td class="no-text">kroner / kr</td><td>kroner (currency)</td><td class="sounds">kroner / kroner</td></tr>
+    <tr><td class="no-text">øre</td><td>øre (1/100 krone, rarely used now)</td><td class="sounds">øre</td></tr>
+    <tr><td class="no-text">Hva koster det?</td><td>What does it cost?</td><td class="sounds">va koster de?</td></tr>
+    <tr><td class="no-text">Hvor mye blir det?</td><td>How much will that be?</td><td class="sounds">vor mye blir de?</td></tr>
+    <tr><td class="no-text">Det blir 349 kroner.</td><td>That'll be 349 kroner.</td><td class="sounds">de blir trehundreåførtini kroner</td></tr>
+    <tr><td class="no-text">Det er for dyrt.</td><td>That's too expensive.</td><td class="sounds">de e for dyrt</td></tr>
+    <tr><td class="no-text">billig / dyr</td><td>cheap / expensive</td><td class="sounds">billi / dyr</td></tr>
+    <tr><td class="no-text">på tilbud</td><td>on sale / on offer</td><td class="sounds">på til-bu</td></tr>
+    <tr><td class="no-text">Kan jeg betale med kort?</td><td>Can I pay by card?</td><td class="sounds">kan jæ be-tale me kort?</td></tr>
+    <tr><td class="no-text">Vil du ha kvittering?</td><td>Do you want a receipt?</td><td class="sounds">vil du ha kvitte-ring?</td></tr>
+    <tr><td class="no-text">Hva er telefonnummeret ditt?</td><td>What's your phone number?</td><td class="sounds">va e tele-fon-nummere ditt?</td></tr>
+    <tr><td class="no-text">Hvilken dato er det i dag?</td><td>What's today's date?</td><td class="sounds">vilken da-to e de i dag?</td></tr>
+    <tr><td class="no-text">syttende mai</td><td>17 May</td><td class="sounds">søttende mai</td></tr>
+    <tr><td class="no-text">Når er du født?</td><td>When were you born?</td><td class="sounds">når e du født?</td></tr>
+    <tr><td class="no-text">i fjor / i år / neste år</td><td>last year / this year / next year</td><td class="sounds">i fjor / i år / neste år</td></tr>
+    <tr><td class="no-text">et halvt kilo</td><td>half a kilo</td><td class="sounds">et halt kilo</td></tr>
+    <tr><td class="no-text">tjuefire timer</td><td>24 hours</td><td class="sounds">çuefire timer</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: At the till, then swapping numbers</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Kassa:</span>
+      <span class="no">Hei! Det blir tre hundre og førtini kroner.</span>
+      <span class="en">Hi! That'll be 349 kroner.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Unnskyld, hvor mye sa du?</span>
+      <span class="en">Sorry, how much did you say?</span></p>
+    <p class="line"><span class="speaker">Kassa:</span>
+      <span class="no">Tre hundre og førtini. Kortet virker ikke — vil du prøve igjen?</span>
+      <span class="en">Three hundred and forty-nine. The card isn't working — do you want to try again?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja. Der, ja. Er det billigere med medlemskort?</span>
+      <span class="en">Yes. There we go. Is it cheaper with a membership card?</span></p>
+    <p class="line"><span class="speaker">Kassa:</span>
+      <span class="no">Ja, da blir det to hundre og nittini. Har du telefonnummeret ditt?</span>
+      <span class="en">Yes, then it comes to 299. Do you have your phone number?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Nittifem, tolv, trettifire, femtiseks.</span>
+      <span class="en">95 12 34 56.</span></p>
+    <p class="line"><span class="speaker">Kassa:</span>
+      <span class="no">Takk. Og fødselsdato?</span>
+      <span class="en">Thanks. And date of birth?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Tredje mars nitten nitti.</span>
+      <span class="en">3 March 1990.</span></p>
+    <p class="line"><span class="speaker">Kassa:</span>
+      <span class="no">Perfekt. Vil du ha kvittering?</span>
+      <span class="en">Perfect. Would you like a receipt?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Nei takk. Ha en fin dag!</span>
+      <span class="en">No thanks. Have a nice day!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: phone numbers come in PAIRS</span>
+    <p>This is the classic ambush. A Norwegian mobile number has eight digits, and it is <strong>never</strong> read digit by digit. It is read as <strong>four two-digit numbers</strong>:</p>
+    <p><span class="no-text">95 12 34 56</span> → <span class="sounds">nittifem — tolv — trettifire — femtiseks</span><br>
+    <span class="no-text">40 55 08 91</span> → <span class="sounds">førti — femtifem — null åtte — nittien</span><br>
+    <span class="no-text">22 86 10 00</span> → <span class="sounds">tjueto — åttiseks — ti — null null</span> (landline, also pairs)</p>
+    <p>So when someone gives you a number, you are not listening for eight digits — you are listening for <strong>four chunks</strong>, and each chunk can be any number from 0 to 99. A digit pair starting with zero is read as "null" plus the digit (<em>08</em> = <span class="sounds">null åtte</span>), and a double zero is <span class="sounds">null null</span>.</p>
+    <p>The practical fix: draw four boxes before they start speaking, and fill one box per chunk. Trying to transcribe digit-by-digit guarantees you fall behind on chunk two.</p>
+    <p><strong>Prices fuse too.</strong> Written <em>hundre og femti kroner</em>, spoken as one word: <span class="sounds">hundreåfemti</span>. The <em>og</em> reduces to a bare <span class="sounds">å</span> and glues the parts together. At checkout speed, <em>349</em> is <span class="sounds">trehundreåførtini</span> — one long word, roughly 0.6 seconds. Do not wait for gaps; there are none. Instead, listen for the <strong>last</strong> element, which is where the meaningful variation usually is, and for the shape of the beginning (<em>tre-hundre…</em>) to fix the magnitude.</p>
+    <p><strong>Watch out for <em>og</em> in two different jobs.</strong> In <em>hundre og femti</em> (150) it links hundreds to tens — normal, modern. In <em>enogtyve</em> (21) it links units to tens — old-style, and reversed. Position tells you which: <em>og</em> right after <em>hundre</em>/<em>tusen</em> is the modern linker; <em>og</em> sandwiched between two small numbers means flip them.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Practise receiving, not producing.</strong> You can already say numbers slowly; the gap is hearing them fast. Use a Norwegian radio or podcast and just write down every number you catch — no comprehension of the rest required. Ten minutes a day for two weeks does more than any drill.</p>
+    <p><strong>Have the escape phrases ready.</strong> <span class="no-text">Kan du gjenta det?</span> ("Can you repeat that?"), <span class="no-text">Hvor mye sa du?</span> ("How much did you say?"), <span class="no-text">Kan du si det sakte?</span> ("Can you say it slowly?"). At a till you can also just look at the display — but say the phrase anyway, for the practice.</p>
+    <p><strong>Prices are mostly predictable.</strong> Norwegian shop prices cluster on -9 endings (<em>49, 99, 149, 299</em>). If you catch the hundreds and hear something ending in <span class="sounds">-ni</span>, you can usually reconstruct the rest.</p>
+    <p><strong>Two number words that look nothing like they sound:</strong> <span class="no-text">seksten</span> (16) = <span class="sounds">sæisten</span> — the k is silent, so it doesn't rhyme with <em>seks</em>. And <span class="no-text">sytten/sytti</span> (17/70) = <span class="sounds">søtten/søtti</span> with an ø-sound. Learners routinely mishear 16 as 6 and 70 as 7.</p>
+    <p><strong>Norwegian punctuates numbers the other way round:</strong> <em>1 000,50</em> — space (or dot) for thousands, comma for decimals. Read aloud as <span class="no-text">tusen komma femti</span>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Write in Norwegian: 47, 82, 156, 1 300.
+      <details><summary>Answer</summary><span class="no-text">førtisju, åttito, hundre og femtiseks, tretten hundre</span> (or <span class="no-text">tusen tre hundre</span>).</details></li>
+    <li>An older neighbour says her flat number is <span class="sounds">femogtredve</span>. Which number is it, and what's the modern form?
+      <details><summary>Answer</summary>35. Old style puts the units first and joins with <em>og</em>: <em>fem-og-tredve</em> = "five and thirty". Modern: <span class="no-text">trettifem</span>.</details></li>
+    <li>You hear <span class="sounds">førtiåtte — null seks — nittitre — tjueto</span>. Write the phone number.
+      <details><summary>Answer</summary><span class="no-text">48 06 93 22</span> — four pairs, and <em>null seks</em> is the pair 06.</details></li>
+    <li>Say the date 17 May 1814 in Norwegian.
+      <details><summary>Answer</summary><span class="no-text">syttende mai atten fjorten</span> = "the seventeenth of May, eighteen fourteen". Note the ordinal (<em>syttende</em>, not <em>sytten</em>) and the year read as two pairs.</details></li>
+    <li>Translate: "That's too expensive. Is it on sale?"
+      <details><summary>Answer</summary><span class="no-text">Det er for dyrt. Er det på tilbud?</span> Spoken: <span class="sounds">de e for dyrt. e de på til-bu?</span></details></li>
+    <li>The cashier says <span class="sounds">de blir tohundreåførtini</span>. How much is it, and how would you write it?
+      <details><summary>Answer</summary>249 kroner. Written out: <span class="no-text">Det blir to hundre og førtini kroner.</span> The fused <span class="sounds">-å-</span> is <em>og</em>, linking the hundreds to the tens.</details></li>
+    <li>Give the ordinals for 1st, 2nd, 3rd, 4th and 20th.
+      <details><summary>Answer</summary><span class="no-text">første, andre, tredje, fjerde, tjuende</span>. The first four are irregular and must be memorised; from 5th on, the pattern is regular.</details></li>
+    <li>Translate: "I was born on 24 December 1988, and I've lived here since 2021."
+      <details><summary>Answer</summary><span class="no-text">Jeg er født tjuefjerde desember nitten åttiåtte, og jeg har bodd her siden to tusen og tjueen.</span> Note: no preposition before the date, and post-2000 years use <em>to tusen og…</em>.</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="foundation-03.html">← Foundation 3: Å være &amp; å ha</a>
+    <a href="foundation-05.html">Next: Building simple sentences →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

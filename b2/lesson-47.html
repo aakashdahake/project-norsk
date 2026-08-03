@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 47: Understanding fast conversation | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-46.html">← Lesson 46: Debate &amp; argumentation</a>
+    <a href="lesson-48.html">Next: Dialect survival kit →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b2">B2</span>
+  <h1>Lesson 47: Understanding fast conversation</h1>
+  <p class="lesson-intro">The capstone listening lesson. You can read Norwegian; the reason you still lose the thread at speed is that spoken Norwegian is <strong>systematically different</strong> from the page — words shrink, merge and arrive in chunks. Once you know the system, fast speech stops being noise.</p>
+</header>
+
+<section>
+  <h2>Grammar focus: what actually happens at full speed</h2>
+  <p>Fast Norwegian isn't careless Norwegian — it follows rules. Four processes do almost all the damage:</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Process</th><th>What happens</th><th>Example (written → heard)</th></tr>
+    <tr><td><strong>Reduction</strong></td><td>Unstressed words shrink to almost nothing.</td><td><span class="no-text">Jeg skal bare hente det</span> → <span class="sounds">jæ ska bare hente de</span></td></tr>
+    <tr><td><strong>Assimilation</strong></td><td>Neighbouring sounds merge across word boundaries.</td><td><span class="no-text">Har du sett den?</span> → <span class="sounds">ha'ru sett'n?</span></td></tr>
+    <tr><td><strong>Cliticization</strong></td><td>Small words glue onto the previous word: <em>ikke</em> → <span class="sounds">'ke</span>, <em>du</em> → <span class="sounds">'u / 'ru</span>, <em>det/den</em> → <span class="sounds">'e / 'n</span>.</td><td><span class="no-text">Kommer du?</span> → <span class="sounds">kommer'u?</span></td></tr>
+    <tr><td><strong>Chunking</strong></td><td>Fixed phrases are stored and spoken as <em>one unit</em>, not word by word.</td><td><span class="no-text">Det var ikke så farlig</span> → <span class="sounds">de va'kke så fali</span> (one burst)</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The core insight: Norwegians speak in chunks, not words</span>
+    <p>You are trying to catch every word; native speakers don't even <em>say</em> every word. Phrases like <span class="no-text">ikke sant, det går bra, vet du hva, det var det</span> arrive as single melodic units — <span class="sounds">'ke sant, de går bra, vettu va, de va de</span>. Stop decoding word-by-word and start recognizing <strong>whole chunks</strong>, the way you recognize "gonna" and "dunno" in English without thinking.</p>
+  </div>
+
+  <h3>The four survival strategies</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Strategy</th><th>How it works</th><th>English parallel</th></tr>
+    <tr><td><strong>1. Ride the stressed words</strong></td><td>Content words (nouns, main verbs, adjectives) keep their full form and stress; the glue (<em>det, at, som, har, jeg</em>) is compressed. <span class="sounds">jæ-ha'kke-TID-i-MORRA</span> → you only need <strong>TID</strong> and <strong>MORRA</strong>.</td><td>"I HAVEN'T got TIME toMORROW" — you'd catch it from the caps alone.</td></tr>
+    <tr><td><strong>2. Anchor on the verb</strong></td><td>V2 word order means the verb arrives as the <em>second element</em> — early. Catch the verb and you know the sentence's skeleton before it's finished.</td><td>Hear <span class="sounds">i går KJØPTE…</span> and you already expect who + what.</td></tr>
+    <tr><td><strong>3. Don't translate particles live</strong></td><td><span class="no-text">jo, da, vel, nok, altså</span> carry <em>attitude</em>, not content. Trying to translate them in real time is how you lose the next clause. Let them wash past; the meaning survives without them.</td><td>Like "y'know", "right", "I mean" — you never consciously process those.</td></tr>
+    <tr><td><strong>4. Predict from chunks</strong></td><td>Fixed phrases are predictable: after <span class="sounds">de va'kke så…</span> your brain should already have queued <em>farlig/lett/mye</em>. Prediction is what natives do — it's why they can "hear" words that were barely pronounced.</td><td>"See you la—" — you don't need the "-ter".</td></tr>
+  </table></div>
+
+  <h3>Written vs. heard: 15 everyday sentences</h3>
+  <p>Read the left column, then say the right column out loud. This is standard relaxed Oslo speech, not sloppy speech.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Written Norwegian</th><th>🔊 What you actually hear</th><th>English</th></tr>
+    <tr><td class="no-text">Det er ikke så farlig.</td><td class="sounds">de æ'kke så fali</td><td>It doesn't matter. / No big deal.</td></tr>
+    <tr><td class="no-text">Kommer du?</td><td class="sounds">kommer'u?</td><td>Are you coming?</td></tr>
+    <tr><td class="no-text">Hva sa du?</td><td class="sounds">va sa'ru?</td><td>What did you say?</td></tr>
+    <tr><td class="no-text">Jeg vet ikke.</td><td class="sounds">jæ ve'kke / vet'ke</td><td>I don't know.</td></tr>
+    <tr><td class="no-text">Har du sett den?</td><td class="sounds">ha'ru sett'n?</td><td>Have you seen it?</td></tr>
+    <tr><td class="no-text">Jeg har ikke tid.</td><td class="sounds">jæ ha'kke tid</td><td>I don't have time.</td></tr>
+    <tr><td class="no-text">Vil du ha noe?</td><td class="sounds">vi'ru ha no?</td><td>Do you want anything?</td></tr>
+    <tr><td class="no-text">Hva er det?</td><td class="sounds">va æ're?</td><td>What is it?</td></tr>
+    <tr><td class="no-text">Ikke sant?</td><td class="sounds">'ke sant?</td><td>Right? / I know, right?</td></tr>
+    <tr><td class="no-text">Vet du hva?</td><td class="sounds">vettu va?</td><td>You know what?</td></tr>
+    <tr><td class="no-text">Ta det med ro.</td><td class="sounds">ta're me ro</td><td>Take it easy.</td></tr>
+    <tr><td class="no-text">Jeg orker ikke.</td><td class="sounds">jæ orke'kke</td><td>I can't be bothered / can't face it.</td></tr>
+    <tr><td class="no-text">Har du det bra?</td><td class="sounds">ha'ru're bra?</td><td>Are you doing okay?</td></tr>
+    <tr><td class="no-text">Skal vi dra, eller?</td><td class="sounds">ska vi dra, eller?</td><td>Shall we go, or…?</td></tr>
+    <tr><td class="no-text">Det tror jeg ikke.</td><td class="sounds">de tror jæ'kke</td><td>I don't think so.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <p>High-frequency conversational glue — the phrases that arrive as single chunks in fast speech.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">Det var det.</td><td>That's that. / Done.</td><td class="sounds">de va re</td></tr>
+    <tr><td class="no-text">Det går bra.</td><td>It's fine / no worries.</td><td class="sounds">de går bra</td></tr>
+    <tr><td class="no-text">Det er greit.</td><td>That's okay / fine.</td><td class="sounds">de æ greit</td></tr>
+    <tr><td class="no-text">Skjønner du?</td><td>You see? / Get it?</td><td class="sounds">sjønner'u?</td></tr>
+    <tr><td class="no-text">Jeg skjønner ikke.</td><td>I don't get it.</td><td class="sounds">jæ sjønner'ke</td></tr>
+    <tr><td class="no-text">Hva mener du?</td><td>What do you mean?</td><td class="sounds">va mener'u?</td></tr>
+    <tr><td class="no-text">Kan du si det en gang til?</td><td>Can you say that again?</td><td class="sounds">kan'u si de en gang te?</td></tr>
+    <tr><td class="no-text">Kan du snakke litt saktere?</td><td>Can you speak a bit slower?</td><td class="sounds">kan'u snakke litt saktere?</td></tr>
+    <tr><td class="no-text">Skulle bare mangle!</td><td>Of course! / The least one could do!</td><td class="sounds">skulle bare mangle</td></tr>
+    <tr><td class="no-text">Det kommer an på.</td><td>It depends.</td><td class="sounds">de kommer an på</td></tr>
+    <tr><td class="no-text">i hvert fall</td><td>at least / anyway</td><td class="sounds">i vert fall / i-verfall</td></tr>
+    <tr><td class="no-text">med en gang</td><td>right away</td><td class="sounds">me en gang / me'n gang</td></tr>
+    <tr><td class="no-text">Er det sant?</td><td>Really? / Is that true?</td><td class="sounds">æ're sant?</td></tr>
+    <tr><td class="no-text">Nei, altså…</td><td>Well, I mean… (hedging)</td><td class="sounds">næi, asså…</td></tr>
+    <tr><td class="no-text">Sånn, ja!</td><td>There we go! / Like that, yes!</td><td class="sounds">sånn, ja</td></tr>
+    <tr><td class="no-text">Hva skjer'a?</td><td>What's up? (very casual)</td><td class="sounds">va sjer'a?</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: same conversation, twice</h2>
+  <p>First: the conversation as it would be <strong>written</strong>. Then: the <strong>same conversation</strong> as your ears will actually receive it in an Oslo kitchen. Read the written version, then read the heard version out loud at speed.</p>
+
+  <h3>Version 1 — as written</h3>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Har du husket å bestille bord til i morgen?</span>
+      <span class="en">Did you remember to book a table for tomorrow?</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Nei, det har jeg ikke rukket. Jeg gjør det nå.</span>
+      <span class="en">No, I haven't had time. I'll do it now.</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Det er ikke så farlig, altså. Vi kan bare lage noe hjemme.</span>
+      <span class="en">It's really not a big deal. We can just make something at home.</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Er du sikker? Du sa jo at du ville ut.</span>
+      <span class="en">Are you sure? You did say you wanted to go out.</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Jeg vet ikke helt. Jeg orker ikke å stresse med det.</span>
+      <span class="en">I'm not really sure. I can't be bothered to stress about it.</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Vet du hva? Vi tar det hjemme i morgen, og så går vi ut på lørdag.</span>
+      <span class="en">You know what? We'll do it at home tomorrow, and then we'll go out on Saturday.</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no">Det høres bra ut. Da sier vi det!</span>
+      <span class="en">That sounds good. Then it's settled!</span></p>
+  </div>
+
+  <h3>Version 2 — what you actually hear</h3>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no sounds">ha'ru huska å bestille bor te i morra?</span>
+      <span class="en">(husket → huska; du → 'ru; i morgen → i morra)</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no sounds">næi, de ha'kke jæ rukket. jæ jør're nå.</span>
+      <span class="en">(har ikke → ha'kke; gjør det → jør're)</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no sounds">de æ'kke så fali, asså. vi kan bare lage no hjemme.</span>
+      <span class="en">(er ikke → æ'kke; farlig → fali; altså → asså; noe → no)</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no sounds">æ'ru sikker? du sa jo a'ru ville ut.</span>
+      <span class="en">(er du → æ'ru; at du → a'ru)</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no sounds">jæ ve'kke helt. jæ orke'kke å stresse me're.</span>
+      <span class="en">(vet ikke → ve'kke; orker ikke → orke'kke; med det → me're)</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no sounds">vettu va? vi tar're hjemme i morra, å så går vi ut på lørda.</span>
+      <span class="en">(vet du hva → vettu va; tar det → tar're; lørdag → lørda)</span></p>
+    <p class="line"><span class="speaker">Ida:</span>
+      <span class="no sounds">de høres bra ut. da sier vi de!</span>
+      <span class="en">(det → de throughout — the t is always silent)</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: shadowing — the single best listening exercise</span>
+    <p><strong>Shadowing</strong> means repeating what a speaker says <em>while they're still saying it</em>, half a second behind, like a simultaneous interpreter of the same language. It forces your ears and mouth onto the real sound-shapes of Norwegian instead of the spellings.</p>
+    <p><strong>Step by step:</strong></p>
+    <p>1. Pick 30–60 seconds of clear natural speech (an NRK series scene, a calm podcast).<br>
+    2. Listen once with Norwegian subtitles. Understand it fully.<br>
+    3. Play it again and <strong>speak along</strong>, mumbling right behind the voice. Don't stop when you stumble — stay glued to the audio.<br>
+    4. Repeat the same clip 4–5 times. By round three you'll notice which syllables the speaker <em>actually</em> pronounces and which they swallow.<br>
+    5. Final round: shadow without subtitles.</p>
+    <p>Ten minutes a day of this beats an hour of passive listening. Your brain can only recognize at speed what your mouth can produce at speed.</p>
+    <p><strong>Practice sources, in order of difficulty:</strong> NRK TV drama with Norwegian subtitles → the same episodes <em>without</em> subtitles → Norwegian podcasts at natural speed (interview shows are easier than banter between friends) → radio phone-ins, where you get real dialects and real speed.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Accept 80%.</strong> Natives don't hear every word either — they reconstruct from stressed words plus context. The moment you stop to decode a missed word, you lose the next whole sentence. Let it go; the conversation will usually repair itself.</p>
+    <p><strong>Chunk collecting:</strong> every time a phrase surprises your ears (<span class="sounds">de va're</span> for <span class="no-text">det var det</span>), write it down in its <em>heard</em> form. A personal list of 100 heard-chunks will do more for your listening than any textbook.</p>
+    <p><strong>Full reference:</strong> the complete written-vs-spoken system — silent letters, reductions, cliticization — is collected in <a href="../reference/spoken-norwegian.html">📖 the Spoken Norwegian reference page</a>. Keep it open while you shadow.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Decode the heard form: <span class="sounds">ha'ru're bra, eller?</span>
+      <details><summary>Answer</summary><span class="no-text">Har du det bra, eller?</span> — "Are you doing okay, or…?" (<em>har du</em> → <span class="sounds">ha'ru</span>, <em>det</em> → <span class="sounds">'re</span>.)</details></li>
+    <li>Decode: <span class="sounds">jæ ha'kke sett'n på lenge.</span>
+      <details><summary>Answer</summary><span class="no-text">Jeg har ikke sett den/ham på lenge.</span> — "I haven't seen it/him in a long time." (<span class="sounds">'n</span> can be <em>den</em> or <em>ham/han</em>.)</details></li>
+    <li>Decode: <span class="sounds">vi'ru bli me på kino i morra?</span>
+      <details><summary>Answer</summary><span class="no-text">Vil du bli med på kino i morgen?</span> — "Do you want to come along to the cinema tomorrow?"</details></li>
+    <li>Write the heard form of: <span class="no-text">Det er ikke det jeg mener.</span>
+      <details><summary>Answer</summary><span class="sounds">de æ'kke de jæ mener</span> — "That's not what I mean." Both <em>det</em>s lose their t; <em>er ikke</em> fuses to <span class="sounds">æ'kke</span>.</details></li>
+    <li>Write the heard form of: <span class="no-text">Kan du ikke bare spørre henne?</span>
+      <details><summary>Answer</summary><span class="sounds">kan'u'kke bare spørre'a?</span> — "Can't you just ask her?" (<em>henne</em> reduces to <span class="sounds">'a</span> in Oslo speech: <span class="sounds">spørre'a</span>.)</details></li>
+    <li>In the sentence <span class="sounds">i går KJØPTE broren min ny BIL</span>, which strategy tells you who did what before the sentence ends?
+      <details><summary>Answer</summary>Strategy 2 — anchor on the verb. V2 puts <span class="no-text">kjøpte</span> right after <span class="no-text">i går</span>, so the moment you hear it you know the frame: [time] [bought] [someone] [something]. The stressed words <em>kjøpte</em> and <em>bil</em> (strategy 1) fill in the rest.</details></li>
+    <li>You hear: <span class="no-text">«Det var jo ikke akkurat billig, da.»</span> What do <em>jo</em> and <em>da</em> add — and should you translate them while listening?
+      <details><summary>Answer</summary><em>Jo</em> = "as we both know", <em>da</em> softens/rounds off the remark: "Well, it wasn't exactly cheap, you know." But no — strategy 3: don't translate them live. The content is <span class="no-text">ikke akkurat billig</span>; the particles only add flavour.</details></li>
+    <li>Plan your first shadowing session: which clip length, how many repetitions, subtitles when?
+      <details><summary>Answer</summary>30–60 seconds; 4–5 repetitions of the <em>same</em> clip; Norwegian subtitles for the first listen and first shadow rounds, then off for the final round. Same clip again tomorrow is even better.</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../reference/spoken-norwegian.html">📖 Spoken Norwegian reference</a>
+    <a href="lesson-48.html">Next: Dialect survival kit →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

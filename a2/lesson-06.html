@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6: Plurals &amp; double definiteness | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-05.html">← Lesson 5: Noun genders</a>
+    <a href="lesson-07.html">Next: Adjective agreement →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a2">A2</span>
+  <h1>Lesson 6: Plurals &amp; double definiteness</h1>
+  <p class="lesson-intro">Plurals are mostly <span class="no-text">-er</span> and definite plurals <span class="no-text">-ene</span> — but the everyday irregulars (<span class="no-text">barna, mennene, bøkene</span>) matter most for listening. Then comes the very Norwegian habit of saying "the" twice: <span class="no-text">den store bilen</span>.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>The regular pattern: indefinite plural <span class="no-text">-er</span>, definite plural <span class="no-text">-ene</span>. One big exception: <strong>one-syllable neuter nouns take no ending</strong> in the indefinite plural (<span class="no-text">et hus → mange hus</span>).</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Singular</th><th>Definite sg</th><th>Plural</th><th>Definite pl</th><th>English</th></tr>
+    <tr><td class="no-text">en bil</td><td class="no-text">bilen</td><td class="no-text">biler</td><td class="no-text">bilene</td><td>car(s)</td></tr>
+    <tr><td class="no-text">ei jente</td><td class="no-text">jenta</td><td class="no-text">jenter</td><td class="no-text">jentene</td><td>girl(s)</td></tr>
+    <tr><td class="no-text">et eple</td><td class="no-text">eplet</td><td class="no-text">epler</td><td class="no-text">eplene</td><td>apple(s)</td></tr>
+    <tr><td class="no-text">et hus</td><td class="no-text">huset</td><td class="no-text">hus</td><td class="no-text">husene</td><td>house(s)</td></tr>
+    <tr><td class="no-text">en lærer</td><td class="no-text">læreren</td><td class="no-text">lærere</td><td class="no-text">lærerne</td><td>teacher(s)</td></tr>
+  </table></div>
+
+  <h3>The irregular plurals you actually hear every day</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Singular</th><th>Plural</th><th>Definite pl</th><th>English</th></tr>
+    <tr><td class="no-text">et barn</td><td class="no-text">barn</td><td class="no-text">barna</td><td>child → children → the children</td></tr>
+    <tr><td class="no-text">en mann</td><td class="no-text">menn</td><td class="no-text">mennene</td><td>man → men → the men</td></tr>
+    <tr><td class="no-text">ei bok</td><td class="no-text">bøker</td><td class="no-text">bøkene</td><td>book → books → the books</td></tr>
+    <tr><td class="no-text">ei hånd</td><td class="no-text">hender</td><td class="no-text">hendene</td><td>hand → hands → the hands</td></tr>
+    <tr><td class="no-text">en fot</td><td class="no-text">føtter</td><td class="no-text">føttene</td><td>foot → feet → the feet</td></tr>
+    <tr><td class="no-text">en bror</td><td class="no-text">brødre</td><td class="no-text">brødrene</td><td>brother → brothers</td></tr>
+    <tr><td class="no-text">en far</td><td class="no-text">fedre</td><td class="no-text">fedrene</td><td>father → fathers</td></tr>
+    <tr><td class="no-text">ei mor</td><td class="no-text">mødre</td><td class="no-text">mødrene</td><td>mother → mothers</td></tr>
+    <tr><td class="no-text">et tre</td><td class="no-text">trær</td><td class="no-text">trærne</td><td>tree → trees → the trees</td></tr>
+    <tr><td class="no-text">et øye</td><td class="no-text">øyne</td><td class="no-text">øynene</td><td>eye → eyes → the eyes</td></tr>
+    <tr><td class="no-text">ei natt</td><td class="no-text">netter</td><td class="no-text">nettene</td><td>night → nights → the nights</td></tr>
+  </table></div>
+  <p>Notice the familiar vowel shifts from English: <em>mann–menn</em> (man–men), <em>fot–føtter</em> (foot–feet). And <span class="no-text">barna</span> — "the children" — is one of the most frequent words in Norwegian daily life.</p>
+
+  <h3>Double definiteness: saying "the" twice</h3>
+  <p>When an adjective comes before a definite noun, Norwegian marks "the" <strong>both</strong> in front (<span class="no-text">den/det/de</span>) <strong>and</strong> on the noun (<span class="no-text">-en/-a/-et/-ene</span>):</p>
+  <div class="table-wrap"><table>
+    <tr><th>Gender / number</th><th>Norwegian</th><th>English</th></tr>
+    <tr><td>Masculine</td><td class="no-text">den store bilen</td><td>the big car</td></tr>
+    <tr><td>Feminine</td><td class="no-text">den gamle hytta</td><td>the old cabin</td></tr>
+    <tr><td>Neuter</td><td class="no-text">det gamle huset</td><td>the old house</td></tr>
+    <tr><td>Plural</td><td class="no-text">de nye naboene</td><td>the new neighbours</td></tr>
+  </table></div>
+  <p><strong>When is it dropped?</strong> In fixed names and formal set phrases, only the front article survives: <span class="no-text">Det hvite hus</span> (the White House), <span class="no-text">Den norske kirke</span> (the Church of Norway), <span class="no-text">det norske folk</span> (the Norwegian people — solemn style). And the word <span class="no-text">hele</span> skips the front article entirely: <span class="no-text">hele dagen, hele tiden</span> — never <em>«den hele dagen»</em>.</p>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Stopping halfway, English-style: <em>«den store bil»</em> ❌, <em>«det gamle hus»</em> ❌. That's Danish (or very archaic Norwegian) — everyday Norwegian needs the suffix too: <span class="no-text">den store bilen</span> ✅, <span class="no-text">det gamle huset</span> ✅. The mirror-image mistake also occurs: <em>«store bilen»</em> ❌ without <em>den</em>. Adjective + definite noun → both markers, every time.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">barna</td><td>the children</td><td class="sounds">ba-na <em>(rn merges)</em></td></tr>
+    <tr><td class="no-text">ungene</td><td>the kids</td><td class="sounds">ongene</td></tr>
+    <tr><td class="no-text">mennene</td><td>the men</td><td class="sounds">menn-ene</td></tr>
+    <tr><td class="no-text">guttene</td><td>the boys</td><td class="sounds">gutta <em>(colloquial)</em></td></tr>
+    <tr><td class="no-text">naboene</td><td>the neighbours</td><td class="sounds">naboene</td></tr>
+    <tr><td class="no-text">bilene</td><td>the cars</td><td class="sounds">bi-lene</td></tr>
+    <tr><td class="no-text">bøkene</td><td>the books</td><td class="sounds">bø-kene</td></tr>
+    <tr><td class="no-text">de nye naboene</td><td>the new neighbours</td><td class="sounds">di ny-e naboene</td></tr>
+    <tr><td class="no-text">hele dagen</td><td>all day, the whole day</td><td class="sounds">he-le da'n</td></tr>
+    <tr><td class="no-text">alle sammen</td><td>everyone, all of them</td><td class="sounds">alle samm'n</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: The new neighbours</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Har du møtt de nye naboene, forresten?</span>
+      <span class="en">Have you met the new neighbours, by the way?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, de flytta inn i forrige uke. Barna deres er kjempesøte, altså.</span>
+      <span class="en">Yes, they moved in last week. Their children are really cute, honestly.</span></p>
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Hvor mange barn har de, da?</span>
+      <span class="en">How many children do they have, then?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">To jenter og en gutt, tror jeg. Ungene løper rundt i hagen hele dagen.</span>
+      <span class="en">Two girls and a boy, I think. The kids run around the garden all day.</span></p>
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Haha, ja, jeg hørte dem i går. Og bilene deres står jo overalt i gata.</span>
+      <span class="en">Haha, yes, I heard them yesterday. And their cars are parked all over the street.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, de har visst tre biler. Mennene i borettslaget klager allerede, da.</span>
+      <span class="en">Yes, apparently they have three cars. The men in the housing co-op are already complaining, mind you.</span></p>
+    <p class="line"><span class="speaker">Kari:</span>
+      <span class="no">Typisk! Men de virker jo veldig hyggelige.</span>
+      <span class="en">Typical! But they do seem very nice.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, veldig. Vi inviterte hele familien på kaffe i helga.</span>
+      <span class="en">Yes, very. We invited the whole family over for coffee this weekend.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: «di», «ba-na» and «gutta»</span>
+    <p>The plural article <span class="no-text">de</span> is pronounced <span class="sounds">di</span> — so "the new neighbours" sounds like <span class="sounds">di ny-e naboene</span>. If you've been listening for a spoken "deh", that's why you never heard it. Likewise <span class="no-text">barna</span>: the <strong>rn</strong> fuses into one retroflex sound — <span class="sounds">ba-na</span>, no separate r.</p>
+    <p>Colloquial Oslo speech also has <strong>-a definite plurals</strong> for some nouns: <span class="sounds">gutta</span> (= guttene, "the boys / the guys"), <span class="sounds">beina</span> (= beina/benene, "the legs"), <span class="sounds">åra</span> (= årene, "the years"). <span class="sounds">Gutta</span> in particular is everywhere: <span class="sounds">«skal du ut med gutta?»</span> — "are you going out with the boys?" Unstressed <span class="no-text">-ene</span> endings blur to a quick <span class="sounds">-ne</span>, so count syllables, not letters.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Memory hook for double definiteness:</strong> think "the-big-car-<em>the</em>" — say <span class="no-text">den store bilen, det gamle huset, de nye naboene</span> as three rhythmic chunks until the double marking feels natural. If you learned German or Danish first, this is precisely where those habits betray you.</p>
+    <p><strong>Common foreigner mistakes:</strong> (1) <em>«barner»</em> ❌ — one-syllable neuters take no plural -er: <span class="no-text">mange barn</span>; (2) <em>«barnene»</em> — technically permitted, but everyone says <span class="no-text">barna</span>; (3) forgetting <em>hele</em> is special: <span class="no-text">hele dagen</span>, not <em>«den hele dagen»</em>.</p>
+    <p><strong>Listening hook:</strong> <span class="sounds">di</span> + adjective at the start of a noun phrase tells you a definite plural noun is coming — <span class="sounds">di gamle…</span>, <span class="sounds">di andre…</span>, <span class="sounds">di norske…</span>. Use it to predict the sentence before it finishes.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Give all four forms of <span class="no-text">en bil</span>.
+      <details><summary>Answer</summary><span class="no-text">en bil – bilen – biler – bilene</span>.</details></li>
+    <li>Give all four forms of <span class="no-text">et hus</span>.
+      <details><summary>Answer</summary><span class="no-text">et hus – huset – hus – husene</span> (no -er in the plural: one-syllable neuter).</details></li>
+    <li>Complete: <span class="no-text">et barn</span> → the child, children, the children.
+      <details><summary>Answer</summary><span class="no-text">barnet – barn – barna</span>.</details></li>
+    <li>Give the plural and definite plural: <span class="no-text">en mann, ei bok</span>.
+      <details><summary>Answer</summary><span class="no-text">menn – mennene; bøker – bøkene</span>.</details></li>
+    <li>Translate: "the big house" and "the old cabin".
+      <details><summary>Answer</summary><span class="no-text">det store huset; den gamle hytta</span> — front article + adjective + definite suffix.</details></li>
+    <li>Translate: "The new neighbours have three cars."
+      <details><summary>Answer</summary><span class="no-text">De nye naboene har tre biler.</span></details></li>
+    <li>Spot the error: «Jeg liker den store bil.»
+      <details><summary>Answer</summary>Double definiteness required: <span class="no-text">Jeg liker den store bilen.</span></details></li>
+    <li>You hear: <span class="sounds">«ska'ru ut med gutta i kveld?»</span> — write it in standard Bokmål.
+      <details><summary>Answer</summary><span class="no-text">Skal du ut med guttene i kveld?</span> ("Are you going out with the boys tonight?") — <em>gutta</em> is the colloquial definite plural.</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-05.html">← Lesson 5: Noun genders</a>
+    <a href="lesson-07.html">Next: Adjective agreement →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

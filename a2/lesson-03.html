@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3: Past tense — regular verbs | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-02.html">← Lesson 2: Present &amp; perfect</a>
+    <a href="lesson-04.html">Next: Irregular pasts →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a2">A2</span>
+  <h1>Lesson 3: Past tense — regular verbs</h1>
+  <p class="lesson-intro">Regular Norwegian verbs form the past with one of four endings: <span class="no-text">-et, -te, -de, -dde</span>. The shape of the verb's stem tells you which one — and in everyday speech the first group usually ends in <span class="no-text">-a</span> instead (<span class="no-text">kasta</span>, not <span class="no-text">kastet</span>).</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>Every regular verb belongs to one of four groups. The past tense and the perfect participle come as a pair — learn them together:</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Group</th><th>Infinitive</th><th>Past</th><th>Perfect</th><th>English</th></tr>
+    <tr><td>1: -et / -a</td><td class="no-text">å kaste</td><td class="no-text">kastet / kasta</td><td class="no-text">har kastet / kasta</td><td>throw → threw</td></tr>
+    <tr><td>1: -et / -a</td><td class="no-text">å snakke</td><td class="no-text">snakket / snakka</td><td class="no-text">har snakket / snakka</td><td>talk → talked</td></tr>
+    <tr><td>2: -te</td><td class="no-text">å spise</td><td class="no-text">spiste</td><td class="no-text">har spist</td><td>eat → ate</td></tr>
+    <tr><td>2: -te</td><td class="no-text">å kjøpe</td><td class="no-text">kjøpte</td><td class="no-text">har kjøpt</td><td>buy → bought</td></tr>
+    <tr><td>3: -de</td><td class="no-text">å prøve</td><td class="no-text">prøvde</td><td class="no-text">har prøvd</td><td>try → tried</td></tr>
+    <tr><td>3: -de</td><td class="no-text">å pleie</td><td class="no-text">pleide</td><td class="no-text">har pleid</td><td>usually do → used to</td></tr>
+    <tr><td>4: -dde</td><td class="no-text">å bo</td><td class="no-text">bodde</td><td class="no-text">har bodd</td><td>live → lived</td></tr>
+    <tr><td>4: -dde</td><td class="no-text">å tro</td><td class="no-text">trodde</td><td class="no-text">har trodd</td><td>believe → believed</td></tr>
+  </table></div>
+
+  <h3>How to guess the group from the stem</h3>
+  <p>The stem is the infinitive minus <span class="no-text">-e</span>. Look at what it ends with:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Stem ends in…</th><th>Group</th><th>Examples</th><th>English</th></tr>
+    <tr><td>two or more consonants (<em>kast-, snakk-, vent-</em>)</td><td>1: -et / -a</td><td class="no-text">kastet, snakket, ventet</td><td>threw, talked, waited</td></tr>
+    <tr><td>one consonant (<em>spis-, kjøp-, hør-, lær-</em>)</td><td>2: -te</td><td class="no-text">spiste, kjøpte, hørte, lærte</td><td>ate, bought, heard, learned</td></tr>
+    <tr><td><em>v</em>, <em>g</em> or a diphthong (<em>prøv-, lev-, bygg-, plei-</em>)</td><td>3: -de</td><td class="no-text">prøvde, levde, bygde, pleide</td><td>tried, lived (life), built, used to</td></tr>
+    <tr><td>a stressed vowel — no final consonant (<em>bo-, tro-, nå-</em>)</td><td>4: -dde</td><td class="no-text">bodde, trodde, nådde</td><td>lived (resided), believed, reached</td></tr>
+  </table></div>
+  <p>These are rules of thumb, not laws — <span class="no-text">å bygge</span> takes <span class="no-text">-de</span> despite the double consonant, and some verbs accept two groups (<span class="no-text">lagde / laget</span>). But the table gets you a correct guess most of the time.</p>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>Treating <span class="no-text">-et</span> as the universal past ending, English <em>-ed</em> style: <em>«Jeg spiset frokost»</em> ❌, <em>«Hun kjøpet brød»</em> ❌. Group 2 verbs take <span class="no-text">-te</span>: <span class="no-text">«Jeg spiste frokost»</span> ✅, <span class="no-text">«Hun kjøpte brød»</span> ✅. When in doubt with a short single-consonant stem, <strong>-te</strong> is the safer bet — group 2 is the biggest group.</p>
+  </div>
+
+  <p>Note the pair <span class="no-text">å bo → bodde</span> ("live somewhere") vs <span class="no-text">å leve → levde</span> ("be alive / live one's life") — two different verbs, two different groups.</p>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">snakket / snakka</td><td>talked, spoke</td><td class="sounds">snakka</td></tr>
+    <tr><td class="no-text">ventet / venta</td><td>waited</td><td class="sounds">venta</td></tr>
+    <tr><td class="no-text">kjøpte</td><td>bought</td><td class="sounds">çøpte / sjøpte</td></tr>
+    <tr><td class="no-text">hørte</td><td>heard</td><td class="sounds">hø-te <em>(rt merges)</em></td></tr>
+    <tr><td class="no-text">lærte</td><td>learned</td><td class="sounds">læ-te</td></tr>
+    <tr><td class="no-text">prøvde</td><td>tried</td><td class="sounds">prøvde</td></tr>
+    <tr><td class="no-text">lagde / laget</td><td>made</td><td class="sounds">lagde</td></tr>
+    <tr><td class="no-text">bodde</td><td>lived</td><td class="sounds">bodde</td></tr>
+    <tr><td class="no-text">trodde</td><td>thought, believed</td><td class="sounds">trudde</td></tr>
+    <tr><td class="no-text">Jeg slappet bare av.</td><td>I just relaxed.</td><td class="sounds">jæ slappa bare a'</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: What did you do yesterday?</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Hva skjedde med deg i går, da? Du svarte ikke på meldingen min.</span>
+      <span class="en">What happened to you yesterday, then? You didn't answer my message.</span></p>
+    <p class="line"><span class="speaker">Maria:</span>
+      <span class="no">Sorry! Jeg bare slappa av, jeg. Lagde middag og så på en serie.</span>
+      <span class="en">Sorry! I just relaxed, me. Made dinner and watched a series.</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Hørtes deilig ut. Vi prøvde den nye restauranten på Grünerløkka, altså.</span>
+      <span class="en">Sounded lovely. We tried the new restaurant at Grünerløkka, you know.</span></p>
+    <p class="line"><span class="speaker">Maria:</span>
+      <span class="no">Å ja! Hva spiste dere, da?</span>
+      <span class="en">Oh right! What did you eat, then?</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Jeg bestilte torsk, og den smakte helt nydelig.</span>
+      <span class="en">I ordered cod, and it tasted absolutely wonderful.</span></p>
+    <p class="line"><span class="speaker">Maria:</span>
+      <span class="no">Kosta det mye?</span>
+      <span class="en">Did it cost a lot?</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Vi betalte nesten tusen kroner, altså. Men vi venta jo i tre uker på bord.</span>
+      <span class="en">We paid almost a thousand kroner, honestly. But we did wait three weeks for a table.</span></p>
+    <p class="line"><span class="speaker">Maria:</span>
+      <span class="no">Uff! Da lager jeg heller taco hjemme, jeg.</span>
+      <span class="en">Ouch! Then I'd rather make tacos at home, me.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: «kastet» or «kasta»?</span>
+    <p>Both are correct written Bokmål, but in speech — especially in and around Oslo — the <strong>-a</strong> form wins by a landslide: <span class="sounds">snakka, jobba, venta, slappa av, kasta</span>. If you've mostly read Norwegian, your inner voice says <em>snakket</em>, so the real-life <span class="sounds">snakka</span> can slip past you. Train your ear to hear <strong>-a at the end of a verb = group 1 past tense (or its participle)</strong>.</p>
+    <p>Also listen for merged <strong>rt</strong>: <span class="no-text">hørte</span> → <span class="sounds">hø-te</span>, <span class="no-text">lærte</span> → <span class="sounds">læ-te</span>, <span class="no-text">kjørte</span> → <span class="sounds">çø-te</span>. The r doesn't disappear — it fuses with the t into one retroflex "flap" that reading never prepared you for.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Memory hook — "heavy stem, light ending":</strong> a heavy stem (two consonants: <em>kast-, snakk-</em>) takes the light vowel ending <span class="no-text">-et/-a</span>; a light stem (one consonant: <em>spis-, kjøp-</em>) takes the heavier <span class="no-text">-te</span>. Vowel-final stems double up: <span class="no-text">-dde</span>.</p>
+    <p><strong>Common foreigner mistakes:</strong> (1) <em>spiset</em> ❌ for <span class="no-text">spiste</span>; (2) translating "I lived there" with <span class="no-text">levde</span> — for residence it's <span class="no-text">bodde</span>; (3) assuming <span class="sounds">snakka</span> is "sloppy" Norwegian — it's standard Bokmål and completely normal in speech. You don't need to say -a forms yourself, but you must recognize them.</p>
+    <p><strong>Drill:</strong> narrate yesterday out loud in five past-tense sentences every evening — <span class="no-text">jobba, spiste, lagde, hørte, bodde</span>-style verbs will cover most of your day.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Give the past tense of <span class="no-text">å snakke</span>.
+      <details><summary>Answer</summary><span class="no-text">snakket / snakka</span> — stem ends in two consonants → group 1.</details></li>
+    <li>Give the past tense of <span class="no-text">å kjøpe</span> and <span class="no-text">å høre</span>.
+      <details><summary>Answer</summary><span class="no-text">kjøpte, hørte</span> — single-consonant stems → group 2, -te.</details></li>
+    <li>Give the past tense of <span class="no-text">å prøve</span> and <span class="no-text">å bygge</span>.
+      <details><summary>Answer</summary><span class="no-text">prøvde, bygde</span> — stems in v/g → group 3, -de.</details></li>
+    <li>Give the past tense of <span class="no-text">å bo</span> and <span class="no-text">å nå</span>.
+      <details><summary>Answer</summary><span class="no-text">bodde, nådde</span> — vowel-final stems → group 4, -dde.</details></li>
+    <li>Which group is <span class="no-text">å vente</span>, and why? Give the past tense.
+      <details><summary>Answer</summary>Group 1 — the stem <em>vent-</em> ends in two consonants: <span class="no-text">ventet / venta</span>.</details></li>
+    <li>Translate: "I lived in Trondheim for two years."
+      <details><summary>Answer</summary><span class="no-text">Jeg bodde i Trondheim i to år.</span> (<em>bodde</em>, not <em>levde</em> — it's about residence.)</details></li>
+    <li>You hear: <span class="sounds">«vi snakka om deg i går»</span> — write it in Bokmål. Is <em>snakka</em> wrong?
+      <details><summary>Answer</summary><span class="no-text">Vi snakka om deg i går.</span> ("We talked about you yesterday.") Not wrong at all — both <em>snakka</em> and <em>snakket</em> are official Bokmål; speech strongly prefers <em>snakka</em>.</details></li>
+    <li>Spot the error: «Hun spiset frokost klokka åtte.»
+      <details><summary>Answer</summary><span class="no-text">Hun spiste frokost klokka åtte.</span> — <em>spise</em> is group 2 (-te), not group 1 (-et).</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-02.html">← Lesson 2: Present &amp; perfect</a>
+    <a href="lesson-04.html">Next: Irregular pasts →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

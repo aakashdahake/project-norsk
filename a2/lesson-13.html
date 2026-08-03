@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 13: Shopping, food &amp; restaurants | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-12.html">← Lesson 12: Small talk</a>
+    <a href="lesson-14.html">Next: Health &amp; the doctor →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-a2">A2</span>
+  <h1>Lesson 13: Shopping, food &amp; restaurants</h1>
+  <p class="lesson-intro">From the self-checkout at Rema to ordering at a café counter, this is transactional Norwegian: short, fast, and formulaic. Learn the fixed phrases — <span class="no-text">Jeg tar…</span>, <span class="no-text">Kan jeg få…?</span>, <span class="no-text">Hver for oss</span> — and the whole exchange runs on rails.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+  <p>Norwegian politeness lives in <strong>verb constructions</strong>, not in magic words like "please" (there is no everyday equivalent!). The workhorse is <span class="no-text">Kan jeg få…?</span> — "Can I get/have…?" — which covers ordering, asking for things, and requests of every kind. Ranked from casual to extra polite:</p>
+
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg tar en kaffe.</td><td>I'll take a coffee. (totally normal, not rude)</td></tr>
+    <tr><td class="no-text">Kan jeg få en kaffe?</td><td>Can I get a coffee?</td></tr>
+    <tr><td class="no-text">Jeg vil gjerne ha en kaffe.</td><td>I'd like a coffee.</td></tr>
+    <tr><td class="no-text">Kan jeg få litt mer melk?</td><td>Could I have a bit more milk?</td></tr>
+    <tr><td class="no-text">Kunne jeg fått regningen?</td><td>Could I possibly get the bill? (extra soft)</td></tr>
+    <tr><td class="no-text">Kan du sende meg saltet?</td><td>Can you pass me the salt?</td></tr>
+  </table></div>
+
+  <p>Notice: no "please" anywhere. Politeness is carried by <span class="no-text">kan/kunne</span> + a friendly tone, and you close the deal with <span class="no-text">takk</span>: <span class="no-text">En kaffe, takk.</span> Ordering with a bare <span class="no-text">Jeg tar…</span> sounds brisk in English but is perfectly polite in Norwegian.</p>
+
+  <h3>Asking where things are</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Hvor finner jeg melken?</td><td>Where do I find the milk?</td></tr>
+    <tr><td class="no-text">Har dere glutenfritt brød?</td><td>Do you have gluten-free bread?</td></tr>
+    <tr><td class="no-text">Er det utsolgt?</td><td>Is it sold out?</td></tr>
+    <tr><td class="no-text">Kan du hjelpe meg litt?</td><td>Can you help me for a moment?</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <h3>At the grocery store</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">et tilbud</td><td>a special offer / deal</td><td class="sounds">et tilbu</td></tr>
+    <tr><td class="no-text">pant</td><td>bottle deposit (refund system)</td><td class="sounds">pant</td></tr>
+    <tr><td class="no-text">en pose</td><td>a (plastic) bag</td><td class="sounds">en pose</td></tr>
+    <tr><td class="no-text">en kvittering</td><td>a receipt</td><td class="sounds">en kvittering</td></tr>
+    <tr><td class="no-text">selvbetjening</td><td>self-checkout / self-service</td><td class="sounds">sellbetjening</td></tr>
+    <tr><td class="no-text">kassa / kassen</td><td>the checkout / till</td><td class="sounds">kassa</td></tr>
+    <tr><td class="no-text">Trenger du pose?</td><td>Do you need a bag? (you'll hear this daily)</td><td class="sounds">trenger du pose?</td></tr>
+    <tr><td class="no-text">Vil du ha kvittering?</td><td>Do you want the receipt?</td><td class="sounds">vil du ha kvittering?</td></tr>
+    <tr><td class="no-text">Hvor finner jeg…?</td><td>Where do I find…?</td><td class="sounds">vor finner jæ…?</td></tr>
+    <tr><td class="no-text">Har dere…?</td><td>Do you (the store) have…?</td><td class="sounds">har dere…?</td></tr>
+    <tr><td class="no-text">Kan jeg få et grovbrød? Skåret, takk.</td><td>Can I get a wholegrain loaf? Sliced, please. (bakery)</td><td class="sounds">kan jæ få et grovbrø? skåre, takk</td></tr>
+    <tr><td class="no-text">to hundre gram skinke</td><td>200 grams of ham (deli counter)</td><td class="sounds">to hundre gram sjinke</td></tr>
+    <tr><td class="no-text">Var det noe mer?</td><td>Anything else? (counter staff's question)</td><td class="sounds">var de noe mer?</td></tr>
+    <tr><td class="no-text">Nei takk, det var alt.</td><td>No thanks, that's everything.</td><td class="sounds">næi takk, de var alt</td></tr>
+  </table></div>
+
+  <h3>At the restaurant</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">å bestille bord</td><td>to book a table</td><td class="sounds">å bestille bor</td></tr>
+    <tr><td class="no-text">Vi har bestilt bord til to.</td><td>We've booked a table for two.</td><td class="sounds">vi har bestilt bor te to</td></tr>
+    <tr><td class="no-text">Jeg tar dagens.</td><td>I'll take the dish of the day.</td><td class="sounds">jæ tar da-ens</td></tr>
+    <tr><td class="no-text">Kan jeg få se menyen?</td><td>Can I see the menu?</td><td class="sounds">kan jæ få se menyen?</td></tr>
+    <tr><td class="no-text">Jeg er allergisk mot nøtter.</td><td>I'm allergic to nuts.</td><td class="sounds">jæ er allergisk mot nøtter</td></tr>
+    <tr><td class="no-text">Inneholder denne melk?</td><td>Does this contain milk?</td><td class="sounds">inneholler denne melk?</td></tr>
+    <tr><td class="no-text">Kan vi få regningen?</td><td>Can we get the bill?</td><td class="sounds">kan vi få ræiningen?</td></tr>
+    <tr><td class="no-text">Vi deler.</td><td>We're splitting it (evenly).</td><td class="sounds">vi deler</td></tr>
+    <tr><td class="no-text">Vi betaler hver for oss.</td><td>We're paying separately.</td><td class="sounds">vi betaler vær for åss</td></tr>
+    <tr><td class="no-text">Kan jeg vippse deg?</td><td>Can I Vipps you (my share)?</td><td class="sounds">kan jæ vippse dæ?</td></tr>
+    <tr><td class="no-text">Det smakte veldig godt!</td><td>That tasted really good!</td><td class="sounds">de smakte veldi gått!</td></tr>
+    <tr><td class="no-text">Takk for maten!</td><td>Thanks for the food! (said after every meal)</td><td class="sounds">takk for maten!</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Dinner out with a colleague</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Servitør:</span>
+      <span class="no">Hei! Har dere bestilt bord?</span>
+      <span class="en">Hi! Have you booked a table?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Ja, til to, klokka sju. Det står under Sam.</span>
+      <span class="en">Yes, for two, at seven. It's under Sam.</span></p>
+    <p class="line"><span class="speaker">Servitør:</span>
+      <span class="no">Stemmer, det. Bare følg meg. … Vet dere hva dere vil ha?</span>
+      <span class="en">That's right. Just follow me. … Do you know what you'd like?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Jeg tar dagens fisk, jeg. Og en pils, takk.</span>
+      <span class="en">I'll take the fish of the day. And a lager, please.</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Kan jeg få burgeren — men uten ost? Jeg er allergisk mot melk, altså.</span>
+      <span class="en">Can I get the burger — but without cheese? I'm allergic to milk, you see.</span></p>
+    <p class="line"><span class="speaker">Servitør:</span>
+      <span class="no">Selvfølgelig, jeg sier fra til kjøkkenet. Noe å drikke til deg?</span>
+      <span class="en">Of course, I'll let the kitchen know. Something to drink for you?</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Bare vann, takk.</span>
+      <span class="en">Just water, thanks.</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">(etter maten) Det smakte veldig godt, altså. Skal vi be om regningen?</span>
+      <span class="en">(after the meal) That was really good. Shall we ask for the bill?</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Ja. Unnskyld — kan vi få regningen?</span>
+      <span class="en">Yes. Excuse me — can we get the bill?</span></p>
+    <p class="line"><span class="speaker">Servitør:</span>
+      <span class="no">Ja visst. Betaler dere sammen, eller hver for dere?</span>
+      <span class="en">Sure. Are you paying together, or separately?</span></p>
+    <p class="line"><span class="speaker">Sam:</span>
+      <span class="no">Vi deler. Eller — jeg kan legge ut, så vippser du meg bare, Ingrid?</span>
+      <span class="en">We'll split it. Or — I can cover it, and you just Vipps me, Ingrid?</span></p>
+    <p class="line"><span class="speaker">Ingrid:</span>
+      <span class="no">Perfekt. Takk for maten!</span>
+      <span class="en">Perfect. Thanks for the food!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: checkout speed-run</span>
+    <p>The checkout exchange is fired off on autopilot, so it's often the hardest thing a learner hears all day. Train these compressed forms: <span class="no-text">Trenger du pose?</span> often comes out as <span class="sounds">trenger-u pose?</span> and <span class="no-text">Vil du ha kvittering?</span> as <span class="sounds">vil-u ha kvittering?</span> — the <em>du</em> glues onto the verb. <span class="no-text">regningen</span> sounds like <span class="sounds">ræiningen</span> — the <strong>egn</strong> cluster is pronounced <span class="sounds">æin</span> (same in <span class="no-text">regne</span> → <span class="sounds">ræine</span>). And note the tag <span class="no-text">jeg</span> at the end of <span class="sounds">jæ tar da-ens fisk, jæ</span> — repeating the pronoun is a very Norwegian spoken habit that just adds a friendly shrug.</p>
+    <p><span class="no-text">Stemmer, det</span> ("that's correct") and <span class="no-text">Var det noe mer?</span> ("anything else?") are pure formula — hear them once, recognize them forever.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Culture: tipping, matpakke &amp; pant</span>
+    <p><strong>Tipping is optional.</strong> Service is included in the price. Many people round up or add 5–10 % at a nice restaurant if the service was good — the card terminal will ask — but nobody tips at cafés, bars or for takeaway, and no waiter will chase you out over it.</p>
+    <p><strong>Matpakke culture:</strong> most Norwegians bring a packed lunch — a few open-faced slices of bread (<span class="no-text">brødskiver</span>) with cheese or ham, wrapped in paper. Eating out for lunch is the exception, not the rule. Nobody will judge your sad little matpakke; it's a national institution.</p>
+    <p><strong>Pant:</strong> bottles and cans carry a deposit (2–3 kr). Return them in the machine (<span class="no-text">panteautomat</span>) at any grocery store and either get money back or press the button to donate it. «Å pante flasker» is a verb — that's how established the system is.</p>
+  </div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ There is no word for "please"</span>
+    <p>Don't hunt for a "please" to bolt onto sentences — <em>vær så snill</em> exists but sounds like begging ("I'm pleading with you") if you use it for ordering coffee. ❌ <span class="no-text">«En kaffe, vær så snill»</span> sounds desperate. ✅ <span class="no-text">«En kaffe, takk»</span> or <span class="no-text">«Kan jeg få en kaffe?»</span> is the polite norm. Save <span class="no-text">vær så snill</span> for actual pleading. Also, <span class="no-text">Vær så god</span> is the other direction — it's what <em>staff</em> say to <em>you</em> ("here you go / go ahead").</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <ol class="practice">
+    <li>Order a coffee and a cinnamon bun (en kanelbolle) politely — without using any word for "please".
+      <details><summary>Answer</summary><span class="no-text">Kan jeg få en kaffe og en kanelbolle, takk?</span> / <span class="no-text">Jeg tar en kaffe og en kanelbolle, takk.</span></details></li>
+    <li>Ask a shop employee where you can find the eggs (eggene).
+      <details><summary>Answer</summary><span class="no-text">Unnskyld, hvor finner jeg eggene?</span></details></li>
+    <li>The cashier asks: <span class="sounds">«trenger-u pose?»</span> What did they say, and how do you decline?
+      <details><summary>Answer</summary>They said <span class="no-text">Trenger du pose?</span> ("Do you need a bag?"). Decline with <span class="no-text">Nei takk, det går bra.</span></details></li>
+    <li>Tell the waiter you're allergic to shellfish (skalldyr) and ask if the soup contains it.
+      <details><summary>Answer</summary><span class="no-text">Jeg er allergisk mot skalldyr. Inneholder suppen skalldyr?</span></details></li>
+    <li>Ask for the bill and say you're paying separately.
+      <details><summary>Answer</summary><span class="no-text">Kan vi få regningen? Vi betaler hver for oss.</span></details></li>
+    <li>Your friend paid for your dinner. Offer to transfer them your share.
+      <details><summary>Answer</summary><span class="no-text">Kan jeg vippse deg?</span> ("Can I Vipps you?") — or <span class="no-text">Jeg vippser deg i kveld!</span></details></li>
+    <li>At the bakery counter: order a wholegrain loaf, sliced, then say that's everything.
+      <details><summary>Answer</summary><span class="no-text">Kan jeg få et grovbrød? Skåret, takk. … Nei takk, det var alt.</span></details></li>
+    <li>Spot the cultural mistake: «Unnskyld, en pils, vær så snill!»
+      <details><summary>Answer</summary><span class="no-text">Vær så snill</span> sounds like pleading, not politeness. Say <span class="no-text">En pils, takk!</span> or <span class="no-text">Kan jeg få en pils?</span></details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-12.html">← Lesson 12: Small talk</a>
+    <a href="lesson-14.html">Next: Health &amp; the doctor →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

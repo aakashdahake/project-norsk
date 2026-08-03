@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 18: som / at / om — the three little words | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="lesson-17.html">← Subordinate clauses</a>
+    <a href="lesson-19.html">Next: Placement of ikke →</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-b1">B1</span>
+  <h1>Lesson 18: som / at / om — the three little words</h1>
+  <p class="lesson-intro">English uses "that" and "if" for all of these; Norwegian splits the work between <strong>som</strong>, <strong>at</strong> and <strong>om</strong>. They're tiny, unstressed, and half-swallowed in speech — which is exactly why sorting them out transforms both your speaking and your listening.</p>
+</header>
+
+<section>
+  <h2>Grammar focus</h2>
+
+  <h3>som — relative "who / which / that"</h3>
+  <p><span class="no-text">Som</span> points back at a noun and starts a relative clause. Two rules:</p>
+  <ul>
+    <li><strong>As the subject of the clause, <em>som</em> can never be dropped</strong> — even though English drops "that" freely.</li>
+    <li><strong>As the object, it can be dropped</strong>, just like in English.</li>
+  </ul>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>Note</th></tr>
+    <tr><td class="no-text">Jeg har en venn <u>som</u> bor i Tromsø.</td><td>I have a friend who lives in Tromsø.</td><td><em>som</em> = subject → required</td></tr>
+    <tr><td class="no-text">Kjenner du mannen <u>som</u> ringte?</td><td>Do you know the man who called?</td><td><em>som</em> = subject → required</td></tr>
+    <tr><td class="no-text">Boka (som) jeg leser, er kjempegod.</td><td>The book (that) I'm reading is really good.</td><td><em>som</em> = object → droppable</td></tr>
+    <tr><td class="no-text">Filmen (som) vi så i går, var lang.</td><td>The film (that) we saw yesterday was long.</td><td><em>som</em> = object → droppable</td></tr>
+  </table></div>
+
+  <h3>at — "that" after saying/thinking verbs</h3>
+  <p><span class="no-text">At</span> introduces a statement after verbs of saying, thinking, knowing, hoping, believing. The clause after it is subordinate — so <em>ikke</em> and friends go before the verb (lesson 17).</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg tror <u>at</u> det blir fint vær.</td><td>I think (that) the weather will be nice.</td></tr>
+    <tr><td class="no-text">Hun sa <u>at</u> hun ikke rakk bussen.</td><td>She said (that) she didn't catch the bus.</td></tr>
+    <tr><td class="no-text">Jeg håper <u>at</u> dere kan komme.</td><td>I hope (that) you can come.</td></tr>
+    <tr><td class="no-text">Vet du <u>at</u> butikken stenger klokka seks?</td><td>Do you know that the shop closes at six?</td></tr>
+  </table></div>
+
+  <h3>om — "whether/if" for questions inside sentences</h3>
+  <p><span class="no-text">Om</span> turns a yes/no question into a clause. If you could answer the embedded part with <em>ja</em> or <em>nei</em>, you need <span class="no-text">om</span>, not <span class="no-text">at</span>.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Jeg lurer på <u>om</u> hun kommer.</td><td>I wonder whether/if she's coming.</td></tr>
+    <tr><td class="no-text">Han spurte <u>om</u> vi hadde tid.</td><td>He asked whether/if we had time.</td></tr>
+    <tr><td class="no-text">Vet du <u>om</u> toget er i rute?</td><td>Do you know if the train is on time?</td></tr>
+    <tr><td class="no-text">Jeg er usikker på <u>om</u> det stemmer.</td><td>I'm not sure whether that's correct.</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The classic mistake</span>
+    <p>English "if" covers two different Norwegian words. Compare: <span class="no-text">«Jeg vet ikke <u>om</u> han kommer»</span> ✅ (= I don't know <em>whether</em> he's coming — open question) versus <span class="no-text">«Jeg vet ikke <u>at</u> han kommer»</span> — grammatical, but it means something else entirely ("I'm not aware of the fact that he's coming"). And conditional "if" is <span class="no-text">hvis</span>, not <em>om</em>*: <span class="no-text">«Hvis han kommer, blir jeg glad»</span> = If he comes, I'll be happy. Quick test: can you replace "if" with "whether" in English? → <span class="no-text">om</span>. Otherwise → <span class="no-text">hvis</span>. (*In formal writing <em>om</em> can also mean conditional "if", but in everyday speech <em>hvis</em> does that job.)</p>
+  </div>
+
+  <h3>som in clefts — «Det var han som…»</h3>
+  <p>Norwegian loves the cleft construction <span class="no-text">Det er/var X som…</span> to point a spotlight at one element. You'll hear it constantly in conversation.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th></tr>
+    <tr><td class="no-text">Det var han som gjorde det.</td><td>He's the one who did it. / It was him who did it.</td></tr>
+    <tr><td class="no-text">Det er du som bestemmer.</td><td>You're the one who decides.</td></tr>
+    <tr><td class="no-text">Er det her som det skjedde?</td><td>Is this where it happened?</td></tr>
+    <tr><td class="no-text">Det var ikke jeg som ringte.</td><td>It wasn't me who called.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Vocabulary &amp; phrases</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Norwegian</th><th>English</th><th>🔊 How it sounds</th></tr>
+    <tr><td class="no-text">Jeg lurer på om…</td><td>I wonder whether…</td><td class="sounds">jæ lurer på åm</td></tr>
+    <tr><td class="no-text">Jeg syns at…</td><td>I think / find that…</td><td class="sounds">jæ syns'at</td></tr>
+    <tr><td class="no-text">Jeg tror at…</td><td>I believe / think that…</td><td class="sounds">jæ tror'at</td></tr>
+    <tr><td class="no-text">Vet du om…?</td><td>Do you know if/whether…?</td><td class="sounds">ve'ru åm…?</td></tr>
+    <tr><td class="no-text">Det var det jeg sa!</td><td>That's what I said! / Told you!</td><td class="sounds">de va de jæ sa!</td></tr>
+    <tr><td class="no-text">en som jeg kjenner</td><td>someone I know</td><td class="sounds">en som jæ sjenner</td></tr>
+    <tr><td class="no-text">Det er du som bestemmer.</td><td>You're the one who decides.</td><td class="sounds">de e du som bestemmer</td></tr>
+    <tr><td class="no-text">Spør om han kan!</td><td>Ask if he can!</td><td class="sounds">spørr åm han kan</td></tr>
+    <tr><td class="no-text">Jeg er ikke sikker på om…</td><td>I'm not sure whether…</td><td class="sounds">jæ e'ke sikker på åm</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Dialogue: Who took the last waffle?</h2>
+  <div class="dialogue">
+    <p class="line"><span class="speaker">Maria:</span>
+      <span class="no">Du… vet du om det er flere vafler igjen?</span>
+      <span class="en">Hey… do you know if there are any waffles left?</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Nei, jeg tror at Espen tok den siste, jeg.</span>
+      <span class="en">No, I think Espen took the last one, actually.</span></p>
+    <p class="line"><span class="speaker">Maria:</span>
+      <span class="no">Seriøst? Det var jo jeg som lagde dem!</span>
+      <span class="en">Seriously? I'm the one who made them!</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Ja, altså… det var ikke jeg som spiste den, i hvert fall.</span>
+      <span class="en">Yeah, well… it wasn't me who ate it, anyway.</span></p>
+    <p class="line"><span class="speaker">Maria:</span>
+      <span class="no">Hm. Espen er en som aldri sier nei til vafler, da.</span>
+      <span class="en">Hm. Espen is someone who never says no to waffles, though.</span></p>
+    <p class="line"><span class="speaker">Jonas:</span>
+      <span class="no">Nettopp. Men jeg lurer på om han vet at du så det.</span>
+      <span class="en">Exactly. But I wonder if he knows that you saw it.</span></p>
+    <p class="line"><span class="speaker">Maria:</span>
+      <span class="no">Han finner det ut nå. Espen! Var det du som tok den siste vaffelen?</span>
+      <span class="en">He's about to find out. Espen! Was it you who took the last waffle?</span></p>
+    <p class="line"><span class="speaker">Espen:</span>
+      <span class="no">Eh… jeg visste ikke at den var reservert, liksom!</span>
+      <span class="en">Uh… I didn't know it was reserved, like!</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Spoken Norwegian: the swallowed «at» and the squeezed «som»</span>
+    <p><span class="no-text">At</span> is almost never a full syllable in fast speech. After think/say verbs it fuses onto the verb: <span class="no-text">jeg syns at</span> → <span class="sounds">jæ syns'at</span>, <span class="no-text">jeg tror at</span> → <span class="sounds">jæ tror'at</span> — and often it disappears completely: <span class="sounds">jæ tror han kommer</span>. Both dropping and keeping <em>at</em> are fine here, just like English "I think (that)…".</p>
+    <p><span class="no-text">Som</span> gets reduced to a quick <span class="sounds">såm</span> or just <span class="sounds">s'm</span>: <span class="no-text">det var han som gjorde det</span> → <span class="sounds">de va han s'm jore de</span>. And <span class="no-text">om</span> sounds like <span class="sounds">åm</span>. When a sentence seems to be missing its glue, one of these three ghosts is usually hiding in there — expect them and you'll hear them.</p>
+  </div>
+
+  <div class="box box-tips">
+    <span class="box-title">💡 Tips &amp; tricks</span>
+    <p><strong>Three-question sorter:</strong> Pointing back at a noun? → <span class="no-text">som</span>. Reporting a statement? → <span class="no-text">at</span>. Embedding a yes/no question? → <span class="no-text">om</span>. Run every "that/if/who/which" through this before it leaves your mouth.</p>
+    <p><strong>Cleft power move:</strong> <span class="no-text">Det er … som …</span> is the most natural way to emphasize in Norwegian — far more natural than stressing a word hard like in English. <em>Det er kaffen som er problemet</em> ("It's the coffee that's the problem"). Steal this pattern; you'll sound instantly more native.</p>
+    <p><strong>Never drop subject-som:</strong> if the word right after <em>som</em> would be a verb, <em>som</em> must stay. <em>en venn som bor i Tromsø</em> — no shortcut.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Practice</h2>
+  <p>Fill in <span class="no-text">som</span>, <span class="no-text">at</span>, <span class="no-text">om</span> or <span class="no-text">hvis</span> — or fix the sentence.</p>
+  <ol class="practice">
+    <li>Jeg har en kollega ___ snakker fem språk.
+      <details><summary>Answer</summary><span class="no-text">som</span> — relative clause, <em>som</em> is the subject (and can't be dropped): <span class="no-text">Jeg har en kollega som snakker fem språk.</span></details></li>
+    <li>Hun spurte ___ jeg ville ha kaffe.
+      <details><summary>Answer</summary><span class="no-text">om</span> — embedded yes/no question: <span class="no-text">Hun spurte om jeg ville ha kaffe.</span></details></li>
+    <li>Jeg visste ikke ___ butikken var stengt. ("I didn't know that the shop was closed.")
+      <details><summary>Answer</summary><span class="no-text">at</span> — reporting a fact: <span class="no-text">Jeg visste ikke at butikken var stengt.</span> With <em>om</em> it would mean "I didn't know <em>whether</em> the shop was closed."</details></li>
+    <li>___ du er sliten, kan vi dra hjem. ("If you're tired, we can go home.")
+      <details><summary>Answer</summary><span class="no-text">Hvis</span> — conditional "if", not "whether": <span class="no-text">Hvis du er sliten, kan vi dra hjem.</span></details></li>
+    <li>Emphasize «Kari» with a cleft: «Kari ringte deg i går.»
+      <details><summary>Answer</summary><span class="no-text">Det var Kari som ringte deg i går.</span> (It was Kari who called you yesterday.)</details></li>
+    <li>Spot the error: «Kjenner du noen bor i Stavanger?»
+      <details><summary>Answer</summary>Subject-<em>som</em> can't be dropped: <span class="no-text">Kjenner du noen som bor i Stavanger?</span></details></li>
+    <li>Both are correct — but what's the difference? «Jeg vet ikke om han kommer» / «Jeg vet ikke at han kommer»
+      <details><summary>Answer</summary>With <span class="no-text">om</span>: I don't know <em>whether</em> he's coming (open question). With <span class="no-text">at</span>: I'm not aware of the fact that he's coming (someone else knows it's true).</details></li>
+    <li>Translate: "She's the one who found the keys (that) I lost." (nøklene, miste)
+      <details><summary>Answer</summary><span class="no-text">Det er hun som fant nøklene (som) jeg mistet.</span> — first <em>som</em> is subject (required), second is object (droppable).</details></li>
+  </ol>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="lesson-17.html">← Subordinate clauses</a>
+    <a href="lesson-19.html">Next: Placement of ikke →</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>

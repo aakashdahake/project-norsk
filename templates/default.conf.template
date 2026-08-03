@@ -1,0 +1,36 @@
+# Rendered by the nginx entrypoint at container start, which fills in the PORT
+# environment variable below. Cloud hosts (Render, Fly, Cloud Run, App Runner)
+# assign a port that way; the Dockerfile defaults it to 80 so local runs are
+# unchanged.
+#
+# Only real environment variables are substituted, so nginx's own $uri and
+# $http_* variables below are left intact.
+
+server {
+    listen ${PORT};
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+
+    charset utf-8;
+
+    gzip on;
+    gzip_types text/plain text/css application/javascript application/json image/svg+xml;
+    gzip_min_length 512;
+
+    # The course is edited and rebuilt often, and css/js URLs carry a content
+    # hash anyway, so always revalidate rather than serve something stale.
+    add_header Cache-Control "no-cache, must-revalidate" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Referrer-Policy "no-referrer" always;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    location = /healthz {
+        access_log off;
+        add_header Content-Type text/plain;
+        return 200 "ok\n";
+    }
+}

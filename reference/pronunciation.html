@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norwegian pronunciation guide | Project Norsk</title>
+<link rel="stylesheet" href="../style.css?v=86b56b86">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('norsk-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('norsk-theme', next); } catch (e) {}
+  };
+})();
+</script>
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="../flashcards.html">🗂 Flashcards</a>
+    <a href="spoken-norwegian.html">🎧 Spoken Norwegian cheat-sheet</a>
+    <a href="dialects.html">🗺️ Dialect crash course</a>
+  </span>
+  <button type="button" class="theme-toggle" onclick="toggleTheme()" title="Switch between light and dark" aria-label="Switch between light and dark">◐</button>
+</nav>
+<main>
+<header>
+  <span class="badge badge-ref">REF</span>
+  <h1>Norwegian pronunciation guide</h1>
+  <p class="lesson-intro">Everything that makes written Norwegian and heard Norwegian feel like two different languages: the nine vowels, the vowel-length rule, the army of silent letters, the "sh"-family sounds, and the pitch accent. Bookmark this page — the spoken-language pages all build on it.</p>
+</header>
+
+<section>
+  <h2>The nine vowels</h2>
+  <p>Norwegian has nine vowel letters, and every one of them is a distinct sound: <span class="no-text">a e i o u y æ ø å</span>. The three "extra" letters <span class="no-text">æ ø å</span> are real vowels, not decorations — and <span class="no-text">y</span> is a vowel too, different from <span class="no-text">i</span>. English approximations below are for the <em>long</em> versions; short versions are the same mouth position, just clipped.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Letter</th><th>Sounds like (approx.)</th><th>Example</th><th>🔊</th><th>English</th></tr>
+    <tr><td class="no-text">a</td><td>"a" in <em>father</em></td><td class="no-text">dag</td><td class="sounds">daag</td><td>day</td></tr>
+    <tr><td class="no-text">e</td><td>"e" in <em>bed</em>, but longer — like French "é"</td><td class="no-text">se</td><td class="sounds">see (with "eh" quality)</td><td>see</td></tr>
+    <tr><td class="no-text">i</td><td>"ee" in <em>see</em></td><td class="no-text">fin</td><td class="sounds">feen</td><td>fine, nice</td></tr>
+    <tr><td class="no-text">o</td><td>usually "oo" in <em>moon</em> (!), lips very rounded</td><td class="no-text">bok</td><td class="sounds">book (long "oo")</td><td>book</td></tr>
+    <tr><td class="no-text">u</td><td>between "oo" and "ew" — say "ee" with tightly rounded lips</td><td class="no-text">hus</td><td class="sounds">hüüs</td><td>house</td></tr>
+    <tr><td class="no-text">y</td><td>say "ee" and round your lips slightly — German "ü"-ish, but fronter</td><td class="no-text">by</td><td class="sounds">büü</td><td>city, town</td></tr>
+    <tr><td class="no-text">æ</td><td>"a" in <em>cat</em>, but longer and more open</td><td class="no-text">være</td><td class="sounds">vææ-re</td><td>to be</td></tr>
+    <tr><td class="no-text">ø</td><td>"i" in <em>bird</em> / French "eu" — "eh" with rounded lips</td><td class="no-text">øl</td><td class="sounds">öl</td><td>beer</td></tr>
+    <tr><td class="no-text">å</td><td>"aw" in <em>saw</em> / "o" in <em>more</em></td><td class="no-text">gå</td><td class="sounds">gaw</td><td>to go, walk</td></tr>
+  </table></div>
+
+  <div class="box box-warn">
+    <span class="box-title">⚠️ The two pairs English ears merge</span>
+    <p><strong>y vs i:</strong> <span class="no-text">sil</span> (sieve) vs <span class="no-text">syl</span> (awl), <span class="no-text">mine</span> (my, plural) vs <span class="no-text">myne</span>… For <span class="no-text">y</span>, say "ee" and push your lips forward into a small circle without moving your tongue. If <span class="no-text">ny</span> (new) and <span class="no-text">ni</span> (nine) sound the same when you say them, you'll also struggle to <em>hear</em> the difference — train the mouth and the ear follows.</p>
+    <p><strong>u vs o:</strong> Norwegian <span class="no-text">o</span> is usually what English spells "oo" (<span class="no-text">bok</span> = "book"), and Norwegian <span class="no-text">u</span> is even further forward. So <span class="no-text">bo</span> (live/reside) and <span class="no-text">bu</span> sound different, and neither sounds the way the spelling suggests to an English reader.</p>
+  </div>
+
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Trap: "o" sometimes sounds like "å"</span>
+    <p>Before double consonants and in many short-vowel words, written <span class="no-text">o</span> is pronounced like <span class="no-text">å</span>: <span class="no-text">komme</span> <span class="sounds">kåmme</span>, <span class="no-text">jobbe</span> <span class="sounds">jåbbe</span>, <span class="no-text">og</span> <span class="sounds">å</span>, <span class="no-text">som</span> <span class="sounds">såm</span>, <span class="no-text">norsk</span> <span class="sounds">nåshk</span>. This is one big reason familiar written words fly past unrecognized in speech.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Long vs short vowels: the double-consonant rule</h2>
+  <p>Every stressed Norwegian vowel is either <strong>long</strong> or <strong>short</strong>, and the spelling tells you which: a vowel followed by <strong>one</strong> consonant (or nothing) is long; a vowel followed by <strong>two or more</strong> consonants is short. This isn't a nuance — it separates word pairs, and native listeners rely on it constantly.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Long vowel</th><th>English</th><th>Short vowel</th><th>English</th></tr>
+    <tr><td class="no-text">tak <span class="sounds">taak</span></td><td>roof</td><td class="no-text">takk <span class="sounds">takk</span></td><td>thanks</td></tr>
+    <tr><td class="no-text">pen <span class="sounds">peen</span></td><td>pretty</td><td class="no-text">penn <span class="sounds">penn</span></td><td>pen</td></tr>
+    <tr><td class="no-text">lege <span class="sounds">lee-ge</span></td><td>doctor</td><td class="no-text">legge <span class="sounds">leg-ge</span></td><td>to lay/put</td></tr>
+    <tr><td class="no-text">vin <span class="sounds">veen</span></td><td>wine</td><td class="no-text">vinn <span class="sounds">vinn</span></td><td>win!</td></tr>
+    <tr><td class="no-text">måte <span class="sounds">maw-te</span></td><td>way, manner</td><td class="no-text">måtte <span class="sounds">måt-te</span></td><td>had to</td></tr>
+    <tr><td class="no-text">bake <span class="sounds">baa-ke</span></td><td>to bake</td><td class="no-text">bakke <span class="sounds">bak-ke</span></td><td>hill, slope</td></tr>
+  </table></div>
+  <div class="box box-tips">
+    <span class="box-title">💡 Why this matters for listening</span>
+    <p>When Norwegians speak fast, endings get swallowed but <strong>vowel length survives</strong>. If you hear a long "aa" you can rule out <em>takk, hatt, natt</em>-type words instantly. Length is one of the most reliable signals in the whole sound system — lean on it.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Silent letters: the written–spoken gap begins here</h2>
+  <p>Norwegian spelling is conservative; speech has moved on. These silent-letter rules are near-universal in everyday speech across the country.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Rule</th><th>Example</th><th>🔊 Actually sounds like</th><th>English</th></tr>
+    <tr><td>Silent <strong>h</strong> in <span class="no-text">hv-</span></td><td class="no-text">hva, hvem, hvor, hvordan, hvorfor, hvit</td><td class="sounds">va, vem, vor, vordan, vorfor, vit</td><td>what, who, where, how, why, white</td></tr>
+    <tr><td>Silent <strong>h</strong> in <span class="no-text">hj-</span></td><td class="no-text">hjem, hjelpe, hjerte</td><td class="sounds">jem, jelpe, jærte</td><td>home, help, heart</td></tr>
+    <tr><td>Silent <strong>g</strong> in <span class="no-text">gj-</span></td><td class="no-text">gjøre, gjerne, gjest, igjen</td><td class="sounds">jøre, jærne, jest, ijen</td><td>do, gladly, guest, again</td></tr>
+    <tr><td>Silent <strong>d</strong> after a long vowel</td><td class="no-text">god, med, brød, tid, ved</td><td class="sounds">goo, mee, brø, tee, vee</td><td>good, with, bread, time, by/at</td></tr>
+    <tr><td>Silent <strong>d</strong> in <span class="no-text">-ld</span> and <span class="no-text">-nd</span></td><td class="no-text">kald, holde, gammeldags; land, hånd, sende</td><td class="sounds">kall, holle; lann, hånn, senne</td><td>cold, hold; land, hand, send</td></tr>
+    <tr><td>Silent <strong>t</strong> in the definite <span class="no-text">-et</span> of neuter nouns</td><td class="no-text">huset, barnet, språket, toget</td><td class="sounds">huse, barne, språke, toge</td><td>the house, the child, the language, the train</td></tr>
+    <tr><td>Silent <strong>t</strong> in <span class="no-text">det</span></td><td class="no-text">det, det er</td><td class="sounds">de, de er / dære</td><td>it/that, it is</td></tr>
+    <tr><td>Silent <strong>v</strong> in a few high-frequency words</td><td class="no-text">selv, halv, tolv, sølv</td><td class="sounds">sell, hall, toll, søll</td><td>self, half, twelve, silver</td></tr>
+    <tr><td>Silent <strong>g</strong> in <span class="no-text">-ig</span>/<span class="no-text">-lig</span> adjectives</td><td class="no-text">viktig, hyggelig, ferdig</td><td class="sounds">vikti, hyggeli, færdi</td><td>important, nice, finished</td></tr>
+  </table></div>
+  <div class="box box-warn">
+    <span class="box-title">⚠️ But the t in verb -et endings IS pronounced</span>
+    <p>Past-tense <span class="no-text">-et</span> on weak verbs keeps its t: <span class="no-text">jeg snakket</span> <span class="sounds">snakket</span> (or colloquially <span class="sounds">snakka</span>). It's only the neuter <em>noun</em> ending (and <span class="no-text">det</span>) that drops the t. <span class="no-text">Huset kostet mye</span> → <span class="sounds">huse kostet mye</span>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>The "sh family": kj, skj, sj, sk, rs</h2>
+  <p>Norwegian has two sounds English speakers hear as "sh". They are different — and the difference matters, because <span class="no-text">kjede</span> (chain/bore) and <span class="no-text">skjede</span> are not words you want to swap.</p>
+  <h3>The kj-sound (like the h in English "huge", or German "ich")</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Spelling</th><th>Example</th><th>🔊</th><th>English</th></tr>
+    <tr><td class="no-text">kj</td><td class="no-text">kjøpe, kjøre, kjenne, kjøtt</td><td class="sounds">khjøpe, khjøre, khjenne, khjøtt</td><td>buy, drive, know (a person), meat</td></tr>
+    <tr><td class="no-text">k + i/y</td><td class="no-text">kino, kirke, kylling</td><td class="sounds">khjino, khjirke, khjylling</td><td>cinema, church, chicken</td></tr>
+    <tr><td class="no-text">tj</td><td class="no-text">tjue, tjene</td><td class="sounds">khjue, khjene</td><td>twenty, earn</td></tr>
+  </table></div>
+  <h3>The skj-sound (plain English "sh")</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Spelling</th><th>Example</th><th>🔊</th><th>English</th></tr>
+    <tr><td class="no-text">skj</td><td class="no-text">skjære, skjorte, skje</td><td class="sounds">shære, shorte, shee</td><td>cut, shirt, spoon</td></tr>
+    <tr><td class="no-text">sj</td><td class="no-text">sjø, sjelden, sjef</td><td class="sounds">shø, shelden, shef</td><td>sea, rarely, boss</td></tr>
+    <tr><td class="no-text">sk + i/y/øy</td><td class="no-text">ski, skynde, skøyter</td><td class="sounds">shee, shynne, shøyter</td><td>ski, hurry, skates</td></tr>
+    <tr><td class="no-text">-sjon</td><td class="no-text">stasjon, informasjon</td><td class="sounds">sta-shoon, informa-shoon</td><td>station, information</td></tr>
+  </table></div>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 rs = "sh", even across word boundaries</span>
+    <p>Whenever <strong>r</strong> meets <strong>s</strong>, East Norwegian fuses them into "sh": <span class="no-text">norsk</span> <span class="sounds">nåshk</span>, <span class="no-text">først</span> <span class="sounds">føsht</span>, <span class="no-text">værsågod</span> <span class="sounds">væshågoo</span>. It even happens <em>between</em> words: <span class="no-text">har sett</span> <span class="sounds">ha-shett</span>, <span class="no-text">er sikker</span> <span class="sounds">æ-shikker</span>. If you keep hearing a mysterious "sh" where the text has none, an r+s seam is almost always the culprit.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Retroflex sounds: rt, rd, rn, rl</h2>
+  <p>In Eastern Norway, <strong>r + t/d/n/l</strong> also fuse — into single "thick" consonants made with the tongue tip curled slightly back (like an American r blended into the next sound). You don't hear an r followed by a t; you hear one new sound.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Cluster</th><th>Example</th><th>🔊</th><th>English</th></tr>
+    <tr><td class="no-text">rt</td><td class="no-text">kart, borte</td><td class="sounds">kaʈ ("ka" + curled t), båʈe</td><td>map, away</td></tr>
+    <tr><td class="no-text">rd</td><td class="no-text">bord, ferdig</td><td class="sounds">boo(ɖ), fæɖi</td><td>table, finished</td></tr>
+    <tr><td class="no-text">rn</td><td class="no-text">barn, gjerne</td><td class="sounds">baaɳ, jæɳe</td><td>child, gladly</td></tr>
+    <tr><td class="no-text">rl</td><td class="no-text">farlig, dårlig</td><td class="sounds">faaɭi, dåɭi</td><td>dangerous, bad</td></tr>
+  </table></div>
+  <p>East Norwegian also has the famous <strong>thick L</strong> (a quick tongue-flap) in words like <span class="no-text">sol, gul, blå</span> and where old Norse had <em>rð</em>: <span class="no-text">gård</span>. You never need to produce it — just don't let it throw you when <span class="no-text">sol</span> doesn't sound like an English L.</p>
+</section>
+
+<section>
+  <h2>Pitch accent (tonemes) — briefly</h2>
+  <p>Norwegian words carry one of two melodies, called toneme 1 and toneme 2. A minority of word pairs are distinguished <em>only</em> by melody. Do not memorize melodies word by word — just know the phenomenon exists so it stops sounding random, and let exposure do the rest.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Toneme 1</th><th>English</th><th>Toneme 2</th><th>English</th></tr>
+    <tr><td class="no-text">bønder</td><td>farmers</td><td class="no-text">bønner</td><td>beans / prayers</td></tr>
+    <tr><td class="no-text">tanken</td><td>the tank</td><td class="no-text">tanken</td><td>the thought</td></tr>
+    <tr><td class="no-text">hender</td><td>hands</td><td class="no-text">hender</td><td>happens</td></tr>
+    <tr><td class="no-text">loven</td><td>the law</td><td class="no-text">låven</td><td>the barn</td></tr>
+  </table></div>
+  <div class="box box-tips">
+    <span class="box-title">💡 Keep perspective</span>
+    <p>Context resolves virtually every toneme pair (nobody thinks you're discussing farmers when the topic is chili). The real value of knowing about tonemes is that they explain the "singing" quality of Norwegian — that up-down contour is meaningful, not decorative, which is why Norwegian intonation feels so hard to imitate.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Stress: usually first syllable</h2>
+  <p>Native Norwegian words stress the <strong>first syllable</strong>: <span class="no-text">ARbeide, VINter, KJØpe</span>. The big exception is loanwords, which often stress a later syllable — frequently the last:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Pattern</th><th>Examples (stress in CAPS)</th><th>English</th></tr>
+    <tr><td>Native words → first syllable</td><td class="sounds">SNAKke, HYGgelig, ARbeidsplass</td><td>speak, nice, workplace</td></tr>
+    <tr><td>-sjon words → last syllable</td><td class="sounds">stasjON, informasjON, situasjON</td><td>station, information, situation</td></tr>
+    <tr><td>French/Latin loans → late stress</td><td class="sounds">universiTET, restauRANG, banAN, muSIKK, poliTI</td><td>university, restaurant, banana, music, police</td></tr>
+    <tr><td>be-/for- prefixes → second syllable</td><td class="sounds">beTAle, forSTÅ, beGYNne</td><td>pay, understand, begin</td></tr>
+  </table></div>
+  <div class="box box-spoken">
+    <span class="box-title">🎧 Stress is your parsing anchor</span>
+    <p>In fast speech, unstressed syllables shrink to almost nothing, but stressed syllables stay loud and long. Norwegians locate words by their stressed syllables — you should too. When a sentence blurs past you, you are usually catching exactly the stressed syllables; the skill is reconstructing the words around them. The <a href="spoken-norwegian.html">spoken Norwegian cheat-sheet</a> trains exactly that.</p>
+  </div>
+</section>
+
+<nav class="bottom-nav">
+  <a href="../index.html">🏠 Course home</a>
+  <span class="nav-links">
+    <a href="spoken-norwegian.html">🎧 Spoken Norwegian cheat-sheet</a>
+    <a href="dialects.html">🗺️ Dialect crash course</a>
+  </span>
+</nav>
+</main>
+<script src="../audio.js?v=4baa76d7"></script>
+<script src="../app.js?v=8f9ebf7b"></script>
+</body>
+</html>
