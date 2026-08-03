@@ -2,6 +2,8 @@
 
 **A free, self-hosted Norwegian course (A1 → B2) built around the problem most courses ignore: understanding *spoken* Norwegian.**
 
+**▶ Live: [aakashdahake.github.io/project-norsk](https://aakashdahake.github.io/project-norsk/)**
+
 Plenty of people can read Norwegian after a year or two in Norway and still lose the thread the moment two colleagues start talking at normal speed. That gap — between how Norwegian is *written* and how it actually *sounds* — is what this course is organised around.
 
 ![The Project Norsk home page](docs/screenshot-home.png)
@@ -89,7 +91,7 @@ There's a health check at `/healthz`.
 
 ### GitHub Pages, Netlify, Cloudflare Pages, S3
 
-Everything is static with relative links, so publish the repository root as-is. No build step required — though if you edit lessons, rerun `tools/build-search-index.py` first so search and flashcards stay in sync.
+Everything is static with relative links, so publish the repository root as-is — this is exactly how the [live site](https://aakashdahake.github.io/project-norsk/) is hosted (Pages, `main` branch, root). No build step required, though if you edit lessons rerun `tools/build-search-index.py` first so search and flashcards stay in sync.
 
 ---
 
